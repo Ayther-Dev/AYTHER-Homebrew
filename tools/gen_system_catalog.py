@@ -85,7 +85,7 @@ SYSTEM_SCENARIOS = [
             {"frame": 36, "buttons": ["a"]},
             {"frame": 38, "buttons": []},
         ],
-        "covers": ["CA-08.3.1", "CA-08.3.2", "CA-08.3.3", "CL-13", "RNF-03", "RNF-11"],
+        "covers": ["CA-08.3.1", "CA-08.3.2", "CA-08.3.3", "CL-13"],
         "vram_delta": False,
     },
     {
