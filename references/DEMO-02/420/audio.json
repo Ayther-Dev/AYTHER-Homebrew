@@ -1,1814 +1,1814 @@
 [
   {
-    "cycle": 441375,
+    "cycle": 437730,
     "addr": 39,
     "data": 47,
     "chip": 0
   },
   {
-    "cycle": 448335,
+    "cycle": 444690,
     "addr": 0,
     "data": 255,
     "chip": 1
   },
   {
-    "cycle": 453555,
+    "cycle": 449910,
     "addr": 0,
     "data": 223,
     "chip": 1
   },
   {
-    "cycle": 458775,
+    "cycle": 455130,
     "addr": 0,
     "data": 191,
     "chip": 1
   },
   {
-    "cycle": 464115,
+    "cycle": 460470,
     "addr": 0,
     "data": 167,
     "chip": 1
   },
   {
-    "cycle": 464265,
+    "cycle": 460620,
     "addr": 0,
     "data": 1,
     "chip": 1
   },
   {
-    "cycle": 468585,
+    "cycle": 464940,
     "addr": 0,
     "data": 159,
     "chip": 1
   },
   {
-    "cycle": 473925,
+    "cycle": 470280,
     "addr": 0,
     "data": 129,
     "chip": 1
   },
   {
-    "cycle": 474075,
+    "cycle": 470430,
     "addr": 0,
     "data": 1,
     "chip": 1
   },
   {
-    "cycle": 886770,
+    "cycle": 892185,
     "addr": 0,
     "data": 129,
     "chip": 1
   },
   {
-    "cycle": 886920,
+    "cycle": 892335,
     "addr": 0,
     "data": 1,
     "chip": 1
   },
   {
-    "cycle": 182190,
-    "addr": 357,
-    "data": 31,
-    "chip": 0
+    "cycle": 895275,
+    "addr": 0,
+    "data": 159,
+    "chip": 1
   },
   {
-    "cycle": 183555,
+    "cycle": 182535,
     "addr": 361,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 184920,
+    "cycle": 183900,
     "addr": 365,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 186660,
+    "cycle": 185640,
     "addr": 369,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 188025,
+    "cycle": 187005,
     "addr": 373,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 189390,
+    "cycle": 188370,
     "addr": 377,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 190755,
+    "cycle": 189735,
     "addr": 381,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 192495,
+    "cycle": 191475,
     "addr": 385,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 193860,
+    "cycle": 192840,
     "addr": 389,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 195225,
+    "cycle": 194205,
     "addr": 393,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 196590,
+    "cycle": 195570,
     "addr": 397,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 198330,
+    "cycle": 197310,
     "addr": 401,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 199695,
+    "cycle": 198675,
     "addr": 405,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 201060,
+    "cycle": 200040,
     "addr": 409,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 202425,
+    "cycle": 201405,
     "addr": 413,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 203580,
+    "cycle": 202560,
     "addr": 421,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 204255,
+    "cycle": 203235,
     "addr": 417,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 206010,
+    "cycle": 204990,
     "addr": 40,
     "data": 5,
     "chip": 0
   },
   {
-    "cycle": 206580,
+    "cycle": 205560,
     "addr": 40,
     "data": 245,
     "chip": 0
   },
   {
-    "cycle": 207150,
+    "cycle": 206130,
     "addr": 40,
     "data": 5,
     "chip": 0
   },
   {
-    "cycle": 263445,
+    "cycle": 262425,
     "addr": 321,
     "data": 127,
     "chip": 0
   },
   {
-    "cycle": 264810,
+    "cycle": 263790,
     "addr": 325,
     "data": 127,
     "chip": 0
   },
   {
-    "cycle": 266175,
+    "cycle": 265155,
     "addr": 329,
     "data": 127,
     "chip": 0
   },
   {
-    "cycle": 267540,
+    "cycle": 266520,
     "addr": 333,
     "data": 127,
     "chip": 0
   },
   {
-    "cycle": 269280,
+    "cycle": 268260,
     "addr": 337,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 270645,
+    "cycle": 269625,
     "addr": 341,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 272010,
+    "cycle": 270990,
     "addr": 345,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 273375,
+    "cycle": 272355,
     "addr": 349,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 275115,
+    "cycle": 274095,
     "addr": 353,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 276480,
+    "cycle": 275460,
     "addr": 357,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 277845,
+    "cycle": 276825,
     "addr": 361,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 279210,
+    "cycle": 278190,
     "addr": 365,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 280950,
+    "cycle": 279930,
     "addr": 369,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 282315,
+    "cycle": 281295,
     "addr": 373,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 283680,
+    "cycle": 282660,
     "addr": 377,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 285045,
+    "cycle": 284025,
     "addr": 381,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 286785,
+    "cycle": 285765,
     "addr": 385,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 288150,
+    "cycle": 287130,
     "addr": 389,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 289515,
+    "cycle": 288495,
     "addr": 393,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 290880,
+    "cycle": 289860,
     "addr": 397,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 292620,
+    "cycle": 291600,
     "addr": 401,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 293985,
+    "cycle": 292965,
     "addr": 405,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 295350,
+    "cycle": 294330,
     "addr": 409,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 296715,
+    "cycle": 295695,
     "addr": 413,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 297870,
+    "cycle": 296850,
     "addr": 421,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 298545,
+    "cycle": 297525,
     "addr": 417,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 300300,
+    "cycle": 299280,
     "addr": 40,
     "data": 5,
     "chip": 0
   },
   {
-    "cycle": 300870,
+    "cycle": 299850,
     "addr": 40,
     "data": 245,
     "chip": 0
   },
   {
-    "cycle": 301440,
+    "cycle": 300420,
     "addr": 40,
     "data": 5,
     "chip": 0
   },
   {
-    "cycle": 304545,
+    "cycle": 303525,
     "addr": 433,
     "data": 42,
     "chip": 0
   },
   {
-    "cycle": 306510,
+    "cycle": 305490,
     "addr": 305,
     "data": 49,
     "chip": 0
   },
   {
-    "cycle": 307545,
+    "cycle": 306525,
     "addr": 309,
     "data": 17,
     "chip": 0
   },
   {
-    "cycle": 308580,
+    "cycle": 307560,
     "addr": 313,
     "data": 33,
     "chip": 0
   },
   {
-    "cycle": 309615,
+    "cycle": 308595,
     "addr": 317,
     "data": 1,
     "chip": 0
   },
   {
-    "cycle": 310650,
+    "cycle": 309630,
     "addr": 321,
     "data": 36,
     "chip": 0
   },
   {
-    "cycle": 311685,
+    "cycle": 310665,
     "addr": 325,
     "data": 28,
     "chip": 0
   },
   {
-    "cycle": 312720,
+    "cycle": 311700,
     "addr": 329,
     "data": 26,
     "chip": 0
   },
   {
-    "cycle": 313755,
+    "cycle": 312735,
     "addr": 333,
     "data": 6,
     "chip": 0
   },
   {
-    "cycle": 314790,
+    "cycle": 313770,
     "addr": 337,
     "data": 28,
     "chip": 0
   },
   {
-    "cycle": 315825,
+    "cycle": 314805,
     "addr": 341,
     "data": 30,
     "chip": 0
   },
   {
-    "cycle": 316860,
+    "cycle": 315840,
     "addr": 345,
     "data": 29,
     "chip": 0
   },
   {
-    "cycle": 317895,
+    "cycle": 316875,
     "addr": 349,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 318930,
+    "cycle": 317910,
     "addr": 353,
     "data": 6,
     "chip": 0
   },
   {
-    "cycle": 319965,
+    "cycle": 318945,
     "addr": 357,
     "data": 7,
     "chip": 0
   },
   {
-    "cycle": 321000,
+    "cycle": 319980,
     "addr": 361,
     "data": 5,
     "chip": 0
   },
   {
-    "cycle": 322035,
+    "cycle": 321015,
     "addr": 365,
     "data": 4,
     "chip": 0
   },
   {
-    "cycle": 323070,
+    "cycle": 322050,
     "addr": 369,
     "data": 1,
     "chip": 0
   },
   {
-    "cycle": 324105,
+    "cycle": 323085,
     "addr": 373,
     "data": 2,
     "chip": 0
   },
   {
-    "cycle": 325140,
+    "cycle": 324120,
     "addr": 377,
     "data": 2,
     "chip": 0
   },
   {
-    "cycle": 326175,
+    "cycle": 325155,
     "addr": 381,
     "data": 1,
     "chip": 0
   },
   {
-    "cycle": 327210,
+    "cycle": 326190,
     "addr": 385,
     "data": 26,
     "chip": 0
   },
   {
-    "cycle": 328245,
+    "cycle": 327225,
     "addr": 389,
     "data": 42,
     "chip": 0
   },
   {
-    "cycle": 329280,
+    "cycle": 328260,
     "addr": 393,
     "data": 26,
     "chip": 0
   },
   {
-    "cycle": 330315,
+    "cycle": 329295,
     "addr": 397,
     "data": 30,
     "chip": 0
   },
   {
-    "cycle": 331350,
+    "cycle": 330330,
     "addr": 401,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 332385,
+    "cycle": 331365,
     "addr": 405,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 333420,
+    "cycle": 332400,
     "addr": 409,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 334455,
+    "cycle": 333435,
     "addr": 413,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 350940,
+    "cycle": 349920,
     "addr": 333,
     "data": 6,
     "chip": 0
   },
   {
-    "cycle": 364935,
+    "cycle": 363915,
     "addr": 333,
     "data": 127,
     "chip": 0
   },
   {
-    "cycle": 367425,
+    "cycle": 366405,
     "addr": 437,
     "data": 192,
     "chip": 0
   },
   {
-    "cycle": 380940,
+    "cycle": 379920,
     "addr": 0,
     "data": 255,
     "chip": 1
   },
   {
-    "cycle": 386160,
+    "cycle": 385140,
     "addr": 0,
     "data": 223,
     "chip": 1
   },
   {
-    "cycle": 391380,
+    "cycle": 390360,
     "addr": 0,
     "data": 191,
     "chip": 1
   },
   {
-    "cycle": 396720,
+    "cycle": 395700,
     "addr": 0,
     "data": 167,
     "chip": 1
   },
   {
-    "cycle": 396870,
+    "cycle": 395850,
     "addr": 0,
     "data": 1,
     "chip": 1
   },
   {
-    "cycle": 401190,
+    "cycle": 400170,
     "addr": 0,
     "data": 159,
     "chip": 1
   },
   {
-    "cycle": 406530,
+    "cycle": 405510,
     "addr": 0,
     "data": 129,
     "chip": 1
   },
   {
-    "cycle": 406680,
+    "cycle": 405660,
     "addr": 0,
     "data": 1,
     "chip": 1
   },
   {
-    "cycle": 499095,
+    "cycle": 677895,
+    "addr": 419,
+    "data": 0,
+    "chip": 0
+  },
+  {
+    "cycle": 679650,
+    "addr": 40,
+    "data": 7,
+    "chip": 0
+  },
+  {
+    "cycle": 680220,
+    "addr": 40,
+    "data": 247,
+    "chip": 0
+  },
+  {
+    "cycle": 680790,
+    "addr": 40,
+    "data": 7,
+    "chip": 0
+  },
+  {
+    "cycle": 683280,
+    "addr": 439,
+    "data": 192,
+    "chip": 0
+  },
+  {
+    "cycle": 688545,
+    "addr": 322,
+    "data": 127,
+    "chip": 0
+  },
+  {
+    "cycle": 689910,
+    "addr": 326,
+    "data": 127,
+    "chip": 0
+  },
+  {
+    "cycle": 691275,
+    "addr": 330,
+    "data": 127,
+    "chip": 0
+  },
+  {
+    "cycle": 692640,
+    "addr": 334,
+    "data": 127,
+    "chip": 0
+  },
+  {
+    "cycle": 694380,
+    "addr": 338,
+    "data": 0,
+    "chip": 0
+  },
+  {
+    "cycle": 695745,
+    "addr": 342,
+    "data": 0,
+    "chip": 0
+  },
+  {
+    "cycle": 697110,
+    "addr": 346,
+    "data": 0,
+    "chip": 0
+  },
+  {
+    "cycle": 698475,
+    "addr": 350,
+    "data": 0,
+    "chip": 0
+  },
+  {
+    "cycle": 700215,
+    "addr": 354,
+    "data": 31,
+    "chip": 0
+  },
+  {
+    "cycle": 701580,
+    "addr": 358,
+    "data": 31,
+    "chip": 0
+  },
+  {
+    "cycle": 702945,
+    "addr": 362,
+    "data": 31,
+    "chip": 0
+  },
+  {
+    "cycle": 704310,
+    "addr": 366,
+    "data": 31,
+    "chip": 0
+  },
+  {
+    "cycle": 706050,
+    "addr": 370,
+    "data": 31,
+    "chip": 0
+  },
+  {
+    "cycle": 707415,
+    "addr": 374,
+    "data": 31,
+    "chip": 0
+  },
+  {
+    "cycle": 708780,
+    "addr": 378,
+    "data": 31,
+    "chip": 0
+  },
+  {
+    "cycle": 710145,
+    "addr": 382,
+    "data": 31,
+    "chip": 0
+  },
+  {
+    "cycle": 711885,
+    "addr": 386,
+    "data": 255,
+    "chip": 0
+  },
+  {
+    "cycle": 713250,
+    "addr": 390,
+    "data": 255,
+    "chip": 0
+  },
+  {
+    "cycle": 714615,
+    "addr": 394,
+    "data": 255,
+    "chip": 0
+  },
+  {
+    "cycle": 715980,
+    "addr": 398,
+    "data": 255,
+    "chip": 0
+  },
+  {
+    "cycle": 717720,
+    "addr": 402,
+    "data": 0,
+    "chip": 0
+  },
+  {
+    "cycle": 719085,
+    "addr": 406,
+    "data": 0,
+    "chip": 0
+  },
+  {
+    "cycle": 720450,
+    "addr": 410,
+    "data": 0,
+    "chip": 0
+  },
+  {
+    "cycle": 721815,
+    "addr": 414,
+    "data": 0,
+    "chip": 0
+  },
+  {
+    "cycle": 722970,
+    "addr": 422,
+    "data": 0,
+    "chip": 0
+  },
+  {
+    "cycle": 723645,
+    "addr": 418,
+    "data": 0,
+    "chip": 0
+  },
+  {
+    "cycle": 725400,
+    "addr": 40,
+    "data": 6,
+    "chip": 0
+  },
+  {
+    "cycle": 725970,
+    "addr": 40,
+    "data": 246,
+    "chip": 0
+  },
+  {
+    "cycle": 726540,
+    "addr": 40,
+    "data": 6,
+    "chip": 0
+  },
+  {
+    "cycle": 729030,
+    "addr": 438,
+    "data": 192,
+    "chip": 0
+  },
+  {
+    "cycle": 736275,
+    "addr": 320,
+    "data": 127,
+    "chip": 0
+  },
+  {
+    "cycle": 737640,
+    "addr": 324,
+    "data": 127,
+    "chip": 0
+  },
+  {
+    "cycle": 739005,
+    "addr": 328,
+    "data": 127,
+    "chip": 0
+  },
+  {
+    "cycle": 740370,
+    "addr": 332,
+    "data": 127,
+    "chip": 0
+  },
+  {
+    "cycle": 742110,
+    "addr": 336,
+    "data": 0,
+    "chip": 0
+  },
+  {
+    "cycle": 743475,
+    "addr": 340,
+    "data": 0,
+    "chip": 0
+  },
+  {
+    "cycle": 744840,
+    "addr": 344,
+    "data": 0,
+    "chip": 0
+  },
+  {
+    "cycle": 746205,
+    "addr": 348,
+    "data": 0,
+    "chip": 0
+  },
+  {
+    "cycle": 747945,
+    "addr": 352,
+    "data": 31,
+    "chip": 0
+  },
+  {
+    "cycle": 749310,
     "addr": 356,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 500460,
+    "cycle": 750675,
     "addr": 360,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 501825,
+    "cycle": 752040,
     "addr": 364,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 503565,
+    "cycle": 753780,
     "addr": 368,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 504930,
+    "cycle": 755145,
     "addr": 372,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 506295,
+    "cycle": 756510,
     "addr": 376,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 507660,
+    "cycle": 757875,
     "addr": 380,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 509400,
+    "cycle": 759615,
     "addr": 384,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 510765,
+    "cycle": 760980,
     "addr": 388,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 512130,
+    "cycle": 762345,
     "addr": 392,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 513495,
+    "cycle": 763710,
     "addr": 396,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 515235,
+    "cycle": 765450,
     "addr": 400,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 516600,
+    "cycle": 766815,
     "addr": 404,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 517965,
+    "cycle": 768180,
     "addr": 408,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 519330,
+    "cycle": 769545,
     "addr": 412,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 520485,
+    "cycle": 770700,
     "addr": 420,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 521160,
+    "cycle": 771375,
     "addr": 416,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 522915,
+    "cycle": 773130,
     "addr": 40,
     "data": 4,
     "chip": 0
   },
   {
-    "cycle": 523485,
+    "cycle": 773700,
     "addr": 40,
     "data": 244,
     "chip": 0
   },
   {
-    "cycle": 524055,
+    "cycle": 774270,
     "addr": 40,
     "data": 4,
     "chip": 0
   },
   {
-    "cycle": 526545,
+    "cycle": 776760,
     "addr": 436,
     "data": 192,
     "chip": 0
   },
   {
-    "cycle": 531810,
+    "cycle": 782025,
     "addr": 67,
     "data": 127,
     "chip": 0
   },
   {
-    "cycle": 533175,
+    "cycle": 783390,
     "addr": 71,
     "data": 127,
     "chip": 0
   },
   {
-    "cycle": 534540,
+    "cycle": 784755,
     "addr": 75,
     "data": 127,
     "chip": 0
   },
   {
-    "cycle": 535905,
+    "cycle": 786120,
     "addr": 79,
     "data": 127,
     "chip": 0
   },
   {
-    "cycle": 537645,
+    "cycle": 787860,
     "addr": 83,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 539010,
+    "cycle": 789225,
     "addr": 87,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 540375,
+    "cycle": 790590,
     "addr": 91,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 541740,
+    "cycle": 791955,
     "addr": 95,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 543480,
+    "cycle": 793695,
     "addr": 99,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 544845,
+    "cycle": 795060,
     "addr": 103,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 546210,
+    "cycle": 796425,
     "addr": 107,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 547575,
+    "cycle": 797790,
     "addr": 111,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 549315,
+    "cycle": 799530,
     "addr": 115,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 550680,
+    "cycle": 800895,
     "addr": 119,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 552045,
+    "cycle": 802260,
     "addr": 123,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 553410,
+    "cycle": 803625,
     "addr": 127,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 555150,
+    "cycle": 805365,
     "addr": 131,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 556515,
+    "cycle": 806730,
     "addr": 135,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 557880,
+    "cycle": 808095,
     "addr": 139,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 559245,
+    "cycle": 809460,
     "addr": 143,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 560985,
+    "cycle": 811200,
     "addr": 147,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 562350,
+    "cycle": 812565,
     "addr": 151,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 563715,
+    "cycle": 813930,
     "addr": 155,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 565080,
+    "cycle": 815295,
     "addr": 159,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 566235,
+    "cycle": 816450,
     "addr": 167,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 566910,
+    "cycle": 817125,
     "addr": 163,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 568665,
+    "cycle": 818880,
     "addr": 40,
     "data": 3,
     "chip": 0
   },
   {
-    "cycle": 569235,
+    "cycle": 819450,
     "addr": 40,
     "data": 243,
     "chip": 0
   },
   {
-    "cycle": 569805,
+    "cycle": 820020,
     "addr": 40,
     "data": 3,
     "chip": 0
   },
   {
-    "cycle": 572295,
+    "cycle": 822510,
     "addr": 183,
     "data": 192,
     "chip": 0
   },
   {
-    "cycle": 577560,
+    "cycle": 827775,
     "addr": 66,
     "data": 127,
     "chip": 0
   },
   {
-    "cycle": 578925,
+    "cycle": 829140,
     "addr": 70,
     "data": 127,
     "chip": 0
   },
   {
-    "cycle": 580290,
+    "cycle": 830505,
     "addr": 74,
     "data": 127,
     "chip": 0
   },
   {
-    "cycle": 581655,
+    "cycle": 831870,
     "addr": 78,
     "data": 127,
     "chip": 0
   },
   {
-    "cycle": 583395,
+    "cycle": 833610,
     "addr": 82,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 584760,
+    "cycle": 834975,
     "addr": 86,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 586125,
+    "cycle": 836340,
     "addr": 90,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 587490,
+    "cycle": 837705,
     "addr": 94,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 589230,
+    "cycle": 839445,
     "addr": 98,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 590595,
+    "cycle": 840810,
     "addr": 102,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 591960,
+    "cycle": 842175,
     "addr": 106,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 593325,
+    "cycle": 843540,
     "addr": 110,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 595065,
+    "cycle": 845280,
     "addr": 114,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 596430,
+    "cycle": 846645,
     "addr": 118,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 597795,
+    "cycle": 848010,
     "addr": 122,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 599160,
+    "cycle": 849375,
     "addr": 126,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 600900,
+    "cycle": 851115,
     "addr": 130,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 602265,
+    "cycle": 852480,
     "addr": 134,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 603630,
+    "cycle": 853845,
     "addr": 138,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 604995,
+    "cycle": 855210,
     "addr": 142,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 606735,
+    "cycle": 856950,
     "addr": 146,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 608100,
+    "cycle": 858315,
     "addr": 150,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 609465,
+    "cycle": 859680,
     "addr": 154,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 610830,
+    "cycle": 861045,
     "addr": 158,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 611985,
+    "cycle": 862200,
     "addr": 166,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 612660,
+    "cycle": 862875,
     "addr": 162,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 614415,
+    "cycle": 864630,
     "addr": 40,
     "data": 2,
     "chip": 0
   },
   {
-    "cycle": 614985,
+    "cycle": 865200,
     "addr": 40,
     "data": 242,
     "chip": 0
   },
   {
-    "cycle": 615555,
+    "cycle": 865770,
     "addr": 40,
     "data": 2,
     "chip": 0
   },
   {
-    "cycle": 618045,
+    "cycle": 868260,
     "addr": 182,
     "data": 192,
     "chip": 0
   },
   {
-    "cycle": 623310,
+    "cycle": 873525,
     "addr": 65,
     "data": 127,
     "chip": 0
   },
   {
-    "cycle": 624675,
+    "cycle": 874890,
     "addr": 69,
     "data": 127,
     "chip": 0
   },
   {
-    "cycle": 626040,
+    "cycle": 876255,
     "addr": 73,
     "data": 127,
     "chip": 0
   },
   {
-    "cycle": 627405,
+    "cycle": 877620,
     "addr": 77,
     "data": 127,
     "chip": 0
   },
   {
-    "cycle": 629145,
+    "cycle": 879360,
     "addr": 81,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 630510,
+    "cycle": 880725,
     "addr": 85,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 631875,
+    "cycle": 882090,
     "addr": 89,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 633240,
+    "cycle": 883455,
     "addr": 93,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 634980,
+    "cycle": 885195,
     "addr": 97,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 636345,
+    "cycle": 886560,
     "addr": 101,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 637710,
+    "cycle": 887925,
     "addr": 105,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 639075,
+    "cycle": 889290,
     "addr": 109,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 640815,
+    "cycle": 891030,
     "addr": 113,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 642180,
+    "cycle": 892395,
     "addr": 117,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 643545,
+    "cycle": 893760,
     "addr": 121,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 644910,
+    "cycle": 895125,
     "addr": 125,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 646650,
-    "addr": 129,
-    "data": 255,
-    "chip": 0
-  },
-  {
-    "cycle": 648015,
-    "addr": 133,
-    "data": 255,
-    "chip": 0
-  },
-  {
-    "cycle": 649380,
-    "addr": 137,
-    "data": 255,
-    "chip": 0
-  },
-  {
-    "cycle": 650745,
-    "addr": 141,
-    "data": 255,
-    "chip": 0
-  },
-  {
-    "cycle": 652485,
-    "addr": 145,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 653850,
-    "addr": 149,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 655215,
-    "addr": 153,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 656580,
-    "addr": 157,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 657735,
-    "addr": 165,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 658410,
-    "addr": 161,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 660165,
-    "addr": 40,
-    "data": 1,
-    "chip": 0
-  },
-  {
-    "cycle": 660735,
-    "addr": 40,
-    "data": 241,
-    "chip": 0
-  },
-  {
-    "cycle": 661305,
-    "addr": 40,
-    "data": 1,
-    "chip": 0
-  },
-  {
-    "cycle": 663795,
-    "addr": 181,
-    "data": 192,
-    "chip": 0
-  },
-  {
-    "cycle": 669060,
-    "addr": 64,
-    "data": 127,
-    "chip": 0
-  },
-  {
-    "cycle": 670425,
-    "addr": 68,
-    "data": 127,
-    "chip": 0
-  },
-  {
-    "cycle": 671790,
+    "cycle": 693975,
     "addr": 72,
-    "data": 127,
+    "data": 38,
     "chip": 0
   },
   {
-    "cycle": 673155,
+    "cycle": 696090,
     "addr": 76,
-    "data": 127,
+    "data": 16,
     "chip": 0
   },
   {
-    "cycle": 674895,
-    "addr": 80,
+    "cycle": 708540,
+    "addr": 73,
+    "data": 43,
+    "chip": 0
+  },
+  {
+    "cycle": 710655,
+    "addr": 77,
+    "data": 21,
+    "chip": 0
+  },
+  {
+    "cycle": 724200,
+    "addr": 78,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 676260,
-    "addr": 84,
+    "cycle": 737745,
+    "addr": 79,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 677625,
-    "addr": 88,
+    "cycle": 751290,
+    "addr": 332,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 678990,
-    "addr": 92,
+    "cycle": 764835,
+    "addr": 333,
+    "data": 16,
+    "chip": 0
+  },
+  {
+    "cycle": 778380,
+    "addr": 334,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 680730,
+    "cycle": 791925,
+    "addr": 335,
+    "data": 0,
+    "chip": 0
+  },
+  {
+    "cycle": 805575,
+    "addr": 0,
+    "data": 255,
+    "chip": 1
+  },
+  {
+    "cycle": 810795,
+    "addr": 0,
+    "data": 223,
+    "chip": 1
+  },
+  {
+    "cycle": 816015,
+    "addr": 0,
+    "data": 191,
+    "chip": 1
+  },
+  {
+    "cycle": 821235,
+    "addr": 0,
+    "data": 159,
+    "chip": 1
+  },
+  {
+    "cycle": 826575,
+    "addr": 0,
+    "data": 129,
+    "chip": 1
+  },
+  {
+    "cycle": 826725,
+    "addr": 0,
+    "data": 1,
+    "chip": 1
+  },
+  {
+    "cycle": 594720,
     "addr": 96,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 682095,
+    "cycle": 596085,
     "addr": 100,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 683460,
+    "cycle": 597450,
     "addr": 104,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 684825,
+    "cycle": 598815,
     "addr": 108,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 686565,
+    "cycle": 600555,
     "addr": 112,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 687930,
+    "cycle": 601920,
     "addr": 116,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 689295,
+    "cycle": 603285,
     "addr": 120,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 690660,
+    "cycle": 604650,
     "addr": 124,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 692400,
+    "cycle": 606390,
     "addr": 128,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 693765,
+    "cycle": 607755,
     "addr": 132,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 695130,
+    "cycle": 609120,
     "addr": 136,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 696495,
+    "cycle": 610485,
     "addr": 140,
     "data": 255,
     "chip": 0
   },
   {
-    "cycle": 698235,
+    "cycle": 612225,
     "addr": 144,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 699600,
+    "cycle": 613590,
     "addr": 148,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 700965,
+    "cycle": 614955,
     "addr": 152,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 702330,
+    "cycle": 616320,
     "addr": 156,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 703485,
+    "cycle": 617475,
     "addr": 164,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 704160,
+    "cycle": 618150,
     "addr": 160,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 705915,
+    "cycle": 619905,
     "addr": 40,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 706485,
+    "cycle": 620475,
     "addr": 40,
     "data": 240,
     "chip": 0
   },
   {
-    "cycle": 707055,
+    "cycle": 621045,
     "addr": 40,
     "data": 0,
     "chip": 0
   },
   {
-    "cycle": 709545,
-    "addr": 180,
-    "data": 192,
+    "cycle": 624150,
+    "addr": 176,
+    "data": 28,
     "chip": 0
   },
   {
-    "cycle": 722385,
-    "addr": 39,
+    "cycle": 626115,
+    "addr": 48,
+    "data": 113,
+    "chip": 0
+  },
+  {
+    "cycle": 627150,
+    "addr": 52,
+    "data": 1,
+    "chip": 0
+  },
+  {
+    "cycle": 628185,
+    "addr": 56,
+    "data": 50,
+    "chip": 0
+  },
+  {
+    "cycle": 629220,
+    "addr": 60,
+    "data": 1,
+    "chip": 0
+  },
+  {
+    "cycle": 630255,
+    "addr": 64,
+    "data": 32,
+    "chip": 0
+  },
+  {
+    "cycle": 631290,
+    "addr": 68,
+    "data": 10,
+    "chip": 0
+  },
+  {
+    "cycle": 632325,
+    "addr": 72,
+    "data": 30,
+    "chip": 0
+  },
+  {
+    "cycle": 633360,
+    "addr": 76,
+    "data": 8,
+    "chip": 0
+  },
+  {
+    "cycle": 634395,
+    "addr": 80,
+    "data": 31,
+    "chip": 0
+  },
+  {
+    "cycle": 635430,
+    "addr": 84,
+    "data": 31,
+    "chip": 0
+  },
+  {
+    "cycle": 636465,
+    "addr": 88,
+    "data": 31,
+    "chip": 0
+  },
+  {
+    "cycle": 637500,
+    "addr": 92,
+    "data": 31,
+    "chip": 0
+  },
+  {
+    "cycle": 638535,
+    "addr": 96,
+    "data": 8,
+    "chip": 0
+  },
+  {
+    "cycle": 639570,
+    "addr": 100,
+    "data": 6,
+    "chip": 0
+  },
+  {
+    "cycle": 640605,
+    "addr": 104,
+    "data": 8,
+    "chip": 0
+  },
+  {
+    "cycle": 641640,
+    "addr": 108,
+    "data": 5,
+    "chip": 0
+  },
+  {
+    "cycle": 642675,
+    "addr": 112,
+    "data": 2,
+    "chip": 0
+  },
+  {
+    "cycle": 643710,
+    "addr": 116,
+    "data": 2,
+    "chip": 0
+  },
+  {
+    "cycle": 644745,
+    "addr": 120,
+    "data": 3,
+    "chip": 0
+  },
+  {
+    "cycle": 645780,
+    "addr": 124,
+    "data": 2,
+    "chip": 0
+  },
+  {
+    "cycle": 646815,
+    "addr": 128,
     "data": 47,
     "chip": 0
   },
   {
-    "cycle": 741600,
-    "addr": 440,
-    "data": 192,
-    "chip": 0
-  },
-  {
-    "cycle": 807975,
-    "addr": 321,
-    "data": 127,
-    "chip": 0
-  },
-  {
-    "cycle": 809340,
-    "addr": 325,
-    "data": 127,
-    "chip": 0
-  },
-  {
-    "cycle": 810705,
-    "addr": 329,
-    "data": 127,
-    "chip": 0
-  },
-  {
-    "cycle": 812070,
-    "addr": 333,
-    "data": 127,
-    "chip": 0
-  },
-  {
-    "cycle": 813810,
-    "addr": 337,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 815175,
-    "addr": 341,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 816540,
-    "addr": 345,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 817905,
-    "addr": 349,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 819645,
-    "addr": 353,
+    "cycle": 647850,
+    "addr": 132,
     "data": 31,
     "chip": 0
   },
   {
-    "cycle": 821010,
-    "addr": 357,
-    "data": 31,
-    "chip": 0
-  },
-  {
-    "cycle": 822375,
-    "addr": 361,
-    "data": 31,
-    "chip": 0
-  },
-  {
-    "cycle": 823740,
-    "addr": 365,
-    "data": 31,
-    "chip": 0
-  },
-  {
-    "cycle": 825480,
-    "addr": 369,
-    "data": 31,
-    "chip": 0
-  },
-  {
-    "cycle": 826845,
-    "addr": 373,
-    "data": 31,
-    "chip": 0
-  },
-  {
-    "cycle": 828210,
-    "addr": 377,
-    "data": 31,
-    "chip": 0
-  },
-  {
-    "cycle": 829575,
-    "addr": 381,
-    "data": 31,
-    "chip": 0
-  },
-  {
-    "cycle": 831315,
-    "addr": 385,
-    "data": 255,
-    "chip": 0
-  },
-  {
-    "cycle": 832680,
-    "addr": 389,
-    "data": 255,
-    "chip": 0
-  },
-  {
-    "cycle": 834045,
-    "addr": 393,
-    "data": 255,
-    "chip": 0
-  },
-  {
-    "cycle": 835410,
-    "addr": 397,
-    "data": 255,
-    "chip": 0
-  },
-  {
-    "cycle": 837150,
-    "addr": 401,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 838515,
-    "addr": 405,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 839880,
-    "addr": 409,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 841245,
-    "addr": 413,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 842400,
-    "addr": 421,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 843075,
-    "addr": 417,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 844830,
-    "addr": 40,
-    "data": 5,
-    "chip": 0
-  },
-  {
-    "cycle": 845400,
-    "addr": 40,
-    "data": 245,
-    "chip": 0
-  },
-  {
-    "cycle": 845970,
-    "addr": 40,
-    "data": 5,
-    "chip": 0
-  },
-  {
-    "cycle": 849075,
-    "addr": 433,
-    "data": 42,
-    "chip": 0
-  },
-  {
-    "cycle": 851040,
-    "addr": 305,
-    "data": 49,
-    "chip": 0
-  },
-  {
-    "cycle": 852075,
-    "addr": 309,
-    "data": 17,
-    "chip": 0
-  },
-  {
-    "cycle": 853110,
-    "addr": 313,
-    "data": 33,
-    "chip": 0
-  },
-  {
-    "cycle": 854145,
-    "addr": 317,
-    "data": 1,
-    "chip": 0
-  },
-  {
-    "cycle": 855180,
-    "addr": 321,
-    "data": 36,
-    "chip": 0
-  },
-  {
-    "cycle": 856215,
-    "addr": 325,
-    "data": 28,
-    "chip": 0
-  },
-  {
-    "cycle": 857250,
-    "addr": 329,
-    "data": 26,
-    "chip": 0
-  },
-  {
-    "cycle": 858285,
-    "addr": 333,
-    "data": 6,
-    "chip": 0
-  },
-  {
-    "cycle": 859320,
-    "addr": 337,
-    "data": 28,
-    "chip": 0
-  },
-  {
-    "cycle": 860355,
-    "addr": 341,
-    "data": 30,
-    "chip": 0
-  },
-  {
-    "cycle": 861390,
-    "addr": 345,
-    "data": 29,
-    "chip": 0
-  },
-  {
-    "cycle": 862425,
-    "addr": 349,
-    "data": 31,
-    "chip": 0
-  },
-  {
-    "cycle": 863460,
-    "addr": 353,
-    "data": 6,
-    "chip": 0
-  },
-  {
-    "cycle": 864495,
-    "addr": 357,
-    "data": 7,
-    "chip": 0
-  },
-  {
-    "cycle": 865530,
-    "addr": 361,
-    "data": 5,
-    "chip": 0
-  },
-  {
-    "cycle": 866565,
-    "addr": 365,
-    "data": 4,
-    "chip": 0
-  },
-  {
-    "cycle": 867600,
-    "addr": 369,
-    "data": 1,
-    "chip": 0
-  },
-  {
-    "cycle": 868635,
-    "addr": 373,
-    "data": 2,
-    "chip": 0
-  },
-  {
-    "cycle": 869670,
-    "addr": 377,
-    "data": 2,
-    "chip": 0
-  },
-  {
-    "cycle": 870705,
-    "addr": 381,
-    "data": 1,
-    "chip": 0
-  },
-  {
-    "cycle": 871740,
-    "addr": 385,
-    "data": 26,
-    "chip": 0
-  },
-  {
-    "cycle": 872775,
-    "addr": 389,
-    "data": 42,
-    "chip": 0
-  },
-  {
-    "cycle": 873810,
-    "addr": 393,
-    "data": 26,
-    "chip": 0
-  },
-  {
-    "cycle": 874845,
-    "addr": 397,
-    "data": 30,
-    "chip": 0
-  },
-  {
-    "cycle": 875880,
-    "addr": 401,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 876915,
-    "addr": 405,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 877950,
-    "addr": 409,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 878985,
-    "addr": 413,
-    "data": 0,
-    "chip": 0
-  },
-  {
-    "cycle": 895470,
-    "addr": 333,
-    "data": 6,
+    "cycle": 648885,
+    "addr": 136,
+    "data": 47,
     "chip": 0
   },
   {

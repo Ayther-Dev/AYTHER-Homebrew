@@ -352,9 +352,12 @@ static void app_step_inner(u16 raw)
 
             if (scn_sm.is_auto && game_frames >= active_scenario->auto_duration_frames)
             {
+                VDPPlane msg_plane = (active_scenario->is_demo != 0u) ? WINDOW : BG_A;
+                u16 row_done = (active_scenario->is_demo != 0u) ? 4u : 12u;
+                u16 row_rep = (active_scenario->is_demo != 0u) ? 5u : 14u;
                 auto_complete_shown = 1u;
-                ui_text_draw(BG_A, TXT_AUTO_DONE, 10u, 12u, PAL0);
-                ui_text_draw(BG_A, TXT_AUTO_REPEAT, 10u, 14u, PAL0);
+                ui_text_draw(msg_plane, TXT_AUTO_DONE, 10u, row_done, PAL0);
+                ui_text_draw(msg_plane, TXT_AUTO_REPEAT, 10u, row_rep, PAL0);
             }
         }
 

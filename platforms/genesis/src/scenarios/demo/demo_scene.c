@@ -274,6 +274,12 @@ static void demo_step(const CoreInputState *input, u32 game_frame)
     sync_public_ram_from_demo();
 }
 
+static void clear_hud_rows(void)
+{
+    ui_text_draw_ascii(WINDOW, "                            ", 2u, 2u, PAL0);
+    ui_text_draw_ascii(WINDOW, "                            ", 2u, 4u, PAL0);
+}
+
 static void demo_draw(void)
 {
     hud_update_score(demo_state.score);
@@ -285,14 +291,16 @@ static void demo_draw(void)
     {
         if (demo_state.outcome == DEMO_OUTCOME_COMPLETE)
         {
+            clear_hud_rows();
             ui_text_draw(WINDOW, TXT_DEMO_COMPLETE, 11u, 1u, PAL0);
-            ui_text_draw(WINDOW, TXT_DEMO_COMPLETE_HINT, 11u, 3u, PAL0);
+            ui_text_draw(WINDOW, TXT_DEMO_COMPLETE_HINT, 11u, 2u, PAL0);
             demo_end_drawn = 1u;
         }
         else if (demo_state.outcome == DEMO_OUTCOME_DEFEAT)
         {
+            clear_hud_rows();
             ui_text_draw(WINDOW, TXT_DEMO_DEFEAT, 15u, 1u, PAL0);
-            ui_text_draw(WINDOW, TXT_DEMO_DEFEAT_HINT, 11u, 3u, PAL0);
+            ui_text_draw(WINDOW, TXT_DEMO_DEFEAT_HINT, 11u, 2u, PAL0);
             demo_end_drawn = 1u;
         }
     }
