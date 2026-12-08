@@ -120,7 +120,7 @@ Evidencia:
      - Frame 36: `sfx1` bloquea FM5 y dispara nota (`audio=330`).
      - Frame 46: al terminar `sfx1`, Echo ejecuta `KillFM` + `RestoreFM` (`audio=73`), devolviendo el instrumento, frecuencia, volumen y paneo de la música al canal **en el frame siguiente**, pero sin re-disparar *key-on* si la nota estaba sostenida.
      - Frame 58: la música vuelve a sonar en FM5 **desde su siguiente nota** (`audio=96`).
-   - **Recomendación para T-0.34 (R):** actualizar CA-07.6.2 a «desde su siguiente nota» (como anticipó S-1).
+   - **Cierre S-1b (T-0.34, aprobado):** actualizado `CA-07.6.2` en `spec.md` y `docs/spec.md` a «desde su siguiente nota» (`CA-07.8` y `CA-07.9` sin cambios).
 
 4. **Silenciar sin detener y quitar el silencio (T-0.31, CA-07.8):**
    - `echo_set_volume(0)` silencia FM y PSG mientras el secuenciador de BGM sigue avanzando en cada ciclo (`audio=9` en frame 86, `audio=6` en frame 96, `audio=9` en frame 106). Al restaurar con `echo_set_volume(0x3F)` en el frame 111, la música suena desde la posición avanzada.

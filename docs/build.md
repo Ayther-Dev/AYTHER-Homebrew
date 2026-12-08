@@ -11,10 +11,8 @@ Este documento describe cómo preparar el entorno reproducible, compilar la ROM 
 
 ### Opción A: Descargar la imagen publicada por digest
 
-> **Nota:** El digest definitivo se registra tras completar la tarea T-0.07 en `ghcr.io/ayther-dev/homebrew-sgdk`.
-
 ```bash
-docker pull ghcr.io/ayther-dev/homebrew-sgdk@sha256:<DIGEST>
+docker pull ghcr.io/ayther-dev/homebrew-sgdk@sha256:9172a6b4a81f440dc972ba1beb9d33526315d0605fd6e0b6d61fcaee0e3151f2
 ```
 
 ### Opción B: Construir la imagen en local
