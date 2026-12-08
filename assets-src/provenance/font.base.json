@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "asset": "font.base",
+  "author": "David Lazarte",
+  "date": "2026-12-08",
+  "tool": "tools/gen_font.py (Python 3.12)",
+  "license": "CC0-1.0",
+  "source": "tools/gen_font.py",
+  "originality": "Original 8x8 bitmap font created from scratch for AYTHER-Homebrew under CC0 1.0."
+}

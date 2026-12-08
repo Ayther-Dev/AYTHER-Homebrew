@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ayther.dev/schemas/resources.v1.json",
+  "title": "AYTHER Homebrew Resources Catalog v1",
+  "type": "object",
+  "required": ["schema_version", "resources"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^1\\.[0-9]+\\.[0-9]+$"
+    },
+    "resources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "domain", "size", "used_in", "content_hash"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "type": {
+            "type": "string",
+            "enum": [
+              "sprite",
+              "metasprite",
+              "tile",
+              "plane",
+              "palette",
+              "music",
+              "sfx",
+              "sample",
+              "font"
+            ]
+          },
+          "domain": {
+            "type": "string",
+            "enum": [
+              "character",
+              "enemy",
+              "background",
+              "hud",
+              "tileset",
+              "title_screen",
+              "music",
+              "sfx",
+              "font"
+            ]
+          },
+          "size": { "type": "string", "minLength": 1 },
+          "used_in": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "content_hash": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    }
+  }
+}

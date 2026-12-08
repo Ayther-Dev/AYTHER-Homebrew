@@ -53,3 +53,34 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Build artifacts
+out/
+build/
+*.bin
+*.lst
+*.sym
+platforms/genesis/out/
+platforms/genesis/src/**/res_*.h
+platforms/genesis/res/*.h
+platforms/genesis/res/*.s
+
+# Host tests / CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Downloaded oracle binaries
+.oracles/
+oracles/
+platforms/genesis/src/boot/sega.s

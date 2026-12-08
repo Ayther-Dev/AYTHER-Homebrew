@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0.0",
+  "description": "VID-11 automatic sequence (idle full-screen display)",
+  "segments": [
+    { "frame": 0, "buttons": [] }
+  ]
+}

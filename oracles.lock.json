@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "gpgx": {
+    "repository": "davidlazarte/Genesis-Plus-GX",
+    "tag": "ayther-abi-1.10-r4",
+    "commit": "7109a7c2c615abd199336a3e25093ccb6bc5b39e",
+    "platform": "windows-x86_64",
+    "artifact": "genesis_plus_gx_libretro_ayther_x64.dll",
+    "url": "https://github.com/davidlazarte/Genesis-Plus-GX/releases/download/ayther-abi-1.10-r4/genesis_plus_gx_libretro_ayther_x64.dll",
+    "sha256": "24fd775669b104d9334890acce5cad094d38eff2dc07c1b6efa139f57a41a446"
+  },
+  "tessera": {
+    "repository": "Ayther-Dev/AYTHER-Tessera",
+    "version": "v0.2.0-rc.12",
+    "platform": "windows-x86_64",
+    "release_archive": {
+      "artifact": "tessera-v0.2.0-rc.12-windows-x86_64.zip",
+      "url": "https://github.com/Ayther-Dev/AYTHER-Tessera/releases/download/v0.2.0-rc.12/tessera-v0.2.0-rc.12-windows-x86_64.zip",
+      "sha256": "9b96d1893d94aacde36fc1ff82f6a8ab070a53d3c2e1fb46f3ac3f5e987fad90"
+    },
+    "artifacts": [
+      {
+        "name": "tessera_diffbench",
+        "artifact": "tessera_diffbench.exe",
+        "url": "",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "published": false
+      },
+      {
+        "name": "tessera_md_run",
+        "artifact": "tessera_md_run.exe",
+        "url": "",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "published": false
+      }
+    ]
+  }
+}

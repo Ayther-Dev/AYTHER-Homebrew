@@ -1,0 +1,240 @@
+{
+  "schema_version": "1.0.0",
+  "map_version": "1.0.0",
+  "block_start": "0xFF0000",
+  "block_size": 256,
+  "variables": [
+    {
+      "name": "game_state",
+      "address": "0xFF0000",
+      "size": 1,
+      "type": "uint8",
+      "access": "ro",
+      "range": { "min": 0, "max": 6 },
+      "rest": 1,
+      "meaning": "Global ROM state",
+      "since": "1.0.0",
+      "enum_values": {
+        "TITLE": 0,
+        "MENU": 1,
+        "TEST": 2,
+        "DEMO_PLAY": 3,
+        "DEMO_PAUSE": 4,
+        "DEMO_COMPLETE": 5,
+        "DEMO_DEFEAT": 6
+      }
+    },
+    {
+      "name": "scenario_id",
+      "address": "0xFF0001",
+      "size": 1,
+      "type": "uint8",
+      "access": "ro",
+      "range": { "min": 0, "max": 255 },
+      "rest": 0,
+      "meaning": "Active scenario ID from catalog (0 = none)",
+      "since": "1.0.0"
+    },
+    {
+      "name": "player_x",
+      "address": "0xFF0002",
+      "size": 2,
+      "type": "int16",
+      "access": "rw",
+      "range": { "min": -32768, "max": 32767 },
+      "rest": 0,
+      "meaning": "Player horizontal position in pixels relative to level origin",
+      "since": "1.0.0"
+    },
+    {
+      "name": "player_y",
+      "address": "0xFF0004",
+      "size": 2,
+      "type": "int16",
+      "access": "rw",
+      "range": { "min": -32768, "max": 32767 },
+      "rest": 0,
+      "meaning": "Player vertical position in pixels relative to level origin",
+      "since": "1.0.0"
+    },
+    {
+      "name": "player_health",
+      "address": "0xFF0006",
+      "size": 1,
+      "type": "uint8",
+      "access": "rw",
+      "range": { "min": 0, "max": 8 },
+      "rest": 8,
+      "meaning": "Player health points (0..8)",
+      "since": "1.0.0"
+    },
+    {
+      "name": "player_action",
+      "address": "0xFF0007",
+      "size": 1,
+      "type": "uint8",
+      "access": "ro",
+      "range": { "min": 0, "max": 6 },
+      "rest": 0,
+      "meaning": "Player action state",
+      "since": "1.0.0",
+      "enum_values": {
+        "IDLE": 0,
+        "WALK": 1,
+        "RUN": 2,
+        "ATTACK": 3,
+        "JUMP": 4,
+        "HIT": 5,
+        "DEATH": 6
+      }
+    },
+    {
+      "name": "player_direction",
+      "address": "0xFF0008",
+      "size": 1,
+      "type": "uint8",
+      "access": "ro",
+      "range": { "min": 0, "max": 1 },
+      "rest": 0,
+      "meaning": "Player facing direction (0 = right, 1 = left)",
+      "since": "1.0.0",
+      "enum_values": {
+        "RIGHT": 0,
+        "LEFT": 1
+      }
+    },
+    {
+      "name": "animation_frame",
+      "address": "0xFF0009",
+      "size": 1,
+      "type": "uint8",
+      "access": "ro",
+      "range": { "min": 0, "max": 255 },
+      "rest": 0,
+      "meaning": "Current pose index in player animation",
+      "since": "1.0.0"
+    },
+    {
+      "name": "enemy_count",
+      "address": "0xFF000A",
+      "size": 1,
+      "type": "uint8",
+      "access": "ro",
+      "range": { "min": 0, "max": 8 },
+      "rest": 0,
+      "meaning": "Number of active enemy entities",
+      "since": "1.0.0"
+    },
+    {
+      "name": "score",
+      "address": "0xFF000C",
+      "size": 4,
+      "type": "uint32",
+      "access": "rw",
+      "range": { "min": 0, "max": 99999999 },
+      "rest": 0,
+      "meaning": "Player score",
+      "since": "1.0.0"
+    },
+    {
+      "name": "rng_seed",
+      "address": "0xFF0010",
+      "size": 4,
+      "type": "uint32",
+      "access": "rw",
+      "range": { "min": 0, "max": 4294967295 },
+      "rest": 0,
+      "meaning": "PRNG state",
+      "since": "1.0.0"
+    },
+    {
+      "name": "frame_counter",
+      "address": "0xFF0014",
+      "size": 4,
+      "type": "uint32",
+      "access": "ro",
+      "range": { "min": 0, "max": 4294967295 },
+      "rest": null,
+      "meaning": "Total frames displayed since power-on (global)",
+      "since": "1.0.0",
+      "global": true
+    },
+    {
+      "name": "game_frames",
+      "address": "0xFF0018",
+      "size": 4,
+      "type": "uint32",
+      "access": "ro",
+      "range": { "min": 0, "max": 4294967295 },
+      "rest": 0,
+      "meaning": "Active scenario frames excluding pause",
+      "since": "1.0.0"
+    },
+    {
+      "name": "lag_frames",
+      "address": "0xFF001C",
+      "size": 2,
+      "type": "uint16",
+      "access": "ro",
+      "range": { "min": 0, "max": 65535 },
+      "rest": 0,
+      "meaning": "Dropped frames in active scenario",
+      "since": "1.0.0"
+    },
+    {
+      "name": "moves_done",
+      "address": "0xFF001E",
+      "size": 1,
+      "type": "uint8",
+      "access": "ro",
+      "range": { "min": 0, "max": 15 },
+      "rest": 0,
+      "meaning": "Completed demo moves bitmask (bit0=walk, bit1=run, bit2=attack, bit3=jump)",
+      "since": "1.0.0"
+    },
+    {
+      "name": "sprite_context",
+      "address": "0xFF001F",
+      "size": 1,
+      "type": "uint8",
+      "access": "ro",
+      "range": { "min": 0, "max": 2 },
+      "rest": 0,
+      "meaning": "SYS-08 resource context (0=none, 1=enemy, 2=decoration)",
+      "since": "1.0.0",
+      "enum_values": {
+        "NONE": 0,
+        "ENEMY": 1,
+        "DECORATION": 2
+      }
+    },
+    {
+      "name": "video_pal",
+      "address": "0xFF0020",
+      "size": 1,
+      "type": "uint8",
+      "access": "ro",
+      "range": { "min": 0, "max": 1 },
+      "rest": null,
+      "meaning": "1 if console reports 50 Hz PAL video (global)",
+      "since": "1.0.0",
+      "global": true
+    },
+    {
+      "name": "language",
+      "address": "0xFF0021",
+      "size": 1,
+      "type": "uint8",
+      "access": "ro",
+      "range": { "min": 0, "max": 1 },
+      "rest": null,
+      "meaning": "Active language: 0=English, 1=Spanish (global)",
+      "since": "1.0.0",
+      "enum_values": {
+        "EN": 0,
+        "ES": 1
+      },
+      "global": true
+    }
+  ]
+}

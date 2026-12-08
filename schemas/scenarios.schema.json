@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ayther.dev/schemas/scenarios.v1.json",
+  "title": "AYTHER Homebrew Scenarios Catalog v1",
+  "type": "object",
+  "required": ["schema_version", "scenarios"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^1\\.[0-9]+\\.[0-9]+$"
+    },
+    "scenarios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "scenario_id",
+          "name_key",
+          "objective",
+          "manual",
+          "seed",
+          "initial_state",
+          "representation",
+          "entry_sequence",
+          "auto_sequence",
+          "control_frames",
+          "covers",
+          "vram_delta"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^(VID|AUD|SYS|DEMO)-[0-9]{2}$" },
+          "scenario_id": { "type": "integer", "minimum": 1 },
+          "name_key": { "type": "string", "minLength": 1 },
+          "objective": { "type": "string", "minLength": 1 },
+          "manual": { "type": "boolean" },
+          "seed": { "type": "string", "pattern": "^0x[0-9A-Fa-f]{1,8}$" },
+          "initial_state": { "type": "string", "minLength": 1 },
+          "representation": { "type": "string", "minLength": 1 },
+          "entry_sequence": { "type": "string", "minLength": 1 },
+          "auto_sequence": { "type": "string", "minLength": 1 },
+          "control_frames": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "integer", "minimum": 0 }
+          },
+          "covers": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "pattern": "^(CA|CL)-[0-9]+(\\.[0-9]+)*$" }
+          },
+          "vram_delta": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

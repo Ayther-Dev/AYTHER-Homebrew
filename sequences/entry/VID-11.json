@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Power-on to VID-11 in auto mode",
+  "segments": [
+    { "frame": 0, "buttons": [], "comment": "Boot and title screen" },
+    { "frame": 40, "buttons": ["start"], "comment": "Enter main menu" },
+    { "frame": 45, "buttons": [] },
+    { "frame": 55, "buttons": ["down"], "comment": "Move to Video Tests" },
+    { "frame": 60, "buttons": [] },
+    { "frame": 70, "buttons": ["a"], "comment": "Open Video Tests list" },
+    { "frame": 75, "buttons": [] },
+    { "frame": 85, "buttons": ["c"], "comment": "Open VID-11 in auto mode" }
+  ]
+}

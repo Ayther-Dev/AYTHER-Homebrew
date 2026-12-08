@@ -1,0 +1,27 @@
+title.heading	AYTHER HOMEBREW
+title.prompt	PULSA START
+pal.warning	PAL no soportado: resultados no válidos
+pal.status	PAL
+menu.title	MENÚ PRINCIPAL
+menu.play	Jugar demo
+menu.video	Pruebas de vídeo
+menu.audio	Pruebas de audio
+menu.system	Pruebas de sistema
+menu.about	Acerca de
+menu.language	Idioma
+list.help	A:Man C:Auto B:Atrás St+A:Salir St+C:Rst
+list.vid11	VID-11 Pantalla completa
+list.demo01	DEMO-01 Partida completa
+list.demo02	DEMO-02 Derrota
+lang.title	IDIOMA
+lang.en	Inglés
+lang.es	Español
+lang.hint	A:Elegir  B:Volver
+about.title	ACERCA DE
+about.desc	ROM de referencia del ecosistema AYTHER
+about.standalone	Funciona de forma independiente
+about.licenses	Código: MIT  Assets: CC0  Echo: Zlib
+about.url	github.com/Ayther-Dev/AYTHER-Homebrew
+about.credits	Autor: David Lazarte
+auto.done	Secuencia completada
+auto.repeat	Pulsa A para repetir
