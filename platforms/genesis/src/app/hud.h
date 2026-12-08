@@ -6,6 +6,9 @@
 /* Initialize shared HUD tiles and draw initial labels on BG_A. */
 void hud_init(u32 initial_score, u8 initial_hp, u8 initial_moves);
 
+/* Initialize shared HUD tiles and draw initial labels on a specific VDP plane. */
+void hud_init_on(u16 plane, u32 initial_score, u8 initial_hp, u8 initial_moves);
+
 /* Update only the score digits that changed (no VRAM fill/copy, CA-06.10.2). */
 void hud_update_score(u32 new_score);
 

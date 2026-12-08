@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Auto sequence for DEMO-01",
+  "segments": [
+    {
+      "frame": 0,
+      "buttons": []
+    },
+    {
+      "frame": 60,
+      "buttons": [
+        "right"
+      ]
+    },
+    {
+      "frame": 90,
+      "buttons": []
+    },
+    {
+      "frame": 120,
+      "buttons": [
+        "right",
+        "c"
+      ]
+    },
+    {
+      "frame": 128,
+      "buttons": []
+    },
+    {
+      "frame": 160,
+      "buttons": [
+        "b"
+      ]
+    },
+    {
+      "frame": 164,
+      "buttons": []
+    },
+    {
+      "frame": 260,
+      "buttons": [
+        "right"
+      ]
+    },
+    {
+      "frame": 290,
+      "buttons": []
+    },
+    {
+      "frame": 335,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 339,
+      "buttons": []
+    },
+    {
+      "frame": 355,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 359,
+      "buttons": []
+    },
+    {
+      "frame": 380,
+      "buttons": [
+        "right"
+      ]
+    },
+    {
+      "frame": 570,
+      "buttons": []
+    },
+    {
+      "frame": 580,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 584,
+      "buttons": []
+    },
+    {
+      "frame": 600,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 604,
+      "buttons": []
+    },
+    {
+      "frame": 620,
+      "buttons": [
+        "right"
+      ]
+    },
+    {
+      "frame": 760,
+      "buttons": []
+    },
+    {
+      "frame": 770,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 774,
+      "buttons": []
+    },
+    {
+      "frame": 790,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 794,
+      "buttons": []
+    },
+    {
+      "frame": 820,
+      "buttons": [
+        "right"
+      ]
+    },
+    {
+      "frame": 940,
+      "buttons": []
+    },
+    {
+      "frame": 1820,
+      "buttons": [
+        "right",
+        "c"
+      ]
+    },
+    {
+      "frame": 1835,
+      "buttons": []
+    }
+  ]
+}

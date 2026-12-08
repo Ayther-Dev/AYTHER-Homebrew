@@ -28,10 +28,12 @@ extern const ScenarioDesc scn_sys05;
 extern const ScenarioDesc scn_sys06;
 extern const ScenarioDesc scn_sys07;
 extern const ScenarioDesc scn_sys08;
+extern const ScenarioDesc scn_demo01;
+extern const ScenarioDesc scn_demo02;
 
 const ScenarioDesc *scenario_registry_get(u16 *count)
 {
-    static ScenarioDesc registry[28];
+    static ScenarioDesc registry[30];
     static u8 initialized = 0u;
 
     if (initialized == 0u)
@@ -64,9 +66,11 @@ const ScenarioDesc *scenario_registry_get(u16 *count)
         registry[25] = scn_sys06;
         registry[26] = scn_sys07;
         registry[27] = scn_sys08;
+        registry[28] = scn_demo01;
+        registry[29] = scn_demo02;
         initialized = 1u;
     }
 
-    *count = 28u;
+    *count = 30u;
     return registry;
 }

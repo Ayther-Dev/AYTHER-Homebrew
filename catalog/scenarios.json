@@ -621,6 +621,65 @@
         "CA-11.2"
       ],
       "vram_delta": false
+    },
+    {
+      "id": "DEMO-01",
+      "scenario_id": 29,
+      "name_key": "list.demo01",
+      "objective": "Full playable demo run defeating 3 enemies, collecting item, and completing all 4 moves",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "Hero at x=48, 8 HP, 0 score, 3 enemies ahead, item at x=1080",
+      "representation": "2-layer parallax level, hero/enemy/item sprites, fixed WINDOW HUD, M-02/M-01+SFX",
+      "entry_sequence": "sequences/entry/DEMO-01.json",
+      "auto_sequence": "sequences/auto/DEMO-01.json",
+      "control_frames": [
+        30,
+        200,
+        425,
+        1200,
+        1840
+      ],
+      "covers": [
+        "CA-10.1",
+        "CA-10.2",
+        "CA-10.2.1",
+        "CA-10.2.2",
+        "CA-10.3",
+        "CA-10.4",
+        "CA-10.5",
+        "CA-10.6",
+        "CA-10.6.1",
+        "CA-10.6.2",
+        "CA-10.9",
+        "CA-10.11",
+        "CA-10.12"
+      ],
+      "vram_delta": false
+    },
+    {
+      "id": "DEMO-02",
+      "scenario_id": 30,
+      "name_key": "list.demo02",
+      "objective": "Auto-only defeat run taking hits until player_health reaches 0 (DEMO_DEFEAT)",
+      "manual": false,
+      "seed": "0x00C0FFEE",
+      "initial_state": "Hero advances into enemy 1 and takes damage until HP=0",
+      "representation": "Hero hit/death pose, SFX-04, and defeat screen with DEMO_DEFEAT",
+      "entry_sequence": "sequences/entry/DEMO-02.json",
+      "auto_sequence": "sequences/auto/DEMO-02.json",
+      "control_frames": [
+        50,
+        420
+      ],
+      "covers": [
+        "CA-02.6",
+        "CA-02.7",
+        "CA-10.7",
+        "CA-10.10",
+        "CA-10.11"
+      ],
+      "vram_delta": false
     }
   ]
 }

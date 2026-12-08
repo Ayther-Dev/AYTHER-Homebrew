@@ -39,3 +39,7 @@ BIN sfx03_esf "sfx03.esf" 2 2 0 NONE
 BIN sfx04_esf "sfx04.esf" 2 2 0 NONE
 BIN sfx05_esf "sfx05.esf" 2 2 0 NONE
 SPRITE spr_enemy "spr_enemy.png" 4 4 NONE 0 NONE NONE 0 NONE
+TILESET ts_level "tile_level.png" NONE NONE
+IMAGE img_level_far "bg_level_far.png" NONE NONE
+IMAGE img_level_near "bg_level_near.png" NONE NONE
+SPRITE spr_item "spr_item.png" 2 2 NONE 0 NONE NONE 0 NONE

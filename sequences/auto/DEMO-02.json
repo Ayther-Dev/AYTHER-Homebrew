@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Auto sequence for DEMO-02",
+  "segments": [
+    {
+      "frame": 0,
+      "buttons": [
+        "right"
+      ]
+    },
+    {
+      "frame": 110,
+      "buttons": []
+    }
+  ]
+}

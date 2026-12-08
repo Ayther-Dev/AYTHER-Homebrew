@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "asset": "tile.level",
+  "author": "David Lazarte",
+  "date": "2026-12-08",
+  "tool": "tools/gen_demo_assets.py (Pillow 11.1.0)",
+  "license": "CC0-1.0",
+  "source": "assets-src/tiles/tile_level.png",
+  "originality": "Original 16-tile level tileset generated deterministically under CC0 1.0."
+}

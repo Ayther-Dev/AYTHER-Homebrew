@@ -11,5 +11,5 @@ Esta lista recoge las verificaciones manuales previas a etiquetar una release y 
 
 ## Recorrido manual en Genesis Plus GX estándar
 
-- [ ] Recorrido completo en inglés (`EN`) y en español (`ES`) por menús, escenarios y escena jugable.
-- [ ] Confirmar ausencia de errores gráficos o de audio frente al oráculo normativo.
+- [ ] Recorrido completo en inglés (`EN`) y en español (`ES`) por menús, escenarios y escena jugable (`CA-01.4`, `CA-02.1`, `CA-02.2`, `CA-02.3`, `CA-02.4`, `CA-02.5`, `CA-03.1`, `CA-03.2`, `CA-03.3`, `CA-03.4`, `CA-03.6`, `CA-03.7`, `CA-03.8`, `CA-05.1`).
+- [ ] Confirmar ausencia de errores gráficos o de audio frente al oráculo normativo (`CA-12.3`, `CA-12.5`, `CA-12.6`, `CL-01`, `CL-03`, `CL-04`, `CL-06`, `CL-10`, `CL-12`, `CL-24`, `CL-25`, `CL-30`, `CL-31`, `CL-32`).

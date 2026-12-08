@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Power-on to DEMO-01 in auto mode",
+  "segments": [
+    {
+      "frame": 0,
+      "buttons": [],
+      "comment": "Boot and title screen"
+    },
+    {
+      "frame": 40,
+      "buttons": [
+        "start"
+      ],
+      "comment": "Enter main menu"
+    },
+    {
+      "frame": 45,
+      "buttons": []
+    },
+    {
+      "frame": 55,
+      "buttons": [
+        "a"
+      ],
+      "comment": "Open Play Demo list (cursor 0)"
+    },
+    {
+      "frame": 60,
+      "buttons": []
+    },
+    {
+      "frame": 75,
+      "buttons": [
+        "c"
+      ],
+      "comment": "Open DEMO-01 in auto mode"
+    }
+  ]
+}
