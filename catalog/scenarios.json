@@ -2,6 +2,225 @@
   "schema_version": "1.0.0",
   "scenarios": [
     {
+      "id": "VID-01",
+      "scenario_id": 1,
+      "name_key": "list.vid01",
+      "objective": "Display all 16 hardware sprite sizes (1x1 to 4x4 tiles)",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "16 hardware sprites arranged in a 4x4 grid",
+      "representation": "16 SAT entries with sizes (1,1)..(4,4) and distinct tile patterns",
+      "entry_sequence": "sequences/entry/VID-01.json",
+      "auto_sequence": "sequences/auto/VID-01.json",
+      "control_frames": [
+        1
+      ],
+      "covers": [
+        "CA-06.1.1",
+        "CA-06.1.2",
+        "CA-06.12",
+        "CA-06.13"
+      ],
+      "vram_delta": false
+    },
+    {
+      "id": "VID-02",
+      "scenario_id": 2,
+      "name_key": "list.vid02",
+      "objective": "Hero metasprite movement and symmetric H-flip orientation",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "Hero metasprite at (144, 96) facing right",
+      "representation": "spr_hero metasprite pieces with symmetric H-flip and unchanged patterns",
+      "entry_sequence": "sequences/entry/VID-02.json",
+      "auto_sequence": "sequences/auto/VID-02.json",
+      "control_frames": [
+        1,
+        45
+      ],
+      "covers": [
+        "CA-06.2.1",
+        "CA-06.2.2",
+        "CA-05.2"
+      ],
+      "vram_delta": false
+    },
+    {
+      "id": "VID-03",
+      "scenario_id": 3,
+      "name_key": "list.vid03",
+      "objective": "Same 2x2 sprite pattern rendered with all 4 palettes",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "4 sprites at y=96 using PAL0..PAL3",
+      "representation": "4 SAT entries sharing one tile_id with palettes 0, 1, 2, 3",
+      "entry_sequence": "sequences/entry/VID-03.json",
+      "auto_sequence": "sequences/auto/VID-03.json",
+      "control_frames": [
+        1
+      ],
+      "covers": [
+        "CA-06.3.1",
+        "CA-06.3.2",
+        "CA-06.12"
+      ],
+      "vram_delta": false
+    },
+    {
+      "id": "VID-04",
+      "scenario_id": 4,
+      "name_key": "list.vid04",
+      "objective": "Same asymmetric sprite without flip, H flip, V flip, and H+V flip",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "4 2x2 sprites at x=64, 128, 192, 256; y=96",
+      "representation": "4 SAT entries sharing one tile_id with H/V flags 00, 10, 01, 11",
+      "entry_sequence": "sequences/entry/VID-04.json",
+      "auto_sequence": "sequences/auto/VID-04.json",
+      "control_frames": [
+        1
+      ],
+      "covers": [
+        "CA-06.4.1",
+        "CA-06.4.2",
+        "CA-06.12"
+      ],
+      "vram_delta": false
+    },
+    {
+      "id": "VID-05",
+      "scenario_id": 5,
+      "name_key": "list.vid05",
+      "objective": "Individual tiles, single repeated tile in VRAM, and 4-step animated tile",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "4 individual tiles, 4x4 repeated tile block, 1 animated tile",
+      "representation": "Repeated tile stored once in VRAM; animated slot updates every 15 frames",
+      "entry_sequence": "sequences/entry/VID-05.json",
+      "auto_sequence": "sequences/auto/VID-05.json",
+      "control_frames": [
+        1,
+        20
+      ],
+      "covers": [
+        "CA-06.5.1",
+        "CA-06.5.2"
+      ],
+      "vram_delta": false
+    },
+    {
+      "id": "VID-06",
+      "scenario_id": 6,
+      "name_key": "list.vid06",
+      "objective": "Independent toggle of BG_A, BG_B, WINDOW, and background-only view",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "BG_A, BG_B, and WINDOW visible with distinguishable tiles",
+      "representation": "3 distinct tile patterns across BG_A, BG_B, and WINDOW",
+      "entry_sequence": "sequences/entry/VID-06.json",
+      "auto_sequence": "sequences/auto/VID-06.json",
+      "control_frames": [
+        1,
+        45
+      ],
+      "covers": [
+        "CA-06.6.1",
+        "CA-06.6.2",
+        "CA-06.6.3",
+        "CL-27",
+        "CA-05.2"
+      ],
+      "vram_delta": false
+    },
+    {
+      "id": "VID-07",
+      "scenario_id": 7,
+      "name_key": "list.vid07",
+      "objective": "H-scroll (plane, 3-speed strip, line), V-scroll (plane, 16px col), wrap",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "Parallax BG_B and foreground grid BG_A in H-scroll plane mode",
+      "representation": "HSCROLL/VSCROLL modes cycling with A and wrapping cleanly",
+      "entry_sequence": "sequences/entry/VID-07.json",
+      "auto_sequence": "sequences/auto/VID-07.json",
+      "control_frames": [
+        1,
+        20,
+        150
+      ],
+      "covers": [
+        "CA-06.7.1",
+        "CA-06.7.2",
+        "CA-06.7.3",
+        "CL-26",
+        "CA-05.2"
+      ],
+      "vram_delta": false
+    },
+    {
+      "id": "VID-08",
+      "scenario_id": 8,
+      "name_key": "list.vid08",
+      "objective": "Same animation played simultaneously at 1, 4, and 8 frames per step",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "3 hero sprites at x=56, 144, 232 at frame 0",
+      "representation": "Each sprite steps when game_frames is a multiple of 1, 4, or 8",
+      "entry_sequence": "sequences/entry/VID-08.json",
+      "auto_sequence": "sequences/auto/VID-08.json",
+      "control_frames": [
+        8,
+        16,
+        24
+      ],
+      "covers": [
+        "CA-06.8.1",
+        "CA-06.8.2"
+      ],
+      "vram_delta": false
+    },
+    {
+      "id": "VID-09",
+      "scenario_id": 9,
+      "name_key": "list.vid09",
+      "objective": "All 8 priority combinations (sprite/BG_A/BG_B) and overlapping SAT order",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "8 labeled priority zones + 2 overlapping sprites",
+      "representation": "10 SAT entries and labeled BG_A/BG_B priority tiles",
+      "entry_sequence": "sequences/entry/VID-09.json",
+      "auto_sequence": "sequences/auto/VID-09.json",
+      "control_frames": [
+        1
+      ],
+      "covers": [
+        "CA-06.9.1",
+        "CA-06.9.2"
+      ],
+      "vram_delta": false
+    },
+    {
+      "id": "VID-10",
+      "scenario_id": 10,
+      "name_key": "list.vid10",
+      "objective": "Shared HUD layout with per-digit VRAM delta on score/health/move updates",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "HUD initialized with score=0100, health=8, moves=0",
+      "representation": "Only changed digit/icon tilemap entries written on update",
+      "entry_sequence": "sequences/entry/VID-10.json",
+      "auto_sequence": "sequences/auto/VID-10.json",
+      "control_frames": [
+        1,
+        11
+      ],
+      "covers": [
+        "CA-06.10.1",
+        "CA-06.10.2"
+      ],
+      "vram_delta": true
+    },
+    {
       "id": "VID-11",
       "scenario_id": 11,
       "name_key": "list.vid11",
@@ -12,8 +231,15 @@
       "representation": "Title tileset and tilemap on BG_B with PAL1; no sprites and no text on BG_A",
       "entry_sequence": "sequences/entry/VID-11.json",
       "auto_sequence": "sequences/auto/VID-11.json",
-      "control_frames": [1],
-      "covers": ["CA-06.11.1", "CA-06.12", "CA-05.4", "CA-05.6"],
+      "control_frames": [
+        1
+      ],
+      "covers": [
+        "CA-06.11.1",
+        "CA-06.12",
+        "CA-05.4",
+        "CA-05.6"
+      ],
       "vram_delta": false
     }
   ]

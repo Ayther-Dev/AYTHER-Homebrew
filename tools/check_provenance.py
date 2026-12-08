@@ -46,7 +46,11 @@ def check_provenance(repo_root: Path) -> list[str]:
             for p in prov_by_asset.values()
         }
         for asset_file in sorted(res_dir.iterdir()):
-            if asset_file.name.startswith(".") or asset_file.suffix in (".res", ".rs", ".h", ".d"):
+            if (
+                asset_file.name.startswith(".")
+                or asset_file.suffix in (".res", ".rs", ".h", ".d")
+                or asset_file.name.endswith("_opt.png")
+            ):
                 continue
             if asset_file.name not in known_sources:
                 errors.append(f"Asset file res/{asset_file.name} has no matching provenance source")

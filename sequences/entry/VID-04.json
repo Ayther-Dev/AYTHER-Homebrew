@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Power-on to VID-04 in auto mode",
+  "segments": [
+    {
+      "frame": 0,
+      "buttons": [],
+      "comment": "Boot and title screen"
+    },
+    {
+      "frame": 40,
+      "buttons": [
+        "start"
+      ],
+      "comment": "Enter main menu"
+    },
+    {
+      "frame": 45,
+      "buttons": []
+    },
+    {
+      "frame": 55,
+      "buttons": [
+        "down"
+      ],
+      "comment": "Move to Video Tests"
+    },
+    {
+      "frame": 60,
+      "buttons": []
+    },
+    {
+      "frame": 70,
+      "buttons": [
+        "a"
+      ],
+      "comment": "Open Video Tests list"
+    },
+    {
+      "frame": 75,
+      "buttons": []
+    },
+    {
+      "frame": 82,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "frame": 85,
+      "buttons": []
+    },
+    {
+      "frame": 89,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "frame": 92,
+      "buttons": []
+    },
+    {
+      "frame": 96,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "frame": 99,
+      "buttons": []
+    },
+    {
+      "frame": 106,
+      "buttons": [
+        "c"
+      ],
+      "comment": "Open scenario in auto mode"
+    }
+  ]
+}

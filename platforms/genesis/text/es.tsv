@@ -25,3 +25,16 @@ about.url	github.com/Ayther-Dev/AYTHER-Homebrew
 about.credits	Autor: David Lazarte
 auto.done	Secuencia completada
 auto.repeat	Pulsa A para repetir
+list.vid01	VID-01 Sprites
+list.vid02	VID-02 Metasprites
+list.vid03	VID-03 Paletas
+list.vid04	VID-04 Inversiones
+list.vid05	VID-05 Tiles
+list.vid06	VID-06 Planos
+list.vid07	VID-07 Scroll
+list.vid08	VID-08 Animación
+list.vid09	VID-09 Prioridad
+list.vid10	VID-10 HUD
+vid.hud.score	PUNTOS
+vid.hud.hp	VIDA
+vid.hud.moves	C K A S

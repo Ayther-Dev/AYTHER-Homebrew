@@ -30,27 +30,9 @@ static const AutoSeqSegment vid11_auto_seq[] = {
     {0u, 0u},
 };
 
-static const ScenarioDesc scenarios[] = {
-    {
-        "VID-11",
-        11u,
-        TXT_LIST_VID11,
-        SCN_SEC_VIDEO,
-        1u,
-        0u,
-        0x00C0FFEEu,
-        vid11_auto_seq,
-        1u,
-        1u,
-        vid11_open,
-        vid11_step,
-        vid11_draw,
-        vid11_close,
-    },
+const ScenarioDesc scn_vid11 = {
+    "VID-11",   11u,         TXT_LIST_VID11, SCN_SEC_VIDEO,
+    1u,         0u,          0x00C0FFEEu,    vid11_auto_seq,
+    1u,         2u,          vid11_open,     vid11_step,
+    vid11_draw, vid11_close,
 };
-
-const ScenarioDesc *scenario_registry_get(u16 *count)
-{
-    *count = (u16)(sizeof(scenarios) / sizeof(scenarios[0]));
-    return scenarios;
-}

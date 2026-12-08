@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "asset": "spr.vid01_2x3",
+  "author": "David Lazarte",
+  "date": "2026-12-08",
+  "tool": "tools/gen_video_assets.py (Pillow 11.1.0)",
+  "license": "CC0-1.0",
+  "source": "assets-src/sprites/spr_vid01_2x3.png",
+  "originality": "Original 16x24 test sprite for VID-01 created from scratch under CC0 1.0."
+}

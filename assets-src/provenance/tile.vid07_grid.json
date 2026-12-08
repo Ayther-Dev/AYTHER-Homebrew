@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "asset": "tile.vid07_grid",
+  "author": "David Lazarte",
+  "date": "2026-12-08",
+  "tool": "tools/gen_video_assets.py (Pillow 11.1.0)",
+  "license": "CC0-1.0",
+  "source": "assets-src/tiles/tile_vid07_grid.png",
+  "originality": "Original 16x16 foreground scroll pattern for VID-07 under CC0 1.0."
+}

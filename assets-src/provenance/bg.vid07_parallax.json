@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "asset": "bg.vid07_parallax",
+  "author": "David Lazarte",
+  "date": "2026-12-08",
+  "tool": "tools/gen_video_assets.py (Pillow 11.1.0)",
+  "license": "CC0-1.0",
+  "source": "assets-src/planes/bg_vid07_parallax.png",
+  "originality": "Original 256x224 3-strip parallax backdrop for VID-07 under CC0 1.0."
+}
