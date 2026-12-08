@@ -38,3 +38,27 @@ list.vid10	VID-10 HUD
 vid.hud.score	PUNTOS
 vid.hud.hp	VIDA
 vid.hud.moves	C K A S
+list.aud01	AUD-01 Musica M-01
+list.aud02	AUD-02 Musica M-02
+list.aud03	AUD-03 Cambio pista
+list.aud04	AUD-04 Paro / Silencio
+list.aud05	AUD-05 SFX PSG
+list.aud06	AUD-06 SFX FM + Corte
+list.aud07	AUD-07 Bucle
+list.aud08	AUD-08 Muestra PCM
+list.aud09	AUD-09 Superposicion
+aud.stat.playing	REPROD.: 
+aud.stat.stopped	DETENIDA:
+aud.stat.muted	SILENC.: 
+aud.track.m01	M-01
+aud.track.m02	M-02
+aud.track.none	----
+aud.hint.aud01	A:REPR M-01  C:PARAR
+aud.hint.aud02	A:REPR M-02  C:PARAR
+aud.hint.aud03	A:M-01  B:M-02  C:PARAR
+aud.hint.aud04	A:M-01 B:M-02 C:SILEN
+aud.hint.aud05	A:SFX-01  B:SFX-02
+aud.hint.aud06	A:SFX-03 B:SFX-04 C:CORTAR
+aud.hint.aud07	BUCLES:
+aud.hint.aud08	A:REPR PCM  C:PARAR
+aud.hint.aud09	A:SFX1 B:SFX3 C:SFX5

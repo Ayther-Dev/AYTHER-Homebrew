@@ -2,9 +2,9 @@
 
 #include <genesis.h>
 
-#include "../../../../third_party/echo/c/echo.h"
 #include "../core/input.h"
 #include "../core/scenario_sm.h"
+#include "../platform/audio_service.h"
 #include "../platform/platform.h"
 #include "../platform/ui_text.h"
 #include "../public_ram/public_ram.h"
@@ -199,6 +199,7 @@ static void open_scenario(const ScenarioDesc *scn, u8 is_auto, u16 current_raw)
     scenario_id = scn->scenario_id;
     current_screen = SCREEN_SCENARIO;
 
+    audio_service_stop_all();
     scn->open(scn->seed);
     if (video_pal != 0u && scn->scenario_id != 11u)
     {
@@ -209,8 +210,7 @@ static void open_scenario(const ScenarioDesc *scn, u8 is_auto, u16 current_raw)
 
 static void close_scenario_to_list(u16 current_raw)
 {
-    echo_stop_bgm();
-    echo_stop_sfx();
+    audio_service_stop_all();
 
     if (active_scenario != NULL && active_scenario->close != NULL)
     {
@@ -230,6 +230,7 @@ static void close_scenario_to_list(u16 current_raw)
     core_input_reset(&menu_input, current_raw);
     current_screen = SCREEN_LIST;
     draw_list_screen();
+    audio_service_play_bgm(CORE_AUDIO_TRACK_M01, 1u);
     platform_resync_vblank();
 }
 
@@ -238,15 +239,17 @@ void app_init(void)
     u16 raw = platform_read_pad1();
 
     ui_text_load_font();
+    audio_service_init();
     core_input_reset(&menu_input, raw);
     current_screen = SCREEN_TITLE;
     menu_cursor = 0u;
     draw_title_screen();
+    audio_service_play_bgm(CORE_AUDIO_TRACK_M01, 1u);
+    audio_service_commit_frame();
 }
 
-void app_step(void)
+static void app_step_inner(u16 raw)
 {
-    u16 raw = platform_read_pad1();
 
     if (current_screen == SCREEN_SCENARIO && active_scenario != NULL)
     {
@@ -414,4 +417,12 @@ void app_step(void)
             draw_menu_screen();
         }
     }
+}
+
+void app_step(void)
+{
+    u16 raw = platform_read_pad1();
+
+    app_step_inner(raw);
+    audio_service_commit_frame();
 }

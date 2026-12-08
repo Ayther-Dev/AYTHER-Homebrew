@@ -281,6 +281,136 @@
         "VID-10"
       ],
       "content_hash": "680c56bf17829905bf9556f55b33a2346caef4c1d15860a20d63a6ea36acd139"
+    },
+    {
+      "id": "inst.fm0",
+      "type": "sample",
+      "domain": "music",
+      "size": "29 bytes",
+      "used_in": [
+        "AUD-01",
+        "AUD-06",
+        "AUD-09"
+      ],
+      "content_hash": "8b397aa93ab6c1022f11e00bbc666125246bedf36b8ada375ed528f14b59f880"
+    },
+    {
+      "id": "inst.fm1",
+      "type": "sample",
+      "domain": "music",
+      "size": "29 bytes",
+      "used_in": [
+        "AUD-02",
+        "AUD-06"
+      ],
+      "content_hash": "ab1eaecfebbe226d2739ad6631d961e9af307b013839df72b801218c68f9c71e"
+    },
+    {
+      "id": "inst.psg0",
+      "type": "sample",
+      "domain": "sfx",
+      "size": "10 bytes",
+      "used_in": [
+        "AUD-01",
+        "AUD-05"
+      ],
+      "content_hash": "2f47fa4ca6db600889ff6b371863b9da6450f74381e38cff933cc043f9d7103f"
+    },
+    {
+      "id": "inst.psg1",
+      "type": "sample",
+      "domain": "sfx",
+      "size": "7 bytes",
+      "used_in": [
+        "AUD-05"
+      ],
+      "content_hash": "f9d69eccafd3cac353743a76dbfc1522cb335812f069528f4d2a72dcabbdd475"
+    },
+    {
+      "id": "inst.pcm0",
+      "type": "sample",
+      "domain": "sfx",
+      "size": "4097 bytes",
+      "used_in": [
+        "AUD-08"
+      ],
+      "content_hash": "9c9d9a69c4af3b4e981b77dac8173a8b91a5bde83db135e02492eb585ca2e344"
+    },
+    {
+      "id": "mus.m01",
+      "type": "music",
+      "domain": "music",
+      "size": "79 bytes",
+      "used_in": [
+        "AUD-01",
+        "AUD-03",
+        "AUD-04",
+        "AUD-07",
+        "AUD-09"
+      ],
+      "content_hash": "e834bfd8726cde1de5329a3022e6bcd2b62540a718adeff34335be34f91a08dd"
+    },
+    {
+      "id": "mus.m02",
+      "type": "music",
+      "domain": "music",
+      "size": "71 bytes",
+      "used_in": [
+        "AUD-02",
+        "AUD-03",
+        "AUD-04"
+      ],
+      "content_hash": "a55c1a0d3de72d63fef062768731e49fcafe0dbd2b3a1bc638aab7ca2c3ace02"
+    },
+    {
+      "id": "sfx.01",
+      "type": "sfx",
+      "domain": "sfx",
+      "size": "10 bytes",
+      "used_in": [
+        "AUD-05"
+      ],
+      "content_hash": "4fb3dfdd4c9bac88ecc6b265d148ea0632e0e964761b4957d61f1c9a9e2ee42b"
+    },
+    {
+      "id": "sfx.02",
+      "type": "sfx",
+      "domain": "sfx",
+      "size": "13 bytes",
+      "used_in": [
+        "AUD-05"
+      ],
+      "content_hash": "057dc7e0512246aef625cfb553c016063aa6aa5dda7eea4de065376b0ade5ced"
+    },
+    {
+      "id": "sfx.03",
+      "type": "sfx",
+      "domain": "sfx",
+      "size": "11 bytes",
+      "used_in": [
+        "AUD-06"
+      ],
+      "content_hash": "573da9589f375b95ad36b06d42f69d54460a9025718cec94f16dbecb9960ec80"
+    },
+    {
+      "id": "sfx.04",
+      "type": "sfx",
+      "domain": "sfx",
+      "size": "11 bytes",
+      "used_in": [
+        "AUD-06"
+      ],
+      "content_hash": "98618cc161e78935f8aea5a18346dd6cbd71a8e220e1d6eaa9815d3e2291b94e"
+    },
+    {
+      "id": "sfx.05",
+      "type": "sfx",
+      "domain": "sfx",
+      "size": "7 bytes",
+      "used_in": [
+        "AUD-08"
+      ],
+      "content_hash": "487c2350670a0fb9f981a359e08d14009604927cdefd4273c87d2c22c5f78256"
     }
   ]
 }

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "id": "sfx.03",
+  "events": [
+    {
+      "type": "lock",
+      "channel": "fm5"
+    },
+    {
+      "type": "instrument",
+      "channel": "fm5",
+      "index": 0
+    },
+    {
+      "type": "volume",
+      "channel": "fm5",
+      "value": 8
+    },
+    {
+      "type": "note_on",
+      "channel": "fm5",
+      "note": "C5"
+    },
+    {
+      "type": "delay",
+      "ticks": 24
+    },
+    {
+      "type": "note_off",
+      "channel": "fm5"
+    },
+    {
+      "type": "stop"
+    }
+  ]
+}

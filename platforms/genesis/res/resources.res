@@ -26,3 +26,15 @@ TILESET ts_vid07_grid "tile_vid07_grid.png" NONE NONE
 SPRITE spr_hero "spr_hero.png" 4 6 NONE 0 NONE NONE 0 NONE
 TILESET ts_hud_health "hud_health.png" NONE NONE
 TILESET ts_hud_icons "hud_icons.png" NONE NONE
+BIN inst_fm0_eif "inst_fm0.eif" 2 2 0 NONE
+BIN inst_fm1_eif "inst_fm1.eif" 2 2 0 NONE
+BIN inst_psg0_eef "inst_psg0.eef" 2 2 0 NONE
+BIN inst_psg1_eef "inst_psg1.eef" 2 2 0 NONE
+BIN inst_pcm0_ewf "inst_pcm0.ewf" 2 2 0 NONE
+BIN m01_esf "m01.esf" 2 2 0 NONE
+BIN m02_esf "m02.esf" 2 2 0 NONE
+BIN sfx01_esf "sfx01.esf" 2 2 0 NONE
+BIN sfx02_esf "sfx02.esf" 2 2 0 NONE
+BIN sfx03_esf "sfx03.esf" 2 2 0 NONE
+BIN sfx04_esf "sfx04.esf" 2 2 0 NONE
+BIN sfx05_esf "sfx05.esf" 2 2 0 NONE

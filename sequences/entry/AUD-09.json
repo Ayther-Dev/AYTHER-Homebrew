@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Power-on to AUD-09 in auto mode",
+  "segments": [
+    {
+      "frame": 0,
+      "buttons": [],
+      "comment": "Boot and title screen"
+    },
+    {
+      "frame": 40,
+      "buttons": [
+        "start"
+      ],
+      "comment": "Enter main menu"
+    },
+    {
+      "frame": 45,
+      "buttons": []
+    },
+    {
+      "frame": 55,
+      "buttons": [
+        "down"
+      ],
+      "comment": "Move to Video Tests"
+    },
+    {
+      "frame": 60,
+      "buttons": []
+    },
+    {
+      "frame": 65,
+      "buttons": [
+        "down"
+      ],
+      "comment": "Move to Audio Tests"
+    },
+    {
+      "frame": 70,
+      "buttons": []
+    },
+    {
+      "frame": 75,
+      "buttons": [
+        "a"
+      ],
+      "comment": "Open Audio Tests list"
+    },
+    {
+      "frame": 80,
+      "buttons": []
+    },
+    {
+      "frame": 90,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "frame": 95,
+      "buttons": []
+    },
+    {
+      "frame": 100,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "frame": 105,
+      "buttons": []
+    },
+    {
+      "frame": 110,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "frame": 115,
+      "buttons": []
+    },
+    {
+      "frame": 120,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "frame": 125,
+      "buttons": []
+    },
+    {
+      "frame": 130,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "frame": 135,
+      "buttons": []
+    },
+    {
+      "frame": 140,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "frame": 145,
+      "buttons": []
+    },
+    {
+      "frame": 150,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "frame": 155,
+      "buttons": []
+    },
+    {
+      "frame": 160,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "frame": 165,
+      "buttons": []
+    },
+    {
+      "frame": 175,
+      "buttons": [
+        "c"
+      ],
+      "comment": "Open AUD-09 in auto mode"
+    }
+  ]
+}

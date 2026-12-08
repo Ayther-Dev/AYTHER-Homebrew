@@ -43,6 +43,8 @@ PSG_CHANNEL_CODES = {
     "psg4": 0x0B,
 }
 
+PCM_CHANNEL_CODE = 0x0C
+
 
 def encode_fm_note(note: str) -> int:
     """Encode a note like 'C4' or 'F#3' into Echo FM note byte (32*oct + 2*semi + 1)."""
@@ -83,7 +85,10 @@ def compile_esf(score: dict) -> bytes:
         kind = ev["type"]
         if kind == "lock":
             ch = ev["channel"]
-            code = FM_CHANNEL_CODES.get(ch, PSG_CHANNEL_CODES.get(ch))
+            if ch == "pcm":
+                code = PCM_CHANNEL_CODE
+            else:
+                code = FM_CHANNEL_CODES.get(ch, PSG_CHANNEL_CODES.get(ch))
             if code is None:
                 raise ValueError(f"Unknown channel: {ch}")
             out.append(0xE0 | code)
@@ -115,11 +120,21 @@ def compile_esf(score: dict) -> bytes:
                     else encode_psg_note(ev["note"])
                 )
                 out.extend([0x00 | PSG_CHANNEL_CODES[ch], note_byte & 0xFF])
+            elif ch == "pcm":
+                inst_byte = (
+                    int(ev["raw"])
+                    if "raw" in ev
+                    else int(ev["instrument"])
+                )
+                out.extend([0x00 | PCM_CHANNEL_CODE, inst_byte & 0xFF])
             else:
                 raise ValueError(f"Unknown channel: {ch}")
         elif kind == "note_off":
             ch = ev["channel"]
-            code = FM_CHANNEL_CODES.get(ch, PSG_CHANNEL_CODES.get(ch))
+            if ch == "pcm":
+                code = PCM_CHANNEL_CODE
+            else:
+                code = FM_CHANNEL_CODES.get(ch, PSG_CHANNEL_CODES.get(ch))
             if code is None:
                 raise ValueError(f"Unknown channel: {ch}")
             out.append(0x10 | code)

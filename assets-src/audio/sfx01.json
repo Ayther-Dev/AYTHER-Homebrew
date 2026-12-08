@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "id": "sfx.01",
+  "events": [
+    {
+      "type": "lock",
+      "channel": "psg4"
+    },
+    {
+      "type": "instrument",
+      "channel": "psg4",
+      "index": 3
+    },
+    {
+      "type": "volume",
+      "channel": "psg4",
+      "value": 0
+    },
+    {
+      "type": "note_on",
+      "channel": "psg4",
+      "raw": 4
+    },
+    {
+      "type": "delay",
+      "ticks": 16
+    },
+    {
+      "type": "note_off",
+      "channel": "psg4"
+    },
+    {
+      "type": "stop"
+    }
+  ]
+}

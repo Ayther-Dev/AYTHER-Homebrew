@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Power-on to AUD-04 in auto mode",
+  "segments": [
+    {
+      "frame": 0,
+      "buttons": [],
+      "comment": "Boot and title screen"
+    },
+    {
+      "frame": 40,
+      "buttons": [
+        "start"
+      ],
+      "comment": "Enter main menu"
+    },
+    {
+      "frame": 45,
+      "buttons": []
+    },
+    {
+      "frame": 55,
+      "buttons": [
+        "down"
+      ],
+      "comment": "Move to Video Tests"
+    },
+    {
+      "frame": 60,
+      "buttons": []
+    },
+    {
+      "frame": 65,
+      "buttons": [
+        "down"
+      ],
+      "comment": "Move to Audio Tests"
+    },
+    {
+      "frame": 70,
+      "buttons": []
+    },
+    {
+      "frame": 75,
+      "buttons": [
+        "a"
+      ],
+      "comment": "Open Audio Tests list"
+    },
+    {
+      "frame": 80,
+      "buttons": []
+    },
+    {
+      "frame": 90,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "frame": 95,
+      "buttons": []
+    },
+    {
+      "frame": 100,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "frame": 105,
+      "buttons": []
+    },
+    {
+      "frame": 110,
+      "buttons": [
+        "down"
+      ]
+    },
+    {
+      "frame": 115,
+      "buttons": []
+    },
+    {
+      "frame": 125,
+      "buttons": [
+        "c"
+      ],
+      "comment": "Open AUD-04 in auto mode"
+    }
+  ]
+}
