@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0.0",
+  "id": "mus.m01",
+  "events": [
+    {
+      "type": "instrument",
+      "channel": "fm1",
+      "index": 0
+    },
+    {
+      "type": "instrument",
+      "channel": "fm2",
+      "index": 0
+    },
+    {
+      "type": "instrument",
+      "channel": "fm5",
+      "index": 1
+    },
+    {
+      "type": "instrument",
+      "channel": "psg1",
+      "index": 2
+    },
+    {
+      "type": "instrument",
+      "channel": "psg3",
+      "index": 2
+    },
+    {
+      "type": "volume",
+      "channel": "fm1",
+      "value": 8
+    },
+    {
+      "type": "volume",
+      "channel": "fm2",
+      "value": 12
+    },
+    {
+      "type": "volume",
+      "channel": "fm5",
+      "value": 10
+    },
+    {
+      "type": "volume",
+      "channel": "psg1",
+      "value": 2
+    },
+    {
+      "type": "volume",
+      "channel": "psg3",
+      "value": 2
+    },
+    {
+      "type": "note_on",
+      "channel": "fm1",
+      "note": "C4"
+    },
+    {
+      "type": "note_on",
+      "channel": "psg1",
+      "note": "C5"
+    },
+    {
+      "type": "delay",
+      "ticks": 12
+    },
+    {
+      "type": "note_on",
+      "channel": "fm1",
+      "note": "E4"
+    },
+    {
+      "type": "delay",
+      "ticks": 12
+    },
+    {
+      "type": "note_on",
+      "channel": "fm1",
+      "note": "G4"
+    },
+    {
+      "type": "note_on",
+      "channel": "psg1",
+      "note": "G5"
+    },
+    {
+      "type": "delay",
+      "ticks": 12
+    },
+    {
+      "type": "note_on",
+      "channel": "fm1",
+      "note": "B4"
+    },
+    {
+      "type": "delay",
+      "ticks": 12
+    },
+    {
+      "type": "note_off",
+      "channel": "psg1"
+    },
+    {
+      "type": "loop_start"
+    },
+    {
+      "type": "note_on",
+      "channel": "fm1",
+      "note": "C4"
+    },
+    {
+      "type": "note_on",
+      "channel": "fm2",
+      "note": "E3"
+    },
+    {
+      "type": "note_on",
+      "channel": "fm5",
+      "note": "C3"
+    },
+    {
+      "type": "note_on",
+      "channel": "psg3",
+      "note": "C5"
+    },
+    {
+      "type": "delay",
+      "ticks": 24
+    },
+    {
+      "type": "note_on",
+      "channel": "fm1",
+      "note": "G4"
+    },
+    {
+      "type": "note_on",
+      "channel": "fm2",
+      "note": "B3"
+    },
+    {
+      "type": "note_on",
+      "channel": "fm5",
+      "note": "G2"
+    },
+    {
+      "type": "note_on",
+      "channel": "psg3",
+      "note": "G4"
+    },
+    {
+      "type": "delay",
+      "ticks": 24
+    },
+    {
+      "type": "note_on",
+      "channel": "fm1",
+      "note": "A4"
+    },
+    {
+      "type": "note_on",
+      "channel": "fm2",
+      "note": "C4"
+    },
+    {
+      "type": "note_on",
+      "channel": "fm5",
+      "note": "A2"
+    },
+    {
+      "type": "note_on",
+      "channel": "psg3",
+      "note": "E5"
+    },
+    {
+      "type": "delay",
+      "ticks": 24
+    },
+    {
+      "type": "note_on",
+      "channel": "fm1",
+      "note": "F4"
+    },
+    {
+      "type": "note_on",
+      "channel": "fm2",
+      "note": "A3"
+    },
+    {
+      "type": "note_on",
+      "channel": "fm5",
+      "note": "F2"
+    },
+    {
+      "type": "note_on",
+      "channel": "psg3",
+      "note": "C5"
+    },
+    {
+      "type": "delay",
+      "ticks": 24
+    },
+    {
+      "type": "loop_end"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "asset": "sfx.02",
+  "author": "David Lazarte",
+  "date": "2026-12-08",
+  "tool": "tools/gen_audio_assets.py",
+  "license": "CC0-1.0",
+  "source": "assets-src/audio/sfx02.esf",
+  "originality": "Original Echo ESF PSG tone SFX-02 under CC0 1.0."
+}

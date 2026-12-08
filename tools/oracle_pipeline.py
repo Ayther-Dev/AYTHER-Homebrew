@@ -119,6 +119,7 @@ def capture_scenario_frame(
     scenario: dict,
     control_frame: int,
     out_dir: Path,
+    prev_control_frame: int = 0,
 ) -> Path:
     """Run scenario in oracle up to control_frame and write all 4.3 artifacts."""
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -162,7 +163,11 @@ def capture_scenario_frame(
             f"1:{vram_bin}",
         ],
     )
-    for rid, target in ((2, cram_bin), (4, vsram_bin), (13, sat_bin), (11, audio_bin)):
+    is_audio_scenario = str(scenario.get("id", "")).startswith("AUD-")
+    region_ids = (2, 4, 13) if is_audio_scenario else (2, 4, 13, 11)
+    region_targets = {2: cram_bin, 4: vsram_bin, 13: sat_bin, 11: audio_bin}
+    for rid in region_ids:
+        target = region_targets[rid]
         _run_diffbench(
             diffbench_exe,
             libretro_dll,
@@ -181,7 +186,23 @@ def capture_scenario_frame(
         encoding="utf-8",
     )
 
-    audio_writes = decode_audio_writes(audio_bin.read_bytes())
+    if is_audio_scenario:
+        audio_writes: list[dict] = []
+        start_f = max(1, prev_control_frame + 1)
+        for f in range(start_f, control_frame + 1):
+            _run_diffbench(
+                diffbench_exe,
+                libretro_dll,
+                rom_path,
+                entry_frames + f,
+                pad_script,
+                ["--dump-regions", "--region-out", f"11:{audio_bin}"],
+            )
+            for entry in decode_audio_writes(audio_bin.read_bytes()):
+                entry["frame"] = f
+                audio_writes.append(entry)
+    else:
+        audio_writes = decode_audio_writes(audio_bin.read_bytes())
     (out_dir / "audio.json").write_text(
         json.dumps(audio_writes, indent=2) + "\n",
         encoding="utf-8",
@@ -295,6 +316,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"ERROR: Scenario {args.scenario} not found", file=sys.stderr)
         return 1
 
+    prev_cf = 0
     for cf in scn["control_frames"]:
         target_dir = (
             args.root / "references" / scn["id"] / str(cf)
@@ -309,7 +331,9 @@ def main(argv: list[str] | None = None) -> int:
             scn,
             cf,
             target_dir,
+            prev_control_frame=prev_cf,
         )
+        prev_cf = cf
         if not args.record:
             status, details = compare_against_reference(
                 target_dir,

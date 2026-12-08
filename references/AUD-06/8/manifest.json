@@ -1,0 +1,19 @@
+{
+  "files": {
+    "audio.json": "488225b8611c00b9890579622c25cda7726d63cad4ab85d0ef2d8441cfcafedb",
+    "cram.bin": "7797383b17a355a9325162fa1c2e3ccf9da449c06691b001a33feacfebba16e2",
+    "frame.png": "b772844d1c8cc9aaab5d354ddfc1838a3e47439a2c1781d14e14650463209841",
+    "public_ram.json": "cf34f18cb0f04b151931abc9059b61b33db5f28ad5bd683c1123d90efe4ed813",
+    "sat.bin": "bfe492baf731a0dbf6e1e050f5bc3fe8c1b049383194dcdf82f023bfa409f462",
+    "vram.bin": "f59ac4a01fa28eb3cebb267f10e9619e648830d5f3248f5fd4a0e52a08176f5e",
+    "vsram.bin": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca"
+  },
+  "frame": 8,
+  "oracle": {
+    "commit": "7109a7c2c615abd199336a3e25093ccb6bc5b39e",
+    "name": "genesis_plus_gx",
+    "tag": "ayther-abi-1.10-r4"
+  },
+  "scenario_id": "AUD-06",
+  "schema_version": "1.0.0"
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "id": "sfx.02",
+  "events": [
+    {
+      "type": "lock",
+      "channel": "psg3"
+    },
+    {
+      "type": "instrument",
+      "channel": "psg3",
+      "index": 2
+    },
+    {
+      "type": "volume",
+      "channel": "psg3",
+      "value": 0
+    },
+    {
+      "type": "note_on",
+      "channel": "psg3",
+      "note": "E5"
+    },
+    {
+      "type": "delay",
+      "ticks": 8
+    },
+    {
+      "type": "note_on",
+      "channel": "psg3",
+      "note": "A5"
+    },
+    {
+      "type": "delay",
+      "ticks": 12
+    },
+    {
+      "type": "note_off",
+      "channel": "psg3"
+    },
+    {
+      "type": "stop"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Auto sequence for AUD-04",
+  "segments": [
+    {
+      "frame": 0,
+      "buttons": []
+    },
+    {
+      "frame": 8,
+      "buttons": [
+        "c"
+      ]
+    },
+    {
+      "frame": 11,
+      "buttons": []
+    },
+    {
+      "frame": 16,
+      "buttons": [
+        "b"
+      ]
+    },
+    {
+      "frame": 19,
+      "buttons": []
+    },
+    {
+      "frame": 24,
+      "buttons": [
+        "c"
+      ]
+    },
+    {
+      "frame": 27,
+      "buttons": []
+    }
+  ]
+}

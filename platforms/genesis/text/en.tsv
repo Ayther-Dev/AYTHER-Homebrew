@@ -38,3 +38,27 @@ list.vid10	VID-10 HUD
 vid.hud.score	SCORE
 vid.hud.hp	HP
 vid.hud.moves	W R A J
+list.aud01	AUD-01 Music M-01
+list.aud02	AUD-02 Music M-02
+list.aud03	AUD-03 Switch Track
+list.aud04	AUD-04 Stop / Mute
+list.aud05	AUD-05 PSG SFX
+list.aud06	AUD-06 FM SFX + Cut
+list.aud07	AUD-07 Loop Counter
+list.aud08	AUD-08 PCM Sample
+list.aud09	AUD-09 Overlap M+S
+aud.stat.playing	PLAYING: 
+aud.stat.stopped	STOPPED: 
+aud.stat.muted	MUTED:   
+aud.track.m01	M-01
+aud.track.m02	M-02
+aud.track.none	----
+aud.hint.aud01	A:PLAY M-01  C:STOP
+aud.hint.aud02	A:PLAY M-02  C:STOP
+aud.hint.aud03	A:M-01  B:M-02  C:STOP
+aud.hint.aud04	A:M-01 B:M-02 C:MUTE
+aud.hint.aud05	A:SFX-01  B:SFX-02
+aud.hint.aud06	A:SFX-03 B:SFX-04 C:CUT
+aud.hint.aud07	LOOPS:
+aud.hint.aud08	A:PLAY PCM  C:STOP
+aud.hint.aud09	A:SFX1 B:SFX3 C:SFX5

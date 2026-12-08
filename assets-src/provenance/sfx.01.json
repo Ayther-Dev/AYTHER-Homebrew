@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "asset": "sfx.01",
+  "author": "David Lazarte",
+  "date": "2026-12-08",
+  "tool": "tools/gen_audio_assets.py",
+  "license": "CC0-1.0",
+  "source": "assets-src/audio/sfx01.esf",
+  "originality": "Original Echo ESF PSG noise SFX-01 under CC0 1.0."
+}

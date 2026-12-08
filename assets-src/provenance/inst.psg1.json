@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "asset": "inst.psg1",
+  "author": "David Lazarte",
+  "date": "2026-12-08",
+  "tool": "tools/gen_audio_assets.py",
+  "license": "CC0-1.0",
+  "source": "assets-src/audio/instruments/inst_psg1.eef",
+  "originality": "Original PSG noise envelope (EEF) generated deterministically under CC0 1.0."
+}

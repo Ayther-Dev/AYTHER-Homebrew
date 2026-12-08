@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "id": "sfx.05",
+  "events": [
+    {
+      "type": "lock",
+      "channel": "pcm"
+    },
+    {
+      "type": "note_on",
+      "channel": "pcm",
+      "instrument": 4
+    },
+    {
+      "type": "delay",
+      "ticks": 24
+    },
+    {
+      "type": "note_off",
+      "channel": "pcm"
+    },
+    {
+      "type": "stop"
+    }
+  ]
+}
