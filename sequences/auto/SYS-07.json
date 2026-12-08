@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Auto sequence for SYS-07",
+  "segments": [
+    {
+      "frame": 0,
+      "buttons": []
+    }
+  ]
+}

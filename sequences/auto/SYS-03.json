@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Auto sequence for SYS-03",
+  "segments": [
+    {
+      "frame": 0,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 2,
+      "buttons": []
+    },
+    {
+      "frame": 4,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 6,
+      "buttons": []
+    },
+    {
+      "frame": 8,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 10,
+      "buttons": []
+    },
+    {
+      "frame": 12,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 14,
+      "buttons": []
+    },
+    {
+      "frame": 16,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 18,
+      "buttons": []
+    },
+    {
+      "frame": 20,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 22,
+      "buttons": []
+    },
+    {
+      "frame": 24,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 26,
+      "buttons": []
+    },
+    {
+      "frame": 28,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 30,
+      "buttons": []
+    },
+    {
+      "frame": 32,
+      "buttons": [
+        "b"
+      ]
+    },
+    {
+      "frame": 34,
+      "buttons": []
+    },
+    {
+      "frame": 36,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 38,
+      "buttons": []
+    }
+  ]
+}

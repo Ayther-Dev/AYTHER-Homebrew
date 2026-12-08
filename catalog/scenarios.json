@@ -436,6 +436,193 @@
         "CA-07.14"
       ],
       "vram_delta": false
+    },
+    {
+      "id": "SYS-01",
+      "scenario_id": 21,
+      "name_key": "list.sys01",
+      "objective": "Display real-time controller 1 state including simultaneous L+R and Start",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "All 8 inputs OFF; exit hint START+A visible",
+      "representation": "8 real-time button indicators and exit hint on BG_A",
+      "entry_sequence": "sequences/entry/SYS-01.json",
+      "auto_sequence": "sequences/auto/SYS-01.json",
+      "control_frames": [
+        8,
+        18
+      ],
+      "covers": [
+        "CA-08.1.1",
+        "CA-08.1.2",
+        "CL-02"
+      ],
+      "vram_delta": false
+    },
+    {
+      "id": "SYS-02",
+      "scenario_id": 22,
+      "name_key": "list.sys02",
+      "objective": "Display all 18 public RAM variables and allow bounded RW editing",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "18 public variables listed with RW/RO flags",
+      "representation": "Table of 18 variables, permissions, and live decimal values",
+      "entry_sequence": "sequences/entry/SYS-02.json",
+      "auto_sequence": "sequences/auto/SYS-02.json",
+      "control_frames": [
+        2,
+        26
+      ],
+      "covers": [
+        "CA-08.2.1",
+        "CA-08.2.2",
+        "CA-09.7",
+        "CL-14",
+        "CL-15",
+        "CL-16"
+      ],
+      "vram_delta": false
+    },
+    {
+      "id": "SYS-03",
+      "scenario_id": 23,
+      "name_key": "list.sys03",
+      "objective": "Spawn, move, flip, and delete up to 8 enemy entities, rejecting the 9th",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "0 entities active; spawns 8, moves/flips, rejects 9th",
+      "representation": "8 spr.enemy sprites, enemy_count=8, MAX 8 REACHED notice, lag_frames=0",
+      "entry_sequence": "sequences/entry/SYS-03.json",
+      "auto_sequence": "sequences/auto/SYS-03.json",
+      "control_frames": [
+        10,
+        39
+      ],
+      "covers": [
+        "CA-08.3.1",
+        "CA-08.3.2",
+        "CA-08.3.3",
+        "CL-13",
+        "RNF-03",
+        "RNF-11"
+      ],
+      "vram_delta": false
+    },
+    {
+      "id": "SYS-04",
+      "scenario_id": 24,
+      "name_key": "list.sys04",
+      "objective": "Cycle through all 7 game_state values with distinct name and background color",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "game_state=0 (TITLE), cycles through 0..6 while scenario_id=24",
+      "representation": "State name on BG_A and distinct backdrop color per state",
+      "entry_sequence": "sequences/entry/SYS-04.json",
+      "auto_sequence": "sequences/auto/SYS-04.json",
+      "control_frames": [
+        1,
+        8,
+        14,
+        20,
+        26,
+        32,
+        38
+      ],
+      "covers": [
+        "CA-08.4.1",
+        "CA-09.5"
+      ],
+      "vram_delta": false
+    },
+    {
+      "id": "SYS-05",
+      "scenario_id": 25,
+      "name_key": "list.sys05",
+      "objective": "Display frame_counter, game_frames, and lag_frames with simulated pause",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "Counters active; simulated pause freezes game_frames from 10..26",
+      "representation": "Live 8-digit counters for frame_counter, game_frames, and lag_frames",
+      "entry_sequence": "sequences/entry/SYS-05.json",
+      "auto_sequence": "sequences/auto/SYS-05.json",
+      "control_frames": [
+        6,
+        15,
+        24
+      ],
+      "covers": [
+        "CA-08.5.1",
+        "CA-08.5.2",
+        "CA-08.5.3"
+      ],
+      "vram_delta": false
+    },
+    {
+      "id": "SYS-06",
+      "scenario_id": 26,
+      "name_key": "list.sys06",
+      "objective": "Execute deterministic PRNG sequence and display non-global CRC-32 signature",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "Runs 16 PRNG steps with 0x00C0FFEE then with 0x12345678",
+      "representation": "Hex SEED and CRC32 signature on BG_A",
+      "entry_sequence": "sequences/entry/SYS-06.json",
+      "auto_sequence": "sequences/auto/SYS-06.json",
+      "control_frames": [
+        20,
+        50
+      ],
+      "covers": [
+        "CA-08.6.1",
+        "CA-08.6.2",
+        "CA-05.5"
+      ],
+      "vram_delta": false
+    },
+    {
+      "id": "SYS-07",
+      "scenario_id": 27,
+      "name_key": "list.sys07",
+      "objective": "Render per-frame moving sprite, counter, and alternating audio notes",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "Sprite moves 4px/frame, counter increments, SFX-02/SFX-03 alternate",
+      "representation": "Moving spr.hero, 5-digit counter, and alternating Echo SFX writes",
+      "entry_sequence": "sequences/entry/SYS-07.json",
+      "auto_sequence": "sequences/auto/SYS-07.json",
+      "control_frames": [
+        5,
+        15,
+        25
+      ],
+      "covers": [
+        "CA-08.7.1",
+        "CL-17"
+      ],
+      "vram_delta": false
+    },
+    {
+      "id": "SYS-08",
+      "scenario_id": 28,
+      "name_key": "list.sys08",
+      "objective": "Display spr.enemy in enemy (enemy_count=1) and decor (enemy_count=0) contexts",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "Starts in enemy context (0), toggles to decor context (1) at frame 10",
+      "representation": "spr.enemy sprite, sprite_context label, and enemy_count on BG_A",
+      "entry_sequence": "sequences/entry/SYS-08.json",
+      "auto_sequence": "sequences/auto/SYS-08.json",
+      "control_frames": [
+        5,
+        15
+      ],
+      "covers": [
+        "CA-08.8.1",
+        "CA-08.8.2",
+        "CA-11.2"
+      ],
+      "vram_delta": false
     }
   ]
 }

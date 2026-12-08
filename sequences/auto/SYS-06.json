@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Auto sequence for SYS-06",
+  "segments": [
+    {
+      "frame": 0,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 3,
+      "buttons": []
+    },
+    {
+      "frame": 24,
+      "buttons": [
+        "b"
+      ]
+    },
+    {
+      "frame": 27,
+      "buttons": []
+    },
+    {
+      "frame": 30,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 33,
+      "buttons": []
+    }
+  ]
+}

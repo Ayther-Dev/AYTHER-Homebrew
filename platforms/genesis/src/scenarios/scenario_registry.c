@@ -20,10 +20,18 @@ extern const ScenarioDesc scn_aud06;
 extern const ScenarioDesc scn_aud07;
 extern const ScenarioDesc scn_aud08;
 extern const ScenarioDesc scn_aud09;
+extern const ScenarioDesc scn_sys01;
+extern const ScenarioDesc scn_sys02;
+extern const ScenarioDesc scn_sys03;
+extern const ScenarioDesc scn_sys04;
+extern const ScenarioDesc scn_sys05;
+extern const ScenarioDesc scn_sys06;
+extern const ScenarioDesc scn_sys07;
+extern const ScenarioDesc scn_sys08;
 
 const ScenarioDesc *scenario_registry_get(u16 *count)
 {
-    static ScenarioDesc registry[20];
+    static ScenarioDesc registry[28];
     static u8 initialized = 0u;
 
     if (initialized == 0u)
@@ -48,9 +56,17 @@ const ScenarioDesc *scenario_registry_get(u16 *count)
         registry[17] = scn_aud07;
         registry[18] = scn_aud08;
         registry[19] = scn_aud09;
+        registry[20] = scn_sys01;
+        registry[21] = scn_sys02;
+        registry[22] = scn_sys03;
+        registry[23] = scn_sys04;
+        registry[24] = scn_sys05;
+        registry[25] = scn_sys06;
+        registry[26] = scn_sys07;
+        registry[27] = scn_sys08;
         initialized = 1u;
     }
 
-    *count = 20u;
+    *count = 28u;
     return registry;
 }

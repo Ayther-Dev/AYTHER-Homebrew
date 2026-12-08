@@ -1,0 +1,35 @@
+{
+  "animation_frame": 0,
+  "enemy_count": 0,
+  "frame_counter": 172,
+  "game_frames": 50,
+  "game_state": {
+    "label": "TEST",
+    "value": 2
+  },
+  "lag_frames": 0,
+  "language": {
+    "label": "EN",
+    "value": 0
+  },
+  "moves_done": 16,
+  "player_action": {
+    "label": "IDLE",
+    "value": 0
+  },
+  "player_direction": {
+    "label": "RIGHT",
+    "value": 0
+  },
+  "player_health": 8,
+  "player_x": 200,
+  "player_y": 8,
+  "rng_seed": 305419896,
+  "scenario_id": 26,
+  "score": 472,
+  "sprite_context": {
+    "label": "NONE",
+    "value": 0
+  },
+  "video_pal": 0
+}

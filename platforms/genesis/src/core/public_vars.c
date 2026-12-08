@@ -1,4 +1,5 @@
 #include "public_vars.h"
+#include "crc32.h"
 #include "scenario_sm.h"
 
 void core_public_vars_reset_scenario(CorePublicRam *ram, uint32_t scenario_seed)
@@ -43,4 +44,44 @@ void core_public_vars_sanitize(CorePublicRam *ram, const CorePublicRam *shadow_r
     ram->sprite_context = shadow_ro->sprite_context;
     ram->video_pal = shadow_ro->video_pal;
     ram->language = shadow_ro->language;
+}
+
+static void put_be16(uint8_t *dst, uint16_t v)
+{
+    dst[0] = (uint8_t)((v >> 8u) & 0xFFu);
+    dst[1] = (uint8_t)(v & 0xFFu);
+}
+
+static void put_be32(uint8_t *dst, uint32_t v)
+{
+    dst[0] = (uint8_t)((v >> 24u) & 0xFFu);
+    dst[1] = (uint8_t)((v >> 16u) & 0xFFu);
+    dst[2] = (uint8_t)((v >> 8u) & 0xFFu);
+    dst[3] = (uint8_t)(v & 0xFFu);
+}
+
+uint32_t core_public_vars_crc32(const CorePublicRam *ram)
+{
+    uint8_t buf[21];
+
+    if (!ram)
+    {
+        return 0u;
+    }
+
+    buf[0] = ram->game_state;
+    buf[1] = ram->scenario_id;
+    put_be16(&buf[2], (uint16_t)ram->player_x);
+    put_be16(&buf[4], (uint16_t)ram->player_y);
+    buf[6] = ram->player_health;
+    buf[7] = ram->player_action;
+    buf[8] = ram->player_direction;
+    buf[9] = ram->animation_frame;
+    buf[10] = ram->enemy_count;
+    put_be32(&buf[11], ram->score);
+    put_be32(&buf[15], ram->rng_seed);
+    buf[19] = ram->moves_done;
+    buf[20] = ram->sprite_context;
+
+    return core_crc32(buf, (uint32_t)sizeof(buf));
 }

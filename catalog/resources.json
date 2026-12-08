@@ -411,6 +411,17 @@
         "AUD-08"
       ],
       "content_hash": "487c2350670a0fb9f981a359e08d14009604927cdefd4273c87d2c22c5f78256"
+    },
+    {
+      "id": "spr.enemy",
+      "type": "metasprite",
+      "domain": "enemy",
+      "size": "32x32 px, 6 poses",
+      "used_in": [
+        "SYS-03",
+        "SYS-08"
+      ],
+      "content_hash": "17c2abcd6a899c42c86edec0a7316f6f5d8d7ac0ded1e1b3a64e426e7647c207"
     }
   ]
 }

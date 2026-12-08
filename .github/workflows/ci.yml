@@ -41,6 +41,7 @@ jobs:
             platforms/genesis/src/scenarios/*.c \
             platforms/genesis/src/scenarios/video/*.c \
             platforms/genesis/src/scenarios/audio/*.c \
+            platforms/genesis/src/scenarios/system/*.c \
             tests/host/*.c
 
       - name: Static analysis (cppcheck)

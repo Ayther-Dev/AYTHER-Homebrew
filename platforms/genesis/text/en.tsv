@@ -62,3 +62,15 @@ aud.hint.aud06	A:SFX-03 B:SFX-04 C:CUT
 aud.hint.aud07	LOOPS:
 aud.hint.aud08	A:PLAY PCM  C:STOP
 aud.hint.aud09	A:SFX1 B:SFX3 C:SFX5
+list.sys01	SYS-01 Input Test
+list.sys02	SYS-02 Memory Test
+list.sys03	SYS-03 Entity Test
+list.sys04	SYS-04 Game State
+list.sys05	SYS-05 Frame Counter
+list.sys06	SYS-06 Determinism
+list.sys07	SYS-07 Save State
+list.sys08	SYS-08 Context Test
+sys.exit.hint	START+A:EXIT
+sys.max8	MAX 8 REACHED!
+sys.ctx.enemy	CTX:ENEMY
+sys.ctx.decor	CTX:DECOR
