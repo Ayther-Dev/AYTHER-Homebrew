@@ -49,6 +49,9 @@ jobs:
           cmake --build build/host
           ctest --test-dir build/host --output-on-failure
 
+      - name: Build ROM for symbol & header tests
+        run: make -C platforms/genesis
+
       - name: Python checks, schemas, provenance, texts, and coverage
         run: |
           python3 -m venv /tmp/venv
@@ -88,7 +91,7 @@ jobs:
           python3 -m tools.check_map_compat
           python3 -m tools.check_rom_size --report-out rom-usage.md
 
-      - uses: actions/upload-artifact@ea165f8d65b6e75b59b007038b456f90c7f5548f # v4.6.2
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: rom-usage
           path: rom-usage.md
@@ -115,7 +118,7 @@ jobs:
         run: |
           echo "# Tessera Oracle Report" > tessera-report.md
           echo "Pending published tessera_md_run binary (see docs/spikes.md S-4)." >> tessera-report.md
-      - uses: actions/upload-artifact@ea165f8d65b6e75b59b007038b456f90c7f5548f # v4.6.2
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: tessera-report
           path: tessera-report.md

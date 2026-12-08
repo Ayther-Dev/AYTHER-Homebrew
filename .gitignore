@@ -84,3 +84,6 @@ venv/
 .oracles/
 oracles/
 platforms/genesis/src/boot/sega.s
+
+# Keep reference binary dumps tracked
+!references/**/*.bin
