@@ -38,3 +38,4 @@ BIN sfx02_esf "sfx02.esf" 2 2 0 NONE
 BIN sfx03_esf "sfx03.esf" 2 2 0 NONE
 BIN sfx04_esf "sfx04.esf" 2 2 0 NONE
 BIN sfx05_esf "sfx05.esf" 2 2 0 NONE
+SPRITE spr_enemy "spr_enemy.png" 4 4 NONE 0 NONE NONE 0 NONE

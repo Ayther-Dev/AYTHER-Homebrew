@@ -163,7 +163,8 @@ def capture_scenario_frame(
             f"1:{vram_bin}",
         ],
     )
-    is_audio_scenario = str(scenario.get("id", "")).startswith("AUD-")
+    scn_id = str(scenario.get("id", ""))
+    is_audio_scenario = scn_id.startswith("AUD-") or scn_id == "SYS-07"
     region_ids = (2, 4, 13) if is_audio_scenario else (2, 4, 13, 11)
     region_targets = {2: cram_bin, 4: vsram_bin, 13: sat_bin, 11: audio_bin}
     for rid in region_ids:

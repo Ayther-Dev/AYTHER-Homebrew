@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Auto sequence for SYS-04",
+  "segments": [
+    {
+      "frame": 0,
+      "buttons": []
+    },
+    {
+      "frame": 6,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 8,
+      "buttons": []
+    },
+    {
+      "frame": 12,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 14,
+      "buttons": []
+    },
+    {
+      "frame": 18,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 20,
+      "buttons": []
+    },
+    {
+      "frame": 24,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 26,
+      "buttons": []
+    },
+    {
+      "frame": 30,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 32,
+      "buttons": []
+    },
+    {
+      "frame": 36,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 38,
+      "buttons": []
+    }
+  ]
+}

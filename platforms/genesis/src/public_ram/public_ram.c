@@ -62,3 +62,55 @@ void public_ram_reset_scenario(u32 seed)
     moves_done = 0;
     sprite_context = 0;
 }
+
+void public_ram_sanitize_rw(void)
+{
+    if (player_health > CORE_PLAYER_HEALTH_MAX)
+    {
+        player_health = CORE_PLAYER_HEALTH_MAX;
+    }
+    if (player_action > 6u)
+    {
+        player_action = 6u;
+    }
+    if (player_direction > 1u)
+    {
+        player_direction = 1u;
+    }
+    if (enemy_count > 8u)
+    {
+        enemy_count = 8u;
+    }
+    if (sprite_context > 1u)
+    {
+        sprite_context = 1u;
+    }
+}
+
+void public_ram_to_core(CorePublicRam *out)
+{
+    if (!out)
+    {
+        return;
+    }
+
+    out->game_state = game_state;
+    out->scenario_id = scenario_id;
+    out->player_x = player_x;
+    out->player_y = player_y;
+    out->player_health = player_health;
+    out->player_action = player_action;
+    out->player_direction = player_direction;
+    out->animation_frame = animation_frame;
+    out->enemy_count = enemy_count;
+    out->reserved_pad0 = 0u;
+    out->score = score;
+    out->rng_seed = rng_seed;
+    out->frame_counter = frame_counter;
+    out->game_frames = game_frames;
+    out->lag_frames = lag_frames;
+    out->moves_done = moves_done;
+    out->sprite_context = sprite_context;
+    out->video_pal = video_pal;
+    out->language = language;
+}

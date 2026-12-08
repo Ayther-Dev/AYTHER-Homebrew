@@ -19,6 +19,8 @@
 #define ROM_VERSION_STR "v0.1.0"
 #define TITLE_IMG_TILE_BASE (UI_FONT_TILE_BASE + 128u)
 
+extern u8 sys05_is_sim_paused(void);
+
 typedef enum
 {
     SCREEN_TITLE = 0,
@@ -289,7 +291,10 @@ static void app_step_inner(u16 raw)
         {
             active_scenario->step(active_in, game_frames);
             active_scenario->draw();
-            game_frames = (u32)(game_frames + 1u);
+            if (active_scenario->scenario_id != 25u || sys05_is_sim_paused() == 0u)
+            {
+                game_frames = (u32)(game_frames + 1u);
+            }
 
             if (scn_sm.is_auto && game_frames >= active_scenario->auto_duration_frames)
             {
@@ -299,7 +304,11 @@ static void app_step_inner(u16 raw)
             }
         }
 
-        game_state = (u8)scn_sm.state;
+        public_ram_sanitize_rw();
+        if (active_scenario->scenario_id != 24u)
+        {
+            game_state = (u8)scn_sm.state;
+        }
         scenario_id = active_scenario->scenario_id;
         return;
     }

@@ -2,6 +2,7 @@
 #define AYTHER_PUBLIC_RAM_H
 
 #include <types.h>
+#include "../core/public_vars.h"
 
 extern volatile u8 game_state;
 extern volatile u8 scenario_id;
@@ -27,5 +28,11 @@ void public_ram_init(u8 is_pal);
 
 /* Reset non-global public variables to scenario rest values (CA-09.5). */
 void public_ram_reset_scenario(u32 seed);
+
+/* Clamp RW public variables to their valid ranges (CA-09.7, CL-14). */
+void public_ram_sanitize_rw(void);
+
+/* Capture current public RAM into a CorePublicRam struct (for CRC-32). */
+void public_ram_to_core(CorePublicRam *out);
 
 #endif

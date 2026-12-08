@@ -35,4 +35,7 @@ void core_public_vars_reset_scenario(CorePublicRam *ram, uint32_t scenario_seed)
 /* Clamp rw variables to valid ranges (CA-09.7) and restore ro variables (CA-09.6). */
 void core_public_vars_sanitize(CorePublicRam *ram, const CorePublicRam *shadow_ro);
 
+/* Compute IEEE CRC-32 of non-global public variables (CA-08.6.1). */
+uint32_t core_public_vars_crc32(const CorePublicRam *ram);
+
 #endif

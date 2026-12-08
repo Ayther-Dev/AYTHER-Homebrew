@@ -62,3 +62,15 @@ aud.hint.aud06	A:SFX-03 B:SFX-04 C:CORTAR
 aud.hint.aud07	BUCLES:
 aud.hint.aud08	A:REPR PCM  C:PARAR
 aud.hint.aud09	A:SFX1 B:SFX3 C:SFX5
+list.sys01	SYS-01 Mando
+list.sys02	SYS-02 Memoria
+list.sys03	SYS-03 Entidades
+list.sys04	SYS-04 Estados
+list.sys05	SYS-05 Contadores
+list.sys06	SYS-06 Determinismo
+list.sys07	SYS-07 Save State
+list.sys08	SYS-08 Contexto
+sys.exit.hint	START+A:SALIR
+sys.max8	MAX 8 ALCANZADO!
+sys.ctx.enemy	CTX:ENEMIGO
+sys.ctx.decor	CTX:DECORACION

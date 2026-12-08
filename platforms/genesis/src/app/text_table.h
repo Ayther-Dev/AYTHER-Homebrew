@@ -70,7 +70,19 @@ typedef enum {
     TXT_AUD_HINT_AUD07 = 61,
     TXT_AUD_HINT_AUD08 = 62,
     TXT_AUD_HINT_AUD09 = 63,
-    TXT_COUNT = 64
+    TXT_LIST_SYS01 = 64,
+    TXT_LIST_SYS02 = 65,
+    TXT_LIST_SYS03 = 66,
+    TXT_LIST_SYS04 = 67,
+    TXT_LIST_SYS05 = 68,
+    TXT_LIST_SYS06 = 69,
+    TXT_LIST_SYS07 = 70,
+    TXT_LIST_SYS08 = 71,
+    TXT_SYS_EXIT_HINT = 72,
+    TXT_SYS_MAX8 = 73,
+    TXT_SYS_CTX_ENEMY = 74,
+    TXT_SYS_CTX_DECOR = 75,
+    TXT_COUNT = 76
 } TextId;
 
 const u8 *text_get(TextId id, u8 lang);
