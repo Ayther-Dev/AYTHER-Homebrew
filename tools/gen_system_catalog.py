@@ -92,7 +92,9 @@ SYSTEM_SCENARIOS = [
         "id": "SYS-04",
         "scenario_id": 24,
         "name_key": "list.sys04",
-        "objective": "Cycle through all 7 game_state values with distinct name and background color",
+        "objective": (
+            "Cycle through all 7 game_state values with distinct name and background color"
+        ),
         "manual": True,
         "seed": "0x00C0FFEE",
         "initial_state": "game_state=0 (TITLE), cycles through 0..6 while scenario_id=24",
@@ -177,7 +179,9 @@ SYSTEM_SCENARIOS = [
         "id": "SYS-08",
         "scenario_id": 28,
         "name_key": "list.sys08",
-        "objective": "Display spr.enemy in enemy (enemy_count=1) and decor (enemy_count=0) contexts",
+        "objective": (
+            "Display spr.enemy in enemy (enemy_count=1) and decor (enemy_count=0) contexts"
+        ),
         "manual": True,
         "seed": "0x00C0FFEE",
         "initial_state": "Starts in enemy context (0), toggles to decor context (1) at frame 10",
