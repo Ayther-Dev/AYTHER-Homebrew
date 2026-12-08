@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "asset": "tile.vid05",
+  "author": "David Lazarte",
+  "date": "2026-12-08",
+  "tool": "tools/gen_video_assets.py (Pillow 11.1.0)",
+  "license": "CC0-1.0",
+  "source": "assets-src/tiles/tile_vid05.png",
+  "originality": "Original 9-tile set (individual, repeated, 4-step animated) for VID-05 under CC0 1.0."
+}

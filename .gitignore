@@ -64,6 +64,7 @@ platforms/genesis/out/
 platforms/genesis/src/**/res_*.h
 platforms/genesis/res/*.h
 platforms/genesis/res/*.s
+platforms/genesis/res/*_opt.png
 
 # Host tests / CMake
 CMakeFiles/

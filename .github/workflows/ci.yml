@@ -33,7 +33,10 @@ jobs:
             platforms/genesis/src/public_ram/*.h \
             platforms/genesis/src/app/app.c \
             platforms/genesis/src/app/app.h \
+            platforms/genesis/src/app/hud.c \
+            platforms/genesis/src/app/hud.h \
             platforms/genesis/src/scenarios/*.h \
+            platforms/genesis/src/scenarios/*.c \
             platforms/genesis/src/scenarios/video/*.c \
             tests/host/*.c
 

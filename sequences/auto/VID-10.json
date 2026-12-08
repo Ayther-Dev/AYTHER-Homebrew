@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "description": "VID-10 automatic sequence",
+  "segments": [
+    {
+      "frame": 0,
+      "buttons": []
+    },
+    {
+      "frame": 10,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 12,
+      "buttons": []
+    },
+    {
+      "frame": 20,
+      "buttons": [
+        "b"
+      ]
+    },
+    {
+      "frame": 22,
+      "buttons": []
+    },
+    {
+      "frame": 30,
+      "buttons": [
+        "c"
+      ]
+    },
+    {
+      "frame": 32,
+      "buttons": []
+    }
+  ]
+}

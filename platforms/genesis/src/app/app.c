@@ -139,7 +139,7 @@ static void draw_list_screen(void)
 
     for (i = 0; i < count; i++)
     {
-        u16 row = (u16)(6u + i * 2u);
+        u16 row = (u16)(4u + i);
         ui_text_draw_ascii(BG_A, (i == list_cursor) ? ">" : " ", 2u, row, PAL0);
         ui_text_draw(BG_A, items[i]->name_key, 4u, row, PAL0);
     }

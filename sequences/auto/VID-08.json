@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "description": "VID-08 automatic sequence",
+  "segments": [
+    {
+      "frame": 0,
+      "buttons": []
+    }
+  ]
+}

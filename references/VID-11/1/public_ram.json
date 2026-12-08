@@ -1,8 +1,8 @@
 {
   "animation_frame": 0,
   "enemy_count": 0,
-  "frame_counter": 55,
-  "game_frames": 1,
+  "frame_counter": 123,
+  "game_frames": 0,
   "game_state": {
     "label": "TEST",
     "value": 2

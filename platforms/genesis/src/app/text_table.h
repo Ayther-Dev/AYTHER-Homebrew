@@ -33,7 +33,20 @@ typedef enum {
     TXT_ABOUT_CREDITS = 24,
     TXT_AUTO_DONE = 25,
     TXT_AUTO_REPEAT = 26,
-    TXT_COUNT = 27
+    TXT_LIST_VID01 = 27,
+    TXT_LIST_VID02 = 28,
+    TXT_LIST_VID03 = 29,
+    TXT_LIST_VID04 = 30,
+    TXT_LIST_VID05 = 31,
+    TXT_LIST_VID06 = 32,
+    TXT_LIST_VID07 = 33,
+    TXT_LIST_VID08 = 34,
+    TXT_LIST_VID09 = 35,
+    TXT_LIST_VID10 = 36,
+    TXT_VID_HUD_SCORE = 37,
+    TXT_VID_HUD_HP = 38,
+    TXT_VID_HUD_MOVES = 39,
+    TXT_COUNT = 40
 } TextId;
 
 const u8 *text_get(TextId id, u8 lang);

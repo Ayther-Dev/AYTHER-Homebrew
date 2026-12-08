@@ -10,6 +10,277 @@
         "VID-11"
       ],
       "content_hash": "7830b4563608763f6b94dca62de9f117c2ad33ce8c9e0ef6150d9fa6d6798682"
+    },
+    {
+      "id": "spr.vid01_1x1",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "8x8 px (1x1 tiles)",
+      "used_in": [
+        "VID-01"
+      ],
+      "content_hash": "4583a648bb4fdc5db5911d40713069212d5d68b5b7126d8fb23ab64fc84b0adb"
+    },
+    {
+      "id": "spr.vid01_1x2",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "8x16 px (1x2 tiles)",
+      "used_in": [
+        "VID-01"
+      ],
+      "content_hash": "949180fb5fa19c6583c27670b9ab62baa974c90e4670fb6ed32d8259a2d3c811"
+    },
+    {
+      "id": "spr.vid01_1x3",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "8x24 px (1x3 tiles)",
+      "used_in": [
+        "VID-01"
+      ],
+      "content_hash": "394660664c16f0c33d15050ab40ad5481d7104596d54f973cdd84a5e0f3d5c4c"
+    },
+    {
+      "id": "spr.vid01_1x4",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "8x32 px (1x4 tiles)",
+      "used_in": [
+        "VID-01"
+      ],
+      "content_hash": "3a6d40b4ddc7a69b86db2d3c1e39e8f3ef965ddbd45cf09e7e29ca28f332ba61"
+    },
+    {
+      "id": "spr.vid01_2x1",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "16x8 px (2x1 tiles)",
+      "used_in": [
+        "VID-01"
+      ],
+      "content_hash": "5773739ecfddac5d054e3ae960b6e14a5c4a4feee11ed4700846dd168df41d87"
+    },
+    {
+      "id": "spr.vid01_2x2",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "16x16 px (2x2 tiles)",
+      "used_in": [
+        "VID-01"
+      ],
+      "content_hash": "2d6e19a884470039581f385e7e237222dfcecad9b55a3cd11e6e46fcaa3e877c"
+    },
+    {
+      "id": "spr.vid01_2x3",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "16x24 px (2x3 tiles)",
+      "used_in": [
+        "VID-01"
+      ],
+      "content_hash": "ff8bfb0ea28a44a21fdf957986d4adfe5dc5c6ae46d62ce7168a3487ec55ab2b"
+    },
+    {
+      "id": "spr.vid01_2x4",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "16x32 px (2x4 tiles)",
+      "used_in": [
+        "VID-01"
+      ],
+      "content_hash": "b6eb63600f22d65781a0cce3387de7c08b1da3ea558ea174e05585cdbdab7d99"
+    },
+    {
+      "id": "spr.vid01_3x1",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "24x8 px (3x1 tiles)",
+      "used_in": [
+        "VID-01"
+      ],
+      "content_hash": "366f3ad10e89c34aad8cf56f450798480861fd44e7fa058f9be21938b1f4c8a9"
+    },
+    {
+      "id": "spr.vid01_3x2",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "24x16 px (3x2 tiles)",
+      "used_in": [
+        "VID-01"
+      ],
+      "content_hash": "10ec6f1fd57274569b98cb49b05b9850bf2c302a6f0ad68cdf4dff3c9375bdbf"
+    },
+    {
+      "id": "spr.vid01_3x3",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "24x24 px (3x3 tiles)",
+      "used_in": [
+        "VID-01"
+      ],
+      "content_hash": "c10c7b65eddc6cc0db176f2dcc04c8523440e07f4daa25ffbbf6300ef5e44c10"
+    },
+    {
+      "id": "spr.vid01_3x4",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "24x32 px (3x4 tiles)",
+      "used_in": [
+        "VID-01"
+      ],
+      "content_hash": "b535ffdbd469a7dd437ac3f94311edad220d0fa041dd1b2e7466c8adeb3a5e4d"
+    },
+    {
+      "id": "spr.vid01_4x1",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "32x8 px (4x1 tiles)",
+      "used_in": [
+        "VID-01"
+      ],
+      "content_hash": "9a5b3a1892caa7b8e25d0351ff4fe1fcfd9591b49db8eecbb0e9146cdc52eff0"
+    },
+    {
+      "id": "spr.vid01_4x2",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "32x16 px (4x2 tiles)",
+      "used_in": [
+        "VID-01"
+      ],
+      "content_hash": "0f8832783e8d4040bb6f7d9af6b269f0c0fe95244ffafb1aa0537f60c81af345"
+    },
+    {
+      "id": "spr.vid01_4x3",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "32x24 px (4x3 tiles)",
+      "used_in": [
+        "VID-01"
+      ],
+      "content_hash": "50f17a92eeeef6598dd0f8c8ab786a963eec399363fce2c1c24ed0a9fdcdbd3f"
+    },
+    {
+      "id": "spr.vid01_4x4",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "32x32 px (4x4 tiles)",
+      "used_in": [
+        "VID-01"
+      ],
+      "content_hash": "c631128f43255fcfb26ad35d08d95ad373234e8a5d855d4f939ce8f08b0472c7"
+    },
+    {
+      "id": "spr.vid03_pattern",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "16x16 px (2x2 tiles)",
+      "used_in": [
+        "VID-03"
+      ],
+      "content_hash": "e2a70db6819a9ffa72503c110dc842f0ab9337b7daa55bc286fa11bc4251fb88"
+    },
+    {
+      "id": "spr.vid04_asym",
+      "type": "sprite",
+      "domain": "tileset",
+      "size": "16x16 px (2x2 tiles)",
+      "used_in": [
+        "VID-04"
+      ],
+      "content_hash": "16e129168d1c977e1d936c665784d9eb0671dfbf2a538c154ea752afa4c494e1"
+    },
+    {
+      "id": "tile.vid05",
+      "type": "tile",
+      "domain": "tileset",
+      "size": "72x8 px (9 tiles)",
+      "used_in": [
+        "VID-05"
+      ],
+      "content_hash": "296243c12525a1c62dc03133c09c61f438e94d8b8abe8f4ca516ca44ac7f9686"
+    },
+    {
+      "id": "tile.vid06_b",
+      "type": "tile",
+      "domain": "background",
+      "size": "8x8 px (1 tile)",
+      "used_in": [
+        "VID-06"
+      ],
+      "content_hash": "a5d52125a0f7681aff399873f738e8d32e20af317be7ae31dd7932498df945b7"
+    },
+    {
+      "id": "tile.vid06_a",
+      "type": "tile",
+      "domain": "background",
+      "size": "8x8 px (1 tile)",
+      "used_in": [
+        "VID-06"
+      ],
+      "content_hash": "cc5b49c24e9b8ccbe0b22357236291f5d624738bc0d26d7c3b1f899e6bc2c5fd"
+    },
+    {
+      "id": "tile.vid06_w",
+      "type": "tile",
+      "domain": "background",
+      "size": "8x8 px (1 tile)",
+      "used_in": [
+        "VID-06"
+      ],
+      "content_hash": "cfa22c9c26d07b14ae156acb0f27cf685b08e0c6155c9148ca42e4d78523e2ce"
+    },
+    {
+      "id": "bg.vid07_parallax",
+      "type": "plane",
+      "domain": "background",
+      "size": "256x224 px (32x28 tiles)",
+      "used_in": [
+        "VID-07"
+      ],
+      "content_hash": "2002b3e8a53414f64bb7c463b349775a4eec97a7ac8fb14d2a556d7a510727a4"
+    },
+    {
+      "id": "tile.vid07_grid",
+      "type": "tile",
+      "domain": "background",
+      "size": "16x16 px (4 tiles)",
+      "used_in": [
+        "VID-07"
+      ],
+      "content_hash": "263336903841ed9ad5c486280ef06755a635703c22795365c4ed22cdd4e169cb"
+    },
+    {
+      "id": "spr.hero",
+      "type": "metasprite",
+      "domain": "character",
+      "size": "32x48 px, 12 poses",
+      "used_in": [
+        "VID-02",
+        "VID-10"
+      ],
+      "content_hash": "b5b4ed05b053ba606a5a5bc0e8dc20b646c8e1c2e882765f4c67415c2fa1c340"
+    },
+    {
+      "id": "hud.health",
+      "type": "tile",
+      "domain": "hud",
+      "size": "16x8 px (2 tiles)",
+      "used_in": [
+        "VID-10"
+      ],
+      "content_hash": "52ea76216b2711081d07a7b6bc516b0a321905052321ed8f2ab59651ec7a0888"
+    },
+    {
+      "id": "hud.icons",
+      "type": "tile",
+      "domain": "hud",
+      "size": "16x8 px (2 tiles)",
+      "used_in": [
+        "VID-10"
+      ],
+      "content_hash": "680c56bf17829905bf9556f55b33a2346caef4c1d15860a20d63a6ea36acd139"
     }
   ]
 }

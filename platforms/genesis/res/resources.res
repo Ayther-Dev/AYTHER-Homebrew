@@ -1,1 +1,28 @@
-IMAGE title_img "title_screen.png" NONE
+IMAGE title_img "title_screen.png" NONE NONE
+TILESET ts_vid01_1x1 "spr_vid01_1x1.png" NONE NONE
+TILESET ts_vid01_1x2 "spr_vid01_1x2.png" NONE NONE
+TILESET ts_vid01_1x3 "spr_vid01_1x3.png" NONE NONE
+TILESET ts_vid01_1x4 "spr_vid01_1x4.png" NONE NONE
+TILESET ts_vid01_2x1 "spr_vid01_2x1.png" NONE NONE
+TILESET ts_vid01_2x2 "spr_vid01_2x2.png" NONE NONE
+TILESET ts_vid01_2x3 "spr_vid01_2x3.png" NONE NONE
+TILESET ts_vid01_2x4 "spr_vid01_2x4.png" NONE NONE
+TILESET ts_vid01_3x1 "spr_vid01_3x1.png" NONE NONE
+TILESET ts_vid01_3x2 "spr_vid01_3x2.png" NONE NONE
+TILESET ts_vid01_3x3 "spr_vid01_3x3.png" NONE NONE
+TILESET ts_vid01_3x4 "spr_vid01_3x4.png" NONE NONE
+TILESET ts_vid01_4x1 "spr_vid01_4x1.png" NONE NONE
+TILESET ts_vid01_4x2 "spr_vid01_4x2.png" NONE NONE
+TILESET ts_vid01_4x3 "spr_vid01_4x3.png" NONE NONE
+TILESET ts_vid01_4x4 "spr_vid01_4x4.png" NONE NONE
+TILESET ts_vid03 "spr_vid03.png" NONE NONE
+TILESET ts_vid04 "spr_vid04.png" NONE NONE
+TILESET ts_vid05 "tile_vid05.png" NONE NONE
+TILESET ts_vid06_b "tile_vid06_b.png" NONE NONE
+TILESET ts_vid06_a "tile_vid06_a.png" NONE NONE
+TILESET ts_vid06_w "tile_vid06_w.png" NONE NONE
+IMAGE img_vid07_parallax "bg_vid07_parallax.png" NONE NONE
+TILESET ts_vid07_grid "tile_vid07_grid.png" NONE NONE
+SPRITE spr_hero "spr_hero.png" 4 6 NONE 0 NONE NONE 0 NONE
+TILESET ts_hud_health "hud_health.png" NONE NONE
+TILESET ts_hud_icons "hud_icons.png" NONE NONE

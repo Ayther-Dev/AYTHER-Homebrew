@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "description": "VID-07 automatic sequence",
+  "segments": [
+    {
+      "frame": 0,
+      "buttons": []
+    },
+    {
+      "frame": 15,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 17,
+      "buttons": []
+    },
+    {
+      "frame": 30,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 32,
+      "buttons": []
+    },
+    {
+      "frame": 45,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 47,
+      "buttons": []
+    },
+    {
+      "frame": 60,
+      "buttons": [
+        "a"
+      ]
+    },
+    {
+      "frame": 62,
+      "buttons": []
+    }
+  ]
+}
