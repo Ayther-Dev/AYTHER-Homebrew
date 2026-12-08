@@ -70,9 +70,12 @@ jobs:
       image: ghcr.io/ayther-dev/homebrew-sgdk@sha256:9172a6b4a81f440dc972ba1beb9d33526315d0605fd6e0b6d61fcaee0e3151f2
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
 
       - name: Reproducible double build and SHA-256 check
         run: |
+          git config --global --add safe.directory "$PWD"
           BUILD_HASH="$(git rev-parse --short=8 HEAD)"
           mkdir -p /tmp/build_a /tmp/build_b
           cp -r platforms third_party tools /tmp/build_a/
