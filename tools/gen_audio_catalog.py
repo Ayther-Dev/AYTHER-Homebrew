@@ -68,7 +68,9 @@ AUDIO_SCENARIOS = [
         "manual": True,
         "seed": "0x00C0FFEE",
         "initial_state": "M-01 playing unmuted, muted at 8, switched to M-02 at 16, unmuted at 24",
-        "representation": "Status line transitions PLAYING -> MUTED M-01 -> MUTED M-02 -> PLAYING M-02",
+        "representation": (
+            "Status line transitions PLAYING -> MUTED M-01 -> MUTED M-02 -> PLAYING M-02"
+        ),
         "control_frames": [6, 14, 21, 30],
         "auto_segments": [
             {"frame": 0, "buttons": []},
@@ -200,7 +202,9 @@ def build_entry_sequence(index: int, scn_id: str) -> dict:
         segments.append({"frame": frame, "buttons": ["down"]})
         segments.append({"frame": frame + 5, "buttons": []})
         frame += 10
-    segments.append({"frame": frame + 5, "buttons": ["c"], "comment": f"Open {scn_id} in auto mode"})
+    segments.append(
+        {"frame": frame + 5, "buttons": ["c"], "comment": f"Open {scn_id} in auto mode"}
+    )
     return {
         "schema_version": "1.0.0",
         "description": f"Power-on to {scn_id} in auto mode",

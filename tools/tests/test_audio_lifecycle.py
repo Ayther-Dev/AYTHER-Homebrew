@@ -8,7 +8,6 @@ import tempfile
 from pathlib import Path
 
 import pytest
-
 from tools.decode_public_ram import decode_public_ram
 from tools.oracle_pipeline import decode_audio_writes
 from tools.sequence_conv import sequence_to_pad_script

@@ -241,7 +241,7 @@ def score_sfx03() -> dict:
 
 
 def score_sfx04() -> dict:
-    """SFX-04: FM5 chime B (same channel & 24-tick duration as SFX-03, different note/instrument)."""
+    """SFX-04: FM5 chime B (same channel & 24-tick duration as SFX-03)."""
     return {
         "schema_version": "1.0.0",
         "id": "sfx.04",
@@ -308,16 +308,32 @@ def generate_all(repo_root: Path) -> None:
     prov_dir.mkdir(parents=True, exist_ok=True)
 
     instruments = [
-        ("inst.fm0", "inst_fm0.eif", build_eif_fm0(), "sample", "music", ["AUD-01", "AUD-06", "AUD-09"],
-         "Original 29-byte YM2612 EIF lead instrument generated mathematically under CC0 1.0."),
-        ("inst.fm1", "inst_fm1.eif", build_eif_fm1(), "sample", "music", ["AUD-02", "AUD-06"],
-         "Original 29-byte YM2612 EIF bass/brass instrument generated mathematically under CC0 1.0."),
-        ("inst.psg0", "inst_psg0.eef", build_eef_psg0(), "sample", "sfx", ["AUD-01", "AUD-05"],
-         "Original PSG tone envelope (EEF) generated deterministically under CC0 1.0."),
-        ("inst.psg1", "inst_psg1.eef", build_eef_psg1(), "sample", "sfx", ["AUD-05"],
-         "Original PSG noise envelope (EEF) generated deterministically under CC0 1.0."),
-        ("inst.pcm0", "inst_pcm0.ewf", build_ewf_pcm0(), "sample", "sfx", ["AUD-08"],
-         "Original synthesized 8-bit unsigned mono PCM sample (10250 Hz, 4096 samples) under CC0 1.0."),
+        (
+            "inst.fm0", "inst_fm0.eif", build_eif_fm0(), "sample", "music",
+            ["AUD-01", "AUD-06", "AUD-09"],
+            "Original 29-byte YM2612 EIF lead instrument generated mathematically under CC0 1.0.",
+        ),
+        (
+            "inst.fm1", "inst_fm1.eif", build_eif_fm1(), "sample", "music",
+            ["AUD-02", "AUD-06"],
+            "Original 29-byte YM2612 EIF bass/brass instrument generated mathematically under CC0 1.0.",
+        ),
+        (
+            "inst.psg0", "inst_psg0.eef", build_eef_psg0(), "sample", "sfx",
+            ["AUD-01", "AUD-05"],
+            "Original PSG tone envelope (EEF) generated deterministically under CC0 1.0.",
+        ),
+        (
+            "inst.psg1", "inst_psg1.eef", build_eef_psg1(), "sample", "sfx",
+            ["AUD-05"],
+            "Original PSG noise envelope (EEF) generated deterministically under CC0 1.0.",
+        ),
+        (
+            "inst.pcm0", "inst_pcm0.ewf", build_ewf_pcm0(), "sample", "sfx",
+            ["AUD-08"],
+            "Original synthesized 8-bit unsigned mono PCM sample (10250 Hz, 4096 samples) "
+            "under CC0 1.0.",
+        ),
     ]
 
     catalog_entries: list[dict] = []
@@ -338,8 +354,11 @@ def generate_all(repo_root: Path) -> None:
         )
 
     scores = [
-        ("mus.m01", "m01", score_m01(), "music", "music", ["AUD-01", "AUD-03", "AUD-04", "AUD-07", "AUD-09"],
-         "Original 2-section looping Echo ESF music track M-01 (no FM6) under CC0 1.0."),
+        (
+            "mus.m01", "m01", score_m01(), "music", "music",
+            ["AUD-01", "AUD-03", "AUD-04", "AUD-07", "AUD-09"],
+            "Original 2-section looping Echo ESF music track M-01 (no FM6) under CC0 1.0.",
+        ),
         ("mus.m02", "m02", score_m02(), "music", "music", ["AUD-02", "AUD-03", "AUD-04"],
          "Original 2-section looping Echo ESF music track M-02 (no FM6) under CC0 1.0."),
         ("sfx.01", "sfx01", score_sfx01(), "sfx", "sfx", ["AUD-05"],

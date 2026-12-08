@@ -1,4 +1,4 @@
-"""Tests for deterministic audio assets, SFX-03/04 parity, and SFX-05 PCM bounds (T-2.12, T-2.13)."""
+"""Tests for deterministic audio assets, SFX-03/04 parity, and SFX-05 PCM (T-2.12, T-2.13)."""
 
 from __future__ import annotations
 
