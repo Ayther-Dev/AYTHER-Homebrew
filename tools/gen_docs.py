@@ -13,8 +13,14 @@ def render_memory_map(mem_map: dict) -> str:
         f"- Bloque base: `{mem_map['block_start']}` ({mem_map['block_size']} bytes)",
         f"- Versión de esquema: `{mem_map['schema_version']}`",
         "",
-        "| Nombre | Dirección | Tamaño | Tipo | Acceso | Rango | Reposo | Valores enumerados | Significado |",
-        "| ------ | --------- | ------ | ---- | ------ | ----- | ------ | ------------------ | ----------- |",
+        (
+            "| Nombre | Dirección | Tamaño | Tipo | Acceso | Rango | Reposo | "
+            "Valores enumerados | Significado |"
+        ),
+        (
+            "| ------ | --------- | ------ | ---- | ------ | ----- | ------ | "
+            "------------------ | ----------- |"
+        ),
     ]
     for v in mem_map["variables"]:
         rng = f"`{v['range']['min']}..{v['range']['max']}`"
