@@ -316,7 +316,8 @@ def generate_all(repo_root: Path) -> None:
         (
             "inst.fm1", "inst_fm1.eif", build_eif_fm1(), "sample", "music",
             ["AUD-02", "AUD-06"],
-            "Original 29-byte YM2612 EIF bass/brass instrument generated mathematically under CC0 1.0.",
+            "Original 29-byte YM2612 EIF bass/brass instrument generated mathematically "
+            "under CC0 1.0.",
         ),
         (
             "inst.psg0", "inst_psg0.eef", build_eef_psg0(), "sample", "sfx",
