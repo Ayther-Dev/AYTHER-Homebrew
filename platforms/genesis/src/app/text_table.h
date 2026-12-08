@@ -5,7 +5,8 @@
 
 #define TEXT_END_MARKER 0xFFu
 
-typedef enum {
+typedef enum
+{
     TXT_TITLE_HEADING = 0,
     TXT_TITLE_PROMPT = 1,
     TXT_PAL_WARNING = 2,
@@ -82,7 +83,13 @@ typedef enum {
     TXT_SYS_MAX8 = 73,
     TXT_SYS_CTX_ENEMY = 74,
     TXT_SYS_CTX_DECOR = 75,
-    TXT_COUNT = 76
+    TXT_DEMO_PAUSED = 76,
+    TXT_DEMO_PAUSE_HINT = 77,
+    TXT_DEMO_COMPLETE = 78,
+    TXT_DEMO_COMPLETE_HINT = 79,
+    TXT_DEMO_DEFEAT = 80,
+    TXT_DEMO_DEFEAT_HINT = 81,
+    TXT_COUNT = 82
 } TextId;
 
 const u8 *text_get(TextId id, u8 lang);

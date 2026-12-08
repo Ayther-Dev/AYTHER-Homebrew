@@ -42,6 +42,7 @@ jobs:
             platforms/genesis/src/scenarios/video/*.c \
             platforms/genesis/src/scenarios/audio/*.c \
             platforms/genesis/src/scenarios/system/*.c \
+            platforms/genesis/src/scenarios/demo/*.c \
             tests/host/*.c
 
       - name: Static analysis (cppcheck)
@@ -69,7 +70,7 @@ jobs:
           /tmp/venv/bin/python -m tools.check_provenance
           /tmp/venv/bin/python -m tools.check_audio
           /tmp/venv/bin/python -m tools.gen_text --out-dir /tmp/text_check
-          /tmp/venv/bin/python -m tools.coverage --report-only
+          /tmp/venv/bin/python -m tools.coverage
 
   build:
     name: build

@@ -1,4 +1,8 @@
-"""Tests for deterministic audio assets, SFX-03/04 parity, and SFX-05 PCM (T-2.12, T-2.13)."""
+"""Tests for deterministic audio assets, SFX-03/04 parity, and SFX-05 PCM (T-2.12, T-2.13).
+
+Covers: CA-07.2.1, CA-07.2.2, CA-07.3.1, CA-07.4.1, CA-07.5.1, CA-07.5.2,
+CA-07.7.1, CA-07.7.2, CA-07.8.1, CA-07.9.1, CL-07.
+"""
 
 from __future__ import annotations
 

@@ -74,3 +74,9 @@ sys.exit.hint	START+A:SALIR
 sys.max8	MAX 8 ALCANZADO!
 sys.ctx.enemy	CTX:ENEMIGO
 sys.ctx.decor	CTX:DECORACION
+demo.paused	PAUSA
+demo.pause.hint	START:SEGUIR  START+A:SALIR
+demo.complete	ESCENA COMPLETADA!
+demo.complete.hint	PULSA A PARA MENU
+demo.defeat	DERROTA
+demo.defeat.hint	A:REINTENTAR  B:MENU

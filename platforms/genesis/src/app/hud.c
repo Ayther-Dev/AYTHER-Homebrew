@@ -13,6 +13,7 @@
 #define HUD_MOVES_COL 8u
 #define HUD_MOVES_ROW 4u
 
+static VDPPlane hud_plane = BG_A;
 static u8 prev_digits[6];
 static u8 prev_hp = 0xFFu;
 static u8 prev_moves = 0xFFu;
@@ -27,17 +28,18 @@ static void score_to_digits(u32 val, u8 out_digits[6])
     }
 }
 
-void hud_init(u32 initial_score, u8 initial_hp, u8 initial_moves)
+void hud_init_on(u16 plane, u32 initial_score, u8 initial_hp, u8 initial_moves)
 {
     u8 i;
 
+    hud_plane = (VDPPlane)plane;
     PAL_setPalette(PAL1, title_img.palette->data, CPU);
     VDP_loadTileSet(&ts_hud_health, HUD_TILE_HEALTH, DMA);
     VDP_loadTileSet(&ts_hud_icons, HUD_TILE_ICONS, DMA);
 
-    ui_text_draw(BG_A, TXT_VID_HUD_SCORE, 2u, HUD_SCORE_ROW, PAL0);
-    ui_text_draw(BG_A, TXT_VID_HUD_HP, 17u, HUD_HP_ROW, PAL0);
-    ui_text_draw(BG_A, TXT_VID_HUD_MOVES, 2u, HUD_MOVES_ROW, PAL0);
+    ui_text_draw(hud_plane, TXT_VID_HUD_SCORE, 2u, HUD_SCORE_ROW, PAL0);
+    ui_text_draw(hud_plane, TXT_VID_HUD_HP, 17u, HUD_HP_ROW, PAL0);
+    ui_text_draw(hud_plane, TXT_VID_HUD_MOVES, 2u, HUD_MOVES_ROW, PAL0);
 
     for (i = 0u; i < 6u; i++)
     {
@@ -51,6 +53,11 @@ void hud_init(u32 initial_score, u8 initial_hp, u8 initial_moves)
     hud_update_moves(initial_moves);
 }
 
+void hud_init(u32 initial_score, u8 initial_hp, u8 initial_moves)
+{
+    hud_init_on((u16)BG_A, initial_score, initial_hp, initial_moves);
+}
+
 void hud_update_score(u32 new_score)
 {
     u8 digits[6];
@@ -62,8 +69,8 @@ void hud_update_score(u32 new_score)
         if (digits[i] != prev_digits[i])
         {
             u16 tile = (u16)(UI_FONT_TILE_BASE + ('0' - 0x20u) + digits[i]);
-            VDP_setTileMapXY(BG_A, TILE_ATTR_FULL(PAL0, 1, 0, 0, tile), (u16)(HUD_SCORE_COL + i),
-                             HUD_SCORE_ROW);
+            VDP_setTileMapXY(hud_plane, TILE_ATTR_FULL(PAL0, 1, 0, 0, tile),
+                             (u16)(HUD_SCORE_COL + i), HUD_SCORE_ROW);
             prev_digits[i] = digits[i];
         }
     }
@@ -87,7 +94,7 @@ void hud_update_health(u8 new_hp)
         if (prev_hp == 0xFFu || was_full != is_full)
         {
             u16 tile = (u16)(HUD_TILE_HEALTH + (is_full ? 0u : 1u));
-            VDP_setTileMapXY(BG_A, TILE_ATTR_FULL(PAL1, 1, 0, 0, tile), (u16)(HUD_HP_COL + i),
+            VDP_setTileMapXY(hud_plane, TILE_ATTR_FULL(PAL1, 1, 0, 0, tile), (u16)(HUD_HP_COL + i),
                              HUD_HP_ROW);
         }
     }
@@ -111,7 +118,7 @@ void hud_update_moves(u8 new_moves)
         if (prev_moves == 0xFFu || was_done != is_done)
         {
             u16 tile = (u16)(HUD_TILE_ICONS + (is_done ? 1u : 0u));
-            VDP_setTileMapXY(BG_A, TILE_ATTR_FULL(PAL1, 1, 0, 0, tile),
+            VDP_setTileMapXY(hud_plane, TILE_ATTR_FULL(PAL1, 1, 0, 0, tile),
                              (u16)(HUD_MOVES_COL + i * 2u), HUD_MOVES_ROW);
         }
     }

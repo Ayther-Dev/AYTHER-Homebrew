@@ -74,3 +74,9 @@ sys.exit.hint	START+A:EXIT
 sys.max8	MAX 8 REACHED!
 sys.ctx.enemy	CTX:ENEMY
 sys.ctx.decor	CTX:DECOR
+demo.paused	PAUSED
+demo.pause.hint	START:RESUME  START+A:EXIT
+demo.complete	STAGE COMPLETE!
+demo.complete.hint	PRESS A FOR MENU
+demo.defeat	DEFEATED
+demo.defeat.hint	A:RETRY  B:MENU

@@ -422,6 +422,50 @@
         "SYS-08"
       ],
       "content_hash": "17c2abcd6a899c42c86edec0a7316f6f5d8d7ac0ded1e1b3a64e426e7647c207"
+    },
+    {
+      "id": "tile.level",
+      "type": "tile",
+      "domain": "tileset",
+      "size": "64x16 px (16 tiles)",
+      "used_in": [
+        "DEMO-01",
+        "DEMO-02"
+      ],
+      "content_hash": "b405f724886c2b1f0ca08cdd82ce8f736bbf5c5ccd08265049c50080f579faa8"
+    },
+    {
+      "id": "bg.level_far",
+      "type": "plane",
+      "domain": "background",
+      "size": "1280x224 px (160x28 tiles)",
+      "used_in": [
+        "DEMO-01",
+        "DEMO-02"
+      ],
+      "content_hash": "6a9cf4ca1a5a1caa1f0343d20c5582fd26ebb931825c34c8f53bf33b95290a1f"
+    },
+    {
+      "id": "bg.level_near",
+      "type": "plane",
+      "domain": "background",
+      "size": "1280x224 px (160x28 tiles)",
+      "used_in": [
+        "DEMO-01",
+        "DEMO-02"
+      ],
+      "content_hash": "60dcb8b486beae632e9a6a910f82e9bdfb3ecb32b4bec5e6782b1f4728aa1a44"
+    },
+    {
+      "id": "spr.item",
+      "type": "sprite",
+      "domain": "hud",
+      "size": "16x16 px (2x2 tiles)",
+      "used_in": [
+        "DEMO-01",
+        "DEMO-02"
+      ],
+      "content_hash": "6c6888df3e65316d07f3fe09b823662b4c3252fd8b4594fe57eec602b64a920b"
     }
   ]
 }

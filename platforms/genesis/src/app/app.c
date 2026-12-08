@@ -20,6 +20,8 @@
 #define TITLE_IMG_TILE_BASE (UI_FONT_TILE_BASE + 128u)
 
 extern u8 sys05_is_sim_paused(void);
+extern u8 demo_scene_get_outcome(void);
+extern void demo_scene_set_paused_overlay(u8 paused);
 
 typedef enum
 {
@@ -279,6 +281,21 @@ static void app_step_inner(u16 raw)
             return;
         }
 
+        if (active_scenario->is_demo != 0u)
+        {
+            if (scn_sm.paused)
+            {
+                audio_service_set_pause_muted(1u);
+                audio_service_stop_sfx();
+                demo_scene_set_paused_overlay(1u);
+            }
+            else
+            {
+                audio_service_set_pause_muted(0u);
+                demo_scene_set_paused_overlay(0u);
+            }
+        }
+
         if (scn_sm.is_auto && auto_complete_shown != 0u)
         {
             if ((scn_manual_input.pressed & CORE_BTN_A) != 0u)
@@ -287,10 +304,45 @@ static void app_step_inner(u16 raw)
                 return;
             }
         }
+        else if (active_scenario->is_demo != 0u && !scn_sm.is_auto &&
+                 scn_sm.state == CORE_STATE_DEMO_COMPLETE)
+        {
+            if ((scn_manual_input.pressed & CORE_BTN_A) != 0u)
+            {
+                close_scenario_to_list(raw);
+                return;
+            }
+        }
+        else if (active_scenario->is_demo != 0u && !scn_sm.is_auto &&
+                 scn_sm.state == CORE_STATE_DEMO_DEFEAT)
+        {
+            if ((scn_manual_input.pressed & CORE_BTN_A) != 0u)
+            {
+                open_scenario(active_scenario, 0u, raw);
+                return;
+            }
+            if ((scn_manual_input.pressed & CORE_BTN_B) != 0u)
+            {
+                close_scenario_to_list(raw);
+                return;
+            }
+        }
         else if (!scn_sm.paused)
         {
             active_scenario->step(active_in, game_frames);
             active_scenario->draw();
+            if (active_scenario->is_demo != 0u)
+            {
+                u8 out = demo_scene_get_outcome();
+                if (out == 1u)
+                {
+                    scn_sm.state = CORE_STATE_DEMO_COMPLETE;
+                }
+                else if (out == 2u)
+                {
+                    scn_sm.state = CORE_STATE_DEMO_DEFEAT;
+                }
+            }
             if (active_scenario->scenario_id != 25u || sys05_is_sim_paused() == 0u)
             {
                 game_frames = (u32)(game_frames + 1u);
