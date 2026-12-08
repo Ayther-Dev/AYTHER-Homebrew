@@ -79,11 +79,16 @@ def main() -> None:
             "id": "DEMO-01",
             "scenario_id": 29,
             "name_key": "list.demo01",
-            "objective": "Full playable demo run defeating 3 enemies, collecting item, and completing all 4 moves",
+            "objective": (
+                "Full playable demo run defeating 3 enemies, collecting item, "
+                "and completing all 4 moves"
+            ),
             "manual": True,
             "seed": "0x00C0FFEE",
             "initial_state": "Hero at x=48, 8 HP, 0 score, 3 enemies ahead, item at x=1080",
-            "representation": "2-layer parallax level, hero/enemy/item sprites, fixed WINDOW HUD, M-02/M-01+SFX",
+            "representation": (
+                "2-layer parallax level, hero/enemy/item sprites, fixed WINDOW HUD, M-02/M-01+SFX"
+            ),
             "control_frames": [30, 200, 425, 1200, 1840],
             "auto_segments": DEMO01_SEGMENTS,
             "covers": [
@@ -97,7 +102,9 @@ def main() -> None:
             "id": "DEMO-02",
             "scenario_id": 30,
             "name_key": "list.demo02",
-            "objective": "Auto-only defeat run taking hits until player_health reaches 0 (DEMO_DEFEAT)",
+            "objective": (
+                "Auto-only defeat run taking hits until player_health reaches 0 (DEMO_DEFEAT)"
+            ),
             "manual": False,
             "seed": "0x00C0FFEE",
             "initial_state": "Hero advances into enemy 1 and takes damage until HP=0",
