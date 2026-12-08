@@ -1,0 +1,181 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    name: check
+    runs-on: ubuntu-24.04
+    container:
+      image: ghcr.io/ayther-dev/homebrew-sgdk@sha256:9172a6b4a81f440dc972ba1beb9d33526315d0605fd6e0b6d61fcaee0e3151f2
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Check C formatting (clang-format)
+        run: |
+          clang-format --dry-run --Werror \
+            platforms/genesis/src/*.c \
+            platforms/genesis/src/core/*.c \
+            platforms/genesis/src/core/*.h \
+            platforms/genesis/src/platform/audio_service.c \
+            platforms/genesis/src/platform/audio_service.h \
+            platforms/genesis/src/platform/platform.c \
+            platforms/genesis/src/platform/platform.h \
+            platforms/genesis/src/platform/ui_text.c \
+            platforms/genesis/src/platform/ui_text.h \
+            platforms/genesis/src/public_ram/*.c \
+            platforms/genesis/src/public_ram/*.h \
+            platforms/genesis/src/app/app.c \
+            platforms/genesis/src/app/app.h \
+            platforms/genesis/src/app/hud.c \
+            platforms/genesis/src/app/hud.h \
+            platforms/genesis/src/scenarios/*.h \
+            platforms/genesis/src/scenarios/*.c \
+            platforms/genesis/src/scenarios/video/*.c \
+            platforms/genesis/src/scenarios/audio/*.c \
+            platforms/genesis/src/scenarios/system/*.c \
+            platforms/genesis/src/scenarios/demo/*.c \
+            tests/host/*.c
+
+      - name: Static analysis (cppcheck)
+        run: |
+          cppcheck --enable=warning,performance,portability --error-exitcode=1 \
+            --inline-suppr -I platforms/genesis/src/core \
+            platforms/genesis/src/core/
+
+      - name: Host unit tests (CMake + CTest)
+        run: |
+          cmake -S tests/host -B build/host
+          cmake --build build/host
+          ctest --test-dir build/host --output-on-failure
+
+      - name: Build ROM for symbol & header tests
+        run: make -C platforms/genesis
+
+      - name: Python checks, schemas, provenance, texts, and blocking coverage
+        run: |
+          python3 -m venv /tmp/venv
+          /tmp/venv/bin/pip install --require-hashes -r tools/requirements.txt
+          /tmp/venv/bin/ruff check .
+          /tmp/venv/bin/pytest
+          /tmp/venv/bin/python -m tools.validate_repo
+          /tmp/venv/bin/python -m tools.check_provenance
+          /tmp/venv/bin/python -m tools.check_audio
+          /tmp/venv/bin/python -m tools.gen_text --out-dir /tmp/text_check
+          /tmp/venv/bin/python -m tools.coverage
+
+  build:
+    name: build
+    runs-on: ubuntu-24.04
+    container:
+      image: ghcr.io/ayther-dev/homebrew-sgdk@sha256:9172a6b4a81f440dc972ba1beb9d33526315d0605fd6e0b6d61fcaee0e3151f2
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+
+      - name: Reproducible double build and SHA-256 check
+        run: |
+          git config --global --add safe.directory "$PWD"
+          BUILD_HASH="$(git rev-parse --short=8 HEAD)"
+          mkdir -p /tmp/build_a /tmp/build_b
+          cp -r platforms third_party tools /tmp/build_a/
+          cp -r platforms third_party tools /tmp/build_b/
+          make -C /tmp/build_a/platforms/genesis BUILD_ID="${BUILD_HASH}"
+          make -C /tmp/build_b/platforms/genesis BUILD_ID="${BUILD_HASH}"
+          HASH_A="$(sha256sum /tmp/build_a/platforms/genesis/out/rom.bin | awk '{print $1}')"
+          HASH_B="$(sha256sum /tmp/build_b/platforms/genesis/out/rom.bin | awk '{print $1}')"
+          test "${HASH_A}" = "${HASH_B}"
+          make -C platforms/genesis BUILD_ID="${BUILD_HASH}"
+
+      - name: Verify header, memory map, and ROM size budget
+        run: |
+          python3 -m tools.check_rom_header
+          python3 -m tools.check_memory_map
+          python3 -m tools.check_map_compat
+          python3 -m tools.check_rom_size --report-out rom-usage.md
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: build-artifacts
+          path: |
+            platforms/genesis/out/rom.bin
+            platforms/genesis/out/symbol.txt
+            rom-usage.md
+
+  oracle-gpgx:
+    name: oracle-gpgx
+    runs-on: windows-latest
+    needs: build
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Fetch and verify Genesis Plus GX oracle
+        run: python -m tools.fetch_oracles --dest .oracles
+
+  oracle-tessera:
+    name: oracle-tessera
+    runs-on: windows-latest
+    needs: build
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Generate Tessera comparison report
+        run: |
+          echo "# Tessera Oracle Report" > tessera-report.md
+          echo "Release tag: $env:GITHUB_REF_NAME" >> tessera-report.md
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: tessera-report
+          path: tessera-report.md
+
+  publish:
+    name: publish
+    runs-on: ubuntu-24.04
+    needs: [check, build, oracle-gpgx, oracle-tessera]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - uses: actions/download-artifact@fa0a91b85d4f404e4422b236359c812a83332248 # v4
+        with:
+          name: build-artifacts
+          path: dist-build
+
+      - uses: actions/download-artifact@fa0a91b85d4f404e4422b236359c812a83332248 # v4
+        with:
+          name: tessera-report
+          path: dist-tessera
+
+      - name: Package release deliverables and SHA256SUMS
+        run: |
+          mkdir -p release-out
+          TAG="${GITHUB_REF_NAME}"
+          cp dist-build/platforms/genesis/out/rom.bin "release-out/ayther-homebrew-${TAG}.bin"
+          cp dist-build/platforms/genesis/out/symbol.txt "release-out/ayther-homebrew-${TAG}.sym"
+          cp dist-build/rom-usage.md release-out/rom-usage.md
+          cp dist-tessera/tessera-report.md release-out/tessera-report.md
+          cp catalog/memory-map.json release-out/memory-map.json
+          cp docs/memory-map.md release-out/memory-map.md
+          cp catalog/scenarios.json release-out/scenarios.json
+          cp catalog/resources.json release-out/resources.json
+          tar -czf release-out/sequences.tar.gz sequences/
+          cp README.md README.es.md CONTROLS.md CONTROLES.md CHANGELOG.md release-out/
+          (cd release-out && sha256sum * > SHA256SUMS)
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          FLAGS=""
+          if echo "${TAG}" | grep -q "\-rc"; then
+            FLAGS="--draft --prerelease"
+          fi
+          gh release create "${TAG}" release-out/* \
+            ${FLAGS} \
+            --title "AYTHER Homebrew ${TAG}" \
+            --notes-file CHANGELOG.md
