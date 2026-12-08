@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "resources": [
+    {
+      "id": "img.title",
+      "type": "plane",
+      "domain": "title_screen",
+      "size": "320x224 px, 16 colors",
+      "used_in": [
+        "VID-11"
+      ],
+      "content_hash": "7830b4563608763f6b94dca62de9f117c2ad33ce8c9e0ef6150d9fa6d6798682"
+    }
+  ]
+}

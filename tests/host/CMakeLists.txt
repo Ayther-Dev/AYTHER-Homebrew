@@ -1,0 +1,40 @@
+cmake_minimum_required(VERSION 3.31)
+project(ayther_homebrew_host_tests C)
+
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+set(CMAKE_C_EXTENSIONS OFF)
+
+enable_testing()
+
+set(REPO_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/../..")
+set(CORE_DIR "${REPO_ROOT}/platforms/genesis/src/core")
+set(UNITY_DIR "${REPO_ROOT}/third_party/unity/src")
+
+add_library(unity STATIC "${UNITY_DIR}/unity.c")
+target_include_directories(unity PUBLIC "${UNITY_DIR}")
+
+file(GLOB CORE_SOURCES "${CORE_DIR}/*.c")
+if(CORE_SOURCES)
+  add_library(ayther_core STATIC ${CORE_SOURCES})
+  target_include_directories(ayther_core PUBLIC "${CORE_DIR}")
+  target_compile_options(ayther_core PRIVATE -Wall -Wextra -Werror)
+endif()
+
+function(add_unity_test TEST_NAME TEST_SOURCE)
+  add_executable(${TEST_NAME} "${TEST_SOURCE}")
+  target_link_libraries(${TEST_NAME} PRIVATE unity)
+  if(TARGET ayther_core)
+    target_link_libraries(${TEST_NAME} PRIVATE ayther_core)
+  endif()
+  target_include_directories(${TEST_NAME} PRIVATE "${CORE_DIR}")
+  target_compile_options(${TEST_NAME} PRIVATE -Wall -Wextra -Werror)
+  add_test(NAME ${TEST_NAME} COMMAND ${TEST_NAME})
+endfunction()
+
+add_unity_test(test_trivial test_trivial.c)
+add_unity_test(test_input test_input.c)
+add_unity_test(test_scenario_sm test_scenario_sm.c)
+add_unity_test(test_prng test_prng.c)
+add_unity_test(test_counters test_counters.c)
+add_unity_test(test_public_vars test_public_vars.c)

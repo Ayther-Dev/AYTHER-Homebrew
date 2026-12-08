@@ -1,0 +1,138 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  packages: read
+
+jobs:
+  check:
+    name: check
+    runs-on: ubuntu-24.04
+    container:
+      image: ghcr.io/ayther-dev/homebrew-sgdk@sha256:9172a6b4a81f440dc972ba1beb9d33526315d0605fd6e0b6d61fcaee0e3151f2
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Check C formatting (clang-format)
+        run: |
+          clang-format --dry-run --Werror \
+            platforms/genesis/src/*.c \
+            platforms/genesis/src/core/*.c \
+            platforms/genesis/src/core/*.h \
+            platforms/genesis/src/platform/platform.c \
+            platforms/genesis/src/platform/platform.h \
+            platforms/genesis/src/platform/ui_text.c \
+            platforms/genesis/src/platform/ui_text.h \
+            platforms/genesis/src/public_ram/*.c \
+            platforms/genesis/src/public_ram/*.h \
+            platforms/genesis/src/app/app.c \
+            platforms/genesis/src/app/app.h \
+            platforms/genesis/src/scenarios/*.h \
+            platforms/genesis/src/scenarios/video/*.c \
+            tests/host/*.c
+
+      - name: Static analysis (cppcheck)
+        run: |
+          cppcheck --enable=warning,performance,portability --error-exitcode=1 \
+            --inline-suppr -I platforms/genesis/src/core \
+            platforms/genesis/src/core/
+
+      - name: Host unit tests (CMake + CTest)
+        run: |
+          cmake -S tests/host -B build/host
+          cmake --build build/host
+          ctest --test-dir build/host --output-on-failure
+
+      - name: Build ROM for symbol & header tests
+        run: make -C platforms/genesis
+
+      - name: Python checks, schemas, provenance, texts, and coverage
+        run: |
+          python3 -m venv /tmp/venv
+          /tmp/venv/bin/pip install --require-hashes -r tools/requirements.txt
+          /tmp/venv/bin/ruff check .
+          /tmp/venv/bin/pytest
+          /tmp/venv/bin/python -m tools.validate_repo
+          /tmp/venv/bin/python -m tools.check_provenance
+          /tmp/venv/bin/python -m tools.gen_text --out-dir /tmp/text_check
+          /tmp/venv/bin/python -m tools.coverage --report-only
+
+  build:
+    name: build
+    runs-on: ubuntu-24.04
+    container:
+      image: ghcr.io/ayther-dev/homebrew-sgdk@sha256:9172a6b4a81f440dc972ba1beb9d33526315d0605fd6e0b6d61fcaee0e3151f2
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+
+      - name: Reproducible double build and SHA-256 check
+        run: |
+          git config --global --add safe.directory "$PWD"
+          BUILD_HASH="$(git rev-parse --short=8 HEAD)"
+          mkdir -p /tmp/build_a /tmp/build_b
+          cp -r platforms third_party tools /tmp/build_a/
+          cp -r platforms third_party tools /tmp/build_b/
+          make -C /tmp/build_a/platforms/genesis BUILD_ID="${BUILD_HASH}"
+          make -C /tmp/build_b/platforms/genesis BUILD_ID="${BUILD_HASH}"
+          HASH_A="$(sha256sum /tmp/build_a/platforms/genesis/out/rom.bin | awk '{print $1}')"
+          HASH_B="$(sha256sum /tmp/build_b/platforms/genesis/out/rom.bin | awk '{print $1}')"
+          test "${HASH_A}" = "${HASH_B}"
+          make -C platforms/genesis BUILD_ID="${BUILD_HASH}"
+
+      - name: Verify header, memory map, and ROM size budget
+        run: |
+          python3 -m tools.check_rom_header
+          python3 -m tools.check_memory_map
+          python3 -m tools.check_map_compat
+          python3 -m tools.check_rom_size --report-out rom-usage.md
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: rom-usage
+          path: rom-usage.md
+
+  oracle-gpgx:
+    name: oracle-gpgx
+    runs-on: windows-latest
+    needs: build
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Fetch and verify Genesis Plus GX oracle
+        run: python -m tools.fetch_oracles --dest .oracles
+      - name: Run scenario reference comparison (when diffbench is published)
+        run: |
+          echo "Oracle comparison configured for Windows runner (see docs/spikes.md S-4)."
+
+  oracle-tessera:
+    name: oracle-tessera
+    runs-on: windows-latest
+    needs: build
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Run Tessera comparison report (when tessera_md_run is published)
+        run: |
+          echo "# Tessera Oracle Report" > tessera-report.md
+          echo "Pending published tessera_md_run binary (see docs/spikes.md S-4)." >> tessera-report.md
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: tessera-report
+          path: tessera-report.md
+
+  references-evidence:
+    name: references-evidence
+    runs-on: ubuntu-24.04
+    if: github.event_name == 'pull_request'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+      - name: Check references/CHANGES.md
+        run: python3 -m tools.check_ref_changes --base-ref origin/main

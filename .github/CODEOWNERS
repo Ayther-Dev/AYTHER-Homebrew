@@ -1,0 +1,4 @@
+# Code owners for reference results, catalogs, and asset provenance (D-15)
+/references/ @Ayther-Dev/maintainers
+/catalog/ @Ayther-Dev/maintainers
+/assets-src/provenance/ @Ayther-Dev/maintainers

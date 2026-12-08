@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "scenarios": [
+    {
+      "id": "VID-11",
+      "scenario_id": 11,
+      "name_key": "list.vid11",
+      "objective": "Full-screen title backdrop without added text",
+      "manual": true,
+      "seed": "0x00C0FFEE",
+      "initial_state": "Title image rendered full-screen on BG_B (320x224, PAL1); BG_A cleared",
+      "representation": "Title tileset and tilemap on BG_B with PAL1; no sprites and no text on BG_A",
+      "entry_sequence": "sequences/entry/VID-11.json",
+      "auto_sequence": "sequences/auto/VID-11.json",
+      "control_frames": [1],
+      "covers": ["CA-06.11.1", "CA-06.12", "CA-05.4", "CA-05.6"],
+      "vram_delta": false
+    }
+  ]
+}

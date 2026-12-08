@@ -1,0 +1,41 @@
+#ifndef AYTHER_TEXT_TABLE_H
+#define AYTHER_TEXT_TABLE_H
+
+#include <types.h>
+
+#define TEXT_END_MARKER 0xFFu
+
+typedef enum {
+    TXT_TITLE_HEADING = 0,
+    TXT_TITLE_PROMPT = 1,
+    TXT_PAL_WARNING = 2,
+    TXT_PAL_STATUS = 3,
+    TXT_MENU_TITLE = 4,
+    TXT_MENU_PLAY = 5,
+    TXT_MENU_VIDEO = 6,
+    TXT_MENU_AUDIO = 7,
+    TXT_MENU_SYSTEM = 8,
+    TXT_MENU_ABOUT = 9,
+    TXT_MENU_LANGUAGE = 10,
+    TXT_LIST_HELP = 11,
+    TXT_LIST_VID11 = 12,
+    TXT_LIST_DEMO01 = 13,
+    TXT_LIST_DEMO02 = 14,
+    TXT_LANG_TITLE = 15,
+    TXT_LANG_EN = 16,
+    TXT_LANG_ES = 17,
+    TXT_LANG_HINT = 18,
+    TXT_ABOUT_TITLE = 19,
+    TXT_ABOUT_DESC = 20,
+    TXT_ABOUT_STANDALONE = 21,
+    TXT_ABOUT_LICENSES = 22,
+    TXT_ABOUT_URL = 23,
+    TXT_ABOUT_CREDITS = 24,
+    TXT_AUTO_DONE = 25,
+    TXT_AUTO_REPEAT = 26,
+    TXT_COUNT = 27
+} TextId;
+
+const u8 *text_get(TextId id, u8 lang);
+
+#endif

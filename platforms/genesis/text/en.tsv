@@ -1,0 +1,27 @@
+title.heading	AYTHER HOMEBREW
+title.prompt	PRESS START
+pal.warning	PAL not supported: results are not valid
+pal.status	PAL
+menu.title	MAIN MENU
+menu.play	Play Demo
+menu.video	Video Tests
+menu.audio	Audio Tests
+menu.system	System Tests
+menu.about	About
+menu.language	Language
+list.help	A:Man C:Auto B:Back St+A:Exit St+C:Rst
+list.vid11	VID-11 Full Screen
+list.demo01	DEMO-01 Full run
+list.demo02	DEMO-02 Defeat run
+lang.title	LANGUAGE
+lang.en	English
+lang.es	Spanish
+lang.hint	A:Select  B:Back
+about.title	ABOUT
+about.desc	AYTHER ecosystem reference ROM
+about.standalone	Runs standalone without AYTHER
+about.licenses	Code: MIT  Assets: CC0  Echo: Zlib
+about.url	github.com/Ayther-Dev/AYTHER-Homebrew
+about.credits	Author: David Lazarte
+auto.done	Sequence complete
+auto.repeat	Press A to repeat

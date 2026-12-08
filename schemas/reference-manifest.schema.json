@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ayther.dev/schemas/reference-manifest.v1.json",
+  "title": "AYTHER Homebrew Reference Manifest v1",
+  "type": "object",
+  "required": ["schema_version", "scenario_id", "frame", "oracle", "files"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^1\\.[0-9]+\\.[0-9]+$"
+    },
+    "scenario_id": {
+      "type": "string",
+      "pattern": "^(VID|AUD|SYS|DEMO)-[0-9]{2}$"
+    },
+    "frame": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "oracle": {
+      "type": "object",
+      "required": ["name", "tag", "commit"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "tag": { "type": "string", "minLength": 1 },
+        "commit": { "type": "string", "pattern": "^[0-9a-f]{7,40}$" }
+      }
+    },
+    "files": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    }
+  }
+}
