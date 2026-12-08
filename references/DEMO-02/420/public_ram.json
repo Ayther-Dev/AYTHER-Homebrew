@@ -2,7 +2,7 @@
   "animation_frame": 11,
   "enemy_count": 1,
   "frame_counter": 472,
-  "game_frames": 415,
+  "game_frames": 417,
   "game_state": {
     "label": "DEMO_DEFEAT",
     "value": 6

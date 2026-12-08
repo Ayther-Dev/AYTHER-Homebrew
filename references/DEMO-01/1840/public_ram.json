@@ -2,7 +2,7 @@
   "animation_frame": 5,
   "enemy_count": 0,
   "frame_counter": 1882,
-  "game_frames": 1835,
+  "game_frames": 1837,
   "game_state": {
     "label": "DEMO_COMPLETE",
     "value": 5

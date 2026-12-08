@@ -1,11 +1,11 @@
 {
   "files": {
-    "audio.json": "65470083db1b0df01a7e9d7050a650e9ad33469fdf48adbf8ec5f06d21913b06",
+    "audio.json": "fd8abadf83d5e09bb85aef29f1a3bb482b32fdba420389964a54b216d17f0531",
     "cram.bin": "25bbfdf1b2112dc3fe2710f2f264fc59b715b86d1ccf04b55c06ff7f4fe5f886",
-    "frame.png": "7ecc9dda293391346faf1e8c10595fcab38f8337ebdd32a664309c7b9eb9af34",
-    "public_ram.json": "f42ab816dbdf9aea2c746b3c83a4fd9e45839cc216d76227b236e4a680b8dc0b",
-    "sat.bin": "aded9abf7942ae3157c63c888d7d31eddd46a647f4e6fe378c1dba6e2f23a61d",
-    "vram.bin": "b55ab838dab2894b431ea4f27f9486060182b39a9e0960ad6f791c0aa859ef28",
+    "frame.png": "ca7c83968ee3d6a8a5e80f1d69bf08c34f9a3120be4556fc920017fb6b0e9e7a",
+    "public_ram.json": "15b7bac7792a09897a6b42a794bfb1fc5b8112f6f5e7f3e769883cb846050355",
+    "sat.bin": "83340d0b8a1b36dde56548e9570b0585d40d620750763af8508373f36f48a15d",
+    "vram.bin": "c9c6b6171d02b13eaf2587f597cfdefcb40a31a0f50465ed53b5ed73a34c0afd",
     "vsram.bin": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca"
   },
   "frame": 50,

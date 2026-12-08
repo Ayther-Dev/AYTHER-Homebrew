@@ -226,6 +226,8 @@ static void close_scenario_to_list(u16 current_raw)
     ui_text_clear_plane(BG_A);
     ui_text_clear_plane(BG_B);
     ui_text_clear_plane(WINDOW);
+    ui_text_load_font();
+    setup_menu_palettes();
 
     public_ram_reset_scenario(0u);
     active_scenario = NULL;

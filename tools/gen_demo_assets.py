@@ -185,15 +185,15 @@ def generate_demo_assets(repo_root: Path) -> None:
     entries = [
         'TILESET ts_level "tile_level.png" NONE NONE',
         'MAP map_level_far "bg_level_far.png" NONE NONE',
-        'IMAGE img_level_far "bg_level_far.png" NONE NONE',
-        'IMAGE img_level_near "bg_level_near.png" NONE NONE',
+        'IMAGE img_level_far "bg_level_far.png" NONE ALL',
+        'IMAGE img_level_near "bg_level_near.png" NONE ALL',
         'SPRITE spr_item "spr_item.png" 2 2 NONE 0 NONE NONE 0 NONE',
     ]
     # Remove unused map_level_far if IMAGE already provides tilemap+tileset
     entries = [
         'TILESET ts_level "tile_level.png" NONE NONE',
-        'IMAGE img_level_far "bg_level_far.png" NONE NONE',
-        'IMAGE img_level_near "bg_level_near.png" NONE NONE',
+        'IMAGE img_level_far "bg_level_far.png" NONE ALL',
+        'IMAGE img_level_near "bg_level_near.png" NONE ALL',
         'SPRITE spr_item "spr_item.png" 2 2 NONE 0 NONE NONE 0 NONE',
     ]
     existing = set(lines)

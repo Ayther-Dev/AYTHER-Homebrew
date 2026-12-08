@@ -11,7 +11,7 @@
 #include "resources.h"
 
 #define DEMO_TILE_BASE_FAR (UI_FONT_TILE_BASE + 144u)
-#define DEMO_TILE_BASE_NEAR (DEMO_TILE_BASE_FAR + 256u)
+#define DEMO_TILE_BASE_NEAR (DEMO_TILE_BASE_FAR + 64u)
 
 static CoreDemoState demo_state;
 static Sprite *hero_sprite = NULL;
