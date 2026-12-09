@@ -4,7 +4,7 @@ Total de recursos: **45**
 
 | ID | Tipo | Dominio | Tamaño | Usado en | SHA-256 |
 | -- | ---- | ------- | ------ | -------- | ------- |
-| `img.title` | `plane` | `title_screen` | 320x224 px, 16 colors | `VID-11` | `7830b4563608...` |
+| `img.title` | `plane` | `title_screen` | 320x224 px, 16 colors | `VID-11` | `8d146d6ea57e...` |
 | `spr.vid01_1x1` | `sprite` | `tileset` | 8x8 px (1x1 tiles) | `VID-01` | `4583a648bb4f...` |
 | `spr.vid01_1x2` | `sprite` | `tileset` | 8x16 px (1x2 tiles) | `VID-01` | `949180fb5fa1...` |
 | `spr.vid01_1x3` | `sprite` | `tileset` | 8x24 px (1x3 tiles) | `VID-01` | `394660664c16...` |
@@ -29,7 +29,7 @@ Total de recursos: **45**
 | `tile.vid06_w` | `tile` | `background` | 8x8 px (1 tile) | `VID-06` | `cfa22c9c26d0...` |
 | `bg.vid07_parallax` | `plane` | `background` | 256x224 px (32x28 tiles) | `VID-07` | `2002b3e8a534...` |
 | `tile.vid07_grid` | `tile` | `background` | 16x16 px (4 tiles) | `VID-07` | `263336903841...` |
-| `spr.hero` | `metasprite` | `character` | 32x48 px, 12 poses | `VID-02`, `VID-10` | `b5b4ed05b053...` |
+| `spr.hero` | `metasprite` | `character` | 32x48 px, 12 poses | `VID-02`, `VID-10` | `03e83dbe8e3f...` |
 | `hud.health` | `tile` | `hud` | 16x8 px (2 tiles) | `VID-10` | `52ea76216b27...` |
 | `hud.icons` | `tile` | `hud` | 16x8 px (2 tiles) | `VID-10` | `680c56bf1782...` |
 | `inst.fm0` | `sample` | `music` | 29 bytes | `AUD-01`, `AUD-06`, `AUD-09` | `8b397aa93ab6...` |
@@ -44,8 +44,8 @@ Total de recursos: **45**
 | `sfx.03` | `sfx` | `sfx` | 11 bytes | `AUD-06` | `573da9589f37...` |
 | `sfx.04` | `sfx` | `sfx` | 11 bytes | `AUD-06` | `98618cc161e7...` |
 | `sfx.05` | `sfx` | `sfx` | 7 bytes | `AUD-08` | `487c2350670a...` |
-| `spr.enemy` | `metasprite` | `enemy` | 32x32 px, 6 poses | `SYS-03`, `SYS-08` | `17c2abcd6a89...` |
+| `spr.enemy` | `metasprite` | `enemy` | 32x32 px, 6 poses | `SYS-03`, `SYS-08` | `e7391809da2b...` |
 | `tile.level` | `tile` | `tileset` | 64x16 px (16 tiles) | `DEMO-01`, `DEMO-02` | `b405f724886c...` |
-| `bg.level_far` | `plane` | `background` | 1280x224 px (160x28 tiles) | `DEMO-01`, `DEMO-02` | `6a9cf4ca1a5a...` |
-| `bg.level_near` | `plane` | `background` | 1280x224 px (160x28 tiles) | `DEMO-01`, `DEMO-02` | `60dcb8b486be...` |
-| `spr.item` | `sprite` | `hud` | 16x16 px (2x2 tiles) | `DEMO-01`, `DEMO-02` | `6c6888df3e65...` |
+| `bg.level_far` | `plane` | `background` | 1280x224 px (160x28 tiles) | `DEMO-01`, `DEMO-02` | `684d9fac8b5c...` |
+| `bg.level_near` | `plane` | `background` | 1280x224 px (160x28 tiles) | `DEMO-01`, `DEMO-02` | `9362def44e3c...` |
+| `spr.item` | `sprite` | `hud` | 16x16 px (2x2 tiles) | `DEMO-01`, `DEMO-02` | `76337e812a1b...` |
