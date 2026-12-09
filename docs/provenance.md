@@ -2,13 +2,13 @@
 
 | Asset | Autor | Fecha | Licencia | Herramienta | Fuente | Originalidad |
 | ----- | ----- | ----- | -------- | ----------- | ------ | ------------ |
-| `bg.level_far` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_demo_assets.py (Pillow 11.1.0)` | `assets-src/planes/bg_level_far.png` | Original 1280x224 far parallax backdrop generated deterministically under CC0 1.0. |
-| `bg.level_near` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_demo_assets.py (Pillow 11.1.0)` | `assets-src/planes/bg_level_near.png` | Original 1280x224 foreground and floor layer generated deterministically under CC0 1.0. |
+| `bg.level_far` | David Lazarte | 2026-12-08 | `CC0-1.0` | `Nano Banana + Pillow 16-color quantization` | `assets-src/planes/bg_level_far.png` | Original 1280x224 far parallax backdrop generated deterministically under CC0 1.0. |
+| `bg.level_near` | David Lazarte | 2026-12-08 | `CC0-1.0` | `Nano Banana + Pillow 16-color quantization` | `assets-src/planes/bg_level_near.png` | Original 1280x224 foreground and floor layer generated deterministically under CC0 1.0. |
 | `bg.vid07_parallax` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_video_assets.py (Pillow 11.1.0)` | `assets-src/planes/bg_vid07_parallax.png` | Original 256x224 3-strip parallax backdrop for VID-07 under CC0 1.0. |
 | `font.base` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_font.py (Python 3.12)` | `tools/gen_font.py` | Original 8x8 bitmap font created from scratch for AYTHER-Homebrew under CC0 1.0. |
 | `hud.health` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_video_assets.py (Pillow 11.1.0)` | `assets-src/hud/hud_health.png` | Original 16x8 HUD health bar tiles (full/empty) under CC0 1.0. |
 | `hud.icons` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_video_assets.py (Pillow 11.1.0)` | `assets-src/hud/hud_icons.png` | Original 16x8 HUD move status icon tiles under CC0 1.0. |
-| `img.title` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_title_image.py (Pillow 11.1.0)` | `assets-src/title/title_screen.png` | Original 320x224 16-color geometric title backdrop created from scratch under CC0 1.0. |
+| `img.title` | David Lazarte | 2026-12-08 | `CC0-1.0` | `Nano Banana + Pillow 16-color quantization` | `assets-src/title/title_screen.png` | Original 320x224 16-color geometric title backdrop created from scratch under CC0 1.0. |
 | `inst.fm0` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_audio_assets.py` | `assets-src/audio/instruments/inst_fm0.eif` | Original 29-byte YM2612 EIF lead instrument generated mathematically under CC0 1.0. |
 | `inst.fm1` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_audio_assets.py` | `assets-src/audio/instruments/inst_fm1.eif` | Original 29-byte YM2612 EIF bass/brass instrument generated mathematically under CC0 1.0. |
 | `inst.pcm0` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_audio_assets.py` | `assets-src/audio/instruments/inst_pcm0.ewf` | Original synthesized 8-bit unsigned mono PCM sample (10250 Hz, 4096 samples) under CC0 1.0. |
@@ -21,9 +21,9 @@
 | `sfx.03` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_audio_assets.py` | `assets-src/audio/sfx03.esf` | Original Echo ESF FM5 SFX-03 under CC0 1.0. |
 | `sfx.04` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_audio_assets.py` | `assets-src/audio/sfx04.esf` | Original Echo ESF FM5 SFX-04 under CC0 1.0. |
 | `sfx.05` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_audio_assets.py` | `assets-src/audio/sfx05.esf` | Original Echo ESF PCM SFX-05 under CC0 1.0. |
-| `spr.enemy` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_system_assets.py (Pillow 11.1.0)` | `assets-src/sprites/spr_enemy.png` | Original 6-pose 32x32 enemy spritesheet (walk x2, attack x2, hit, death) under CC0 1.0. |
-| `spr.hero` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_video_assets.py (Pillow 11.1.0)` | `assets-src/sprites/spr_hero.png` | Original 12-pose 32x48 character spritesheet (idle, walk, run, attack, jump, hit, death) under CC0 1.0. |
-| `spr.item` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_demo_assets.py (Pillow 11.1.0)` | `assets-src/sprites/spr_item.png` | Original 16x16 collectible gem sprite generated deterministically under CC0 1.0. |
+| `spr.enemy` | David Lazarte | 2026-12-08 | `CC0-1.0` | `Nano Banana + Pillow 16-color quantization` | `assets-src/sprites/spr_enemy.png` | Original 6-pose 32x32 enemy spritesheet (walk x2, attack x2, hit, death) under CC0 1.0. |
+| `spr.hero` | David Lazarte | 2026-12-08 | `CC0-1.0` | `Nano Banana + Pillow 16-color quantization` | `assets-src/sprites/spr_hero.png` | Original 12-pose 32x48 character spritesheet (idle, walk, run, attack, jump, hit, death) under CC0 1.0. |
+| `spr.item` | David Lazarte | 2026-12-08 | `CC0-1.0` | `Nano Banana + Pillow 16-color quantization` | `assets-src/sprites/spr_item.png` | Original 16x16 collectible gem sprite generated deterministically under CC0 1.0. |
 | `spr.vid01_1x1` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_video_assets.py (Pillow 11.1.0)` | `assets-src/sprites/spr_vid01_1x1.png` | Original 8x8 test sprite for VID-01 created from scratch under CC0 1.0. |
 | `spr.vid01_1x2` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_video_assets.py (Pillow 11.1.0)` | `assets-src/sprites/spr_vid01_1x2.png` | Original 8x16 test sprite for VID-01 created from scratch under CC0 1.0. |
 | `spr.vid01_1x3` | David Lazarte | 2026-12-08 | `CC0-1.0` | `tools/gen_video_assets.py (Pillow 11.1.0)` | `assets-src/sprites/spr_vid01_1x3.png` | Original 8x24 test sprite for VID-01 created from scratch under CC0 1.0. |

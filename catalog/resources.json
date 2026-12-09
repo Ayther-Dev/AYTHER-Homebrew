@@ -9,7 +9,8 @@
       "used_in": [
         "VID-11"
       ],
-      "content_hash": "7830b4563608763f6b94dca62de9f117c2ad33ce8c9e0ef6150d9fa6d6798682"
+      "content_hash": "7830b4563608763f6b94dca62de9f117c2ad33ce8c9e0ef6150d9fa6d6798682",
+      "sha256": "8d146d6ea57e572f5304396518c529044bb865ab43d679f26200688e1a819ce8"
     },
     {
       "id": "spr.vid01_1x1",
@@ -260,7 +261,8 @@
         "VID-02",
         "VID-10"
       ],
-      "content_hash": "b5b4ed05b053ba606a5a5bc0e8dc20b646c8e1c2e882765f4c67415c2fa1c340"
+      "content_hash": "b5b4ed05b053ba606a5a5bc0e8dc20b646c8e1c2e882765f4c67415c2fa1c340",
+      "sha256": "03e83dbe8e3fb8185e6e01e2d1de865a81325a585e41d198b893b2e6f831f827"
     },
     {
       "id": "hud.health",
@@ -421,7 +423,8 @@
         "SYS-03",
         "SYS-08"
       ],
-      "content_hash": "17c2abcd6a899c42c86edec0a7316f6f5d8d7ac0ded1e1b3a64e426e7647c207"
+      "content_hash": "17c2abcd6a899c42c86edec0a7316f6f5d8d7ac0ded1e1b3a64e426e7647c207",
+      "sha256": "e7391809da2b62a183de44ff23c430c7e9fb5c50916cfb0902dbe76a512d3fc4"
     },
     {
       "id": "tile.level",
@@ -443,7 +446,8 @@
         "DEMO-01",
         "DEMO-02"
       ],
-      "content_hash": "6a9cf4ca1a5a1caa1f0343d20c5582fd26ebb931825c34c8f53bf33b95290a1f"
+      "content_hash": "6a9cf4ca1a5a1caa1f0343d20c5582fd26ebb931825c34c8f53bf33b95290a1f",
+      "sha256": "684d9fac8b5c2fad0cf968fa549449328b0e1382e5c736b0c5dca31026ee1368"
     },
     {
       "id": "bg.level_near",
@@ -454,7 +458,8 @@
         "DEMO-01",
         "DEMO-02"
       ],
-      "content_hash": "60dcb8b486beae632e9a6a910f82e9bdfb3ecb32b4bec5e6782b1f4728aa1a44"
+      "content_hash": "60dcb8b486beae632e9a6a910f82e9bdfb3ecb32b4bec5e6782b1f4728aa1a44",
+      "sha256": "9362def44e3cfd1d9ae50685b51d8ae6074b1f55ec0a3d8512db31e942b3a113"
     },
     {
       "id": "spr.item",
@@ -465,7 +470,8 @@
         "DEMO-01",
         "DEMO-02"
       ],
-      "content_hash": "6c6888df3e65316d07f3fe09b823662b4c3252fd8b4594fe57eec602b64a920b"
+      "content_hash": "6c6888df3e65316d07f3fe09b823662b4c3252fd8b4594fe57eec602b64a920b",
+      "sha256": "76337e812a1bbb7e8cd625e84de5d816eac0019b0713a22733dbffddb13a7c66"
     }
   ]
 }

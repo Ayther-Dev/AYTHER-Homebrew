@@ -3,7 +3,7 @@
   "asset": "spr.hero",
   "author": "David Lazarte",
   "date": "2026-12-08",
-  "tool": "tools/gen_video_assets.py (Pillow 11.1.0)",
+  "tool": "Nano Banana + Pillow 16-color quantization",
   "license": "CC0-1.0",
   "source": "assets-src/sprites/spr_hero.png",
   "originality": "Original 12-pose 32x48 character spritesheet (idle, walk, run, attack, jump, hit, death) under CC0 1.0."

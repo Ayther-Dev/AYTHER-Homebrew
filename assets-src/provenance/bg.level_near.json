@@ -3,7 +3,7 @@
   "asset": "bg.level_near",
   "author": "David Lazarte",
   "date": "2026-12-08",
-  "tool": "tools/gen_demo_assets.py (Pillow 11.1.0)",
+  "tool": "Nano Banana + Pillow 16-color quantization",
   "license": "CC0-1.0",
   "source": "assets-src/planes/bg_level_near.png",
   "originality": "Original 1280x224 foreground and floor layer generated deterministically under CC0 1.0."

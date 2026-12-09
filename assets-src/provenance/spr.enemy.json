@@ -3,7 +3,7 @@
   "asset": "spr.enemy",
   "author": "David Lazarte",
   "date": "2026-12-08",
-  "tool": "tools/gen_system_assets.py (Pillow 11.1.0)",
+  "tool": "Nano Banana + Pillow 16-color quantization",
   "license": "CC0-1.0",
   "source": "assets-src/sprites/spr_enemy.png",
   "originality": "Original 6-pose 32x32 enemy spritesheet (walk x2, attack x2, hit, death) under CC0 1.0."
