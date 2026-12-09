@@ -39,7 +39,7 @@ docker run --rm -v "${PWD}:/workspace" -w /workspace ayther-homebrew-sgdk:v2.11 
   make -C platforms/genesis
 ```
 
-La ROM generada queda en `platforms/genesis/out/rom.bin`.
+La ROM generada queda en `platforms/genesis/out/ayther-homebrew.bin`.
 
 Para limpiar los artefactos de compilación:
 

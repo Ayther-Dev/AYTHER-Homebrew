@@ -90,8 +90,8 @@ jobs:
           cp -r platforms third_party tools /tmp/build_b/
           make -C /tmp/build_a/platforms/genesis BUILD_ID="${BUILD_HASH}"
           make -C /tmp/build_b/platforms/genesis BUILD_ID="${BUILD_HASH}"
-          HASH_A="$(sha256sum /tmp/build_a/platforms/genesis/out/rom.bin | awk '{print $1}')"
-          HASH_B="$(sha256sum /tmp/build_b/platforms/genesis/out/rom.bin | awk '{print $1}')"
+          HASH_A="$(sha256sum /tmp/build_a/platforms/genesis/out/ayther-homebrew.bin | awk '{print $1}')"
+          HASH_B="$(sha256sum /tmp/build_b/platforms/genesis/out/ayther-homebrew.bin | awk '{print $1}')"
           test "${HASH_A}" = "${HASH_B}"
           make -C platforms/genesis BUILD_ID="${BUILD_HASH}"
 
@@ -106,7 +106,7 @@ jobs:
         with:
           name: build-artifacts
           path: |
-            platforms/genesis/out/rom.bin
+            platforms/genesis/out/ayther-homebrew.bin
             platforms/genesis/out/symbol.txt
             rom-usage.md
 
@@ -155,7 +155,7 @@ jobs:
         run: |
           mkdir -p release-out
           TAG="${GITHUB_REF_NAME}"
-          cp dist-build/platforms/genesis/out/rom.bin "release-out/ayther-homebrew-${TAG}.bin"
+          cp dist-build/platforms/genesis/out/ayther-homebrew.bin "release-out/ayther-homebrew-${TAG}.bin"
           cp dist-build/platforms/genesis/out/symbol.txt "release-out/ayther-homebrew-${TAG}.sym"
           cp dist-build/rom-usage.md release-out/rom-usage.md
           cp dist-tessera/tessera-report.md release-out/tessera-report.md

@@ -20,7 +20,7 @@ DIFFBENCH_EXE = Path(
     r"C:\ayther\AYTHER-Tessera\build\windows-md-dev\tools\diffbench\tessera_diffbench.exe"
 )
 LIBRETRO_DLL = REPO_ROOT / ".oracles" / "genesis_plus_gx_libretro_ayther_x64.dll"
-ROM_BIN = REPO_ROOT / "platforms" / "genesis" / "out" / "rom.bin"
+ROM_BIN = REPO_ROOT / "platforms" / "genesis" / "out" / "ayther-homebrew.bin"
 
 GLOBAL_VARS = {"frame_counter", "game_frames", "lag_frames", "video_pal", "language"}
 

@@ -101,7 +101,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--rom",
         type=Path,
-        default=Path("platforms/genesis/out/rom.bin"),
+        default=Path("platforms/genesis/out/ayther-homebrew.bin"),
         help="Path to ROM binary",
     )
     parser.add_argument(

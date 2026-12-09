@@ -91,8 +91,8 @@ jobs:
           cp -r platforms third_party tools /tmp/build_b/
           make -C /tmp/build_a/platforms/genesis BUILD_ID="${BUILD_HASH}"
           make -C /tmp/build_b/platforms/genesis BUILD_ID="${BUILD_HASH}"
-          HASH_A="$(sha256sum /tmp/build_a/platforms/genesis/out/rom.bin | awk '{print $1}')"
-          HASH_B="$(sha256sum /tmp/build_b/platforms/genesis/out/rom.bin | awk '{print $1}')"
+          HASH_A="$(sha256sum /tmp/build_a/platforms/genesis/out/ayther-homebrew.bin | awk '{print $1}')"
+          HASH_B="$(sha256sum /tmp/build_b/platforms/genesis/out/ayther-homebrew.bin | awk '{print $1}')"
           test "${HASH_A}" = "${HASH_B}"
           make -C platforms/genesis BUILD_ID="${BUILD_HASH}"
 

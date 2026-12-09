@@ -9,7 +9,7 @@ from tools.check_rom_header import check_rom_header
 from tools.check_rom_size import check_rom_size
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-ROM_PATH = REPO_ROOT / "platforms" / "genesis" / "out" / "rom.bin"
+ROM_PATH = REPO_ROOT / "platforms" / "genesis" / "out" / "ayther-homebrew.bin"
 SYMBOLS_PATH = REPO_ROOT / "platforms" / "genesis" / "out" / "symbol.txt"
 
 

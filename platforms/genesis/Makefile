@@ -33,12 +33,12 @@ CFLAGS := -O2 -Wall -Wextra -Werror -Werror=date-time \
 
 all: release
 
-release: $(OUT)/rom.bin $(OUT)/symbol.txt
-	$(SIZEBND) $(OUT)/rom.bin -sizealign 131072
-	python3 ../../tools/check_rom_header.py --fix --rom $(OUT)/rom.bin
+release: $(OUT)/ayther-homebrew.bin $(OUT)/symbol.txt
+	$(SIZEBND) $(OUT)/ayther-homebrew.bin -sizealign 131072
+	python3 ../../tools/check_rom_header.py --fix --rom $(OUT)/ayther-homebrew.bin
 
-$(OUT)/rom.bin: $(OUT)/rom.out
-	$(OBJCPY) -O binary $(OUT)/rom.out $(OUT)/rom.bin
+$(OUT)/ayther-homebrew.bin: $(OUT)/rom.out
+	$(OBJCPY) -O binary $(OUT)/rom.out $(OUT)/ayther-homebrew.bin
 
 $(OUT)/symbol.txt: $(OUT)/rom.out
 	$(NM) -n -l $(OUT)/rom.out > $(OUT)/symbol.txt

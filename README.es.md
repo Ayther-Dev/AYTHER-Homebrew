@@ -11,12 +11,12 @@
 - **Playable Demo (`DEMO-01`, `DEMO-02`):** Nivel de 1280 px con dos planos parallax, IA enemiga, combate, objeto coleccionable, HUD fijo en `WINDOW`, pausa, fin y derrota.
 
 ## Cómo obtener o compilar la ROM
-- **Releases oficiales:** Descarga `rom.bin` y `SHA256SUMS` únicamente desde las [Releases de GitHub](https://github.com/Ayther-Dev/AYTHER-Homebrew/releases) de este repositorio.
+- **Releases oficiales:** Descarga `ayther-homebrew-<tag>.bin` y `SHA256SUMS` únicamente desde las [Releases de GitHub](https://github.com/Ayther-Dev/AYTHER-Homebrew/releases) de este repositorio.
 - **Compilación reproducible (Docker SGDK v2.11):**
   ```bash
   docker run --rm -v "$PWD:/workspace" -w /workspace ayther-homebrew-sgdk:v2.11 make -C platforms/genesis
   ```
-  Dos compilaciones consecutivas sobre el mismo commit producen exactamente el mismo `platforms/genesis/out/rom.bin` byte a byte.
+  Dos compilaciones consecutivas sobre el mismo commit producen exactamente el mismo `platforms/genesis/out/ayther-homebrew.bin` byte a byte.
 
 ## Excepción a la política BYOR
 AYTHER sigue una política estricta **Bring Your Own ROM (BYOR)** y nunca redistribuye ROMs comerciales con derechos de autor. **AYTHER Homebrew es la única excepción aprobada a BYOR**, ya que es una ROM propia creada por AYTHER con assets 100 % originales bajo licencia CC0-1.0 y código abierto, pensada para que cualquier usuario o pipeline de CI pueda probar y demostrar AYTHER de forma inmediata.
