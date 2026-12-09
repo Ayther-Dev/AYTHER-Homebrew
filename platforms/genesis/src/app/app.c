@@ -74,9 +74,9 @@ static void draw_title_screen(void)
                     TILE_ATTR_FULL(PAL1, FALSE, FALSE, FALSE, TITLE_IMG_TILE_BASE), 0, 0, FALSE,
                     DMA);
 
-    ui_text_draw(BG_A, TXT_TITLE_HEADING, 12u, 6u, PAL0);
-    ui_text_draw(BG_A, TXT_TITLE_PROMPT, 14u, 20u, PAL0);
-    draw_pal_warning_if_needed(25u);
+    ui_text_draw(BG_A, TXT_TITLE_HEADING, 12u, 2u, PAL0);
+    ui_text_draw(BG_A, TXT_TITLE_PROMPT, 14u, 24u, PAL0);
+    draw_pal_warning_if_needed(26u);
 
     game_state = (u8)CORE_STATE_TITLE;
 }
